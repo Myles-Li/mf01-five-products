@@ -30,6 +30,8 @@ This uses the standard library. It checks the recorded file hashes, enumerates t
 
 ## Help finish the formalization
 
+> *I need someone to Lean on*
+
 The existing proof [`MF01.strict_four`](lean/NLA/MF01/StrictFour.lean) forces any violation of 165 into one of four necessary systems. [`MF01.strict_probe`](lean/NLA/MF01/StrictProbe.lean) supplies further constraints. The thresholds are lower bounds on the two orders.
 
 | Open pair | A useful starting point |
