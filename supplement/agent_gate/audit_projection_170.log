@@ -1,0 +1,6 @@
+levels 0.. 49 monomials 7335 sources 5476 lower terms 21053321 raw 297 zero projected dependencies >=45 51
+projected operators 2269 2260 2258 match
+low agreement in 5.065 s
+z,d dual operators through weight 75, z-splits 71 max d exponent 7
+170 projected agreement on all 2046 matrix rows in 8.976 s
+peak MiB 63.02

@@ -1,0 +1,5 @@
+relative169.txt 39197 terms, no duplicates
+targets169.txt 17 terms, no duplicates
+det169.txt 58279 terms, no duplicates
+case 169 basis 625 780 high v,e inputs 160 raw 473 sources {-1: 20, 1: 571, 2: 62, 0: 9} weight delta 43819
+relations {'vectors': 2319, 'nnz': 7515533, 'cells': 8499760, 'padding': 287736, 'units': 1080} poly {'vectors': 662, 'nnz': 17157128, 'cells': 19166960, 'padding': 324192}

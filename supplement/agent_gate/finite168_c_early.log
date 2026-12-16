@@ -1,0 +1,6 @@
+det 5733/12058624*V^12 + 882609/57278464*V^11 + 315315/1789952*V^10 - 178605/475456*V^9
+D mod p 4*x^9
+r11,r02 5*x^38 12*x^37
+corrected F25 cubic on u=5Vh 10*x^95
+Exact lower coefficients and cubic contradiction checked.
+Exact D10 and f18,K1 coupling passed

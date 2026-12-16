@@ -1,0 +1,68 @@
+rank 9 19 reflected p_i 79
+0 columns 1 MB 0 time 8.61e-05
+10 columns 111 MB 0.000268 time 0.000324
+20 columns 962 MB 0.116186 time 0.0075088
+30 columns 3301 MB 3.46915 time 0.224675
+40 columns 6046 MB 21.6506 time 2.20347
+50 columns 6526 MB 45.3316 time 11.7393
+60 columns 4202 MB 31.3226 time 37.1844
+70 columns 1620 MB 5.04231 time 49.2981
+80 columns 1558 MB 2.48689 time 50.1422
+cap 1558
+
+OK high_9_79
+rank 13 15 reflected p_i 79
+0 columns 1 MB 0 time 7.7e-05
+10 columns 111 MB 0.000268 time 0.0003001
+20 columns 962 MB 0.116186 time 0.0071479
+30 columns 3301 MB 3.46915 time 0.218475
+40 columns 6046 MB 21.6506 time 2.18748
+50 columns 6526 MB 45.3515 time 11.8724
+60 columns 4202 MB 31.3351 time 37.1414
+70 columns 1703 MB 5.11715 time 48.8412
+80 columns 1704 MB 3.03058 time 49.7186
+cap 1704
+
+OK high_13_79
+rank 17 11 reflected p_i 79
+0 columns 1 MB 0 time 6.84e-05
+10 columns 111 MB 0.000268 time 0.0002949
+20 columns 962 MB 0.116186 time 0.0070971
+30 columns 3301 MB 3.46915 time 0.216664
+40 columns 6046 MB 21.6506 time 2.20353
+50 columns 6526 MB 45.3514 time 11.7206
+60 columns 4202 MB 31.3388 time 37.1474
+70 columns 1800 MB 5.25365 time 48.9191
+80 columns 1801 MB 3.41615 time 49.8502
+84 columns 1801 MB 3.41615 time 50.1609
+cap 1801
+
+OK high_17_79
+rank 10 18 reflected p_i 79
+0 columns 1 MB 0 time 8.09e-05
+10 columns 111 MB 0.000268 time 0.0003427
+20 columns 962 MB 0.116186 time 0.0071593
+30 columns 3301 MB 3.46915 time 0.216956
+40 columns 6046 MB 21.6506 time 2.18559
+50 columns 6526 MB 45.3636 time 11.615
+60 columns 4202 MB 31.3435 time 37.5933
+70 columns 1942 MB 5.50633 time 49.3198
+80 columns 1988 MB 4.24906 time 50.3647
+84 columns 2006 MB 4.34473 time 50.7483
+cap 2006
+
+OK high_10_79
+rank 12 16 reflected p_i 79
+0 columns 1 MB 0 time 6.34e-05
+10 columns 111 MB 0.000268 time 0.0002848
+20 columns 962 MB 0.116186 time 0.0071135
+30 columns 3301 MB 3.46915 time 0.219227
+40 columns 6046 MB 21.6506 time 2.19806
+50 columns 6526 MB 45.3515 time 11.7604
+60 columns 4202 MB 31.3403 time 37.4151
+70 columns 1670 MB 4.94365 time 49.6152
+80 columns 1716 MB 3.08494 time 50.507
+84 columns 1734 MB 3.16429 time 50.7936
+cap 1734
+
+OK high_12_79

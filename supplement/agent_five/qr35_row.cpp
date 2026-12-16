@@ -1,0 +1,82 @@
+// Univariate polynomial row reduction, F13. Input order exact by exponent in z.
+#include <algorithm>
+#include <array>
+#include <cassert>
+#include <cstdint>
+#include <fstream>
+#include <iostream>
+#include <vector>
+#include <tuple>
+using namespace std;
+constexpr int W=81, R=290, N=52;
+using u8=uint8_t;
+struct Row {
+ array<u8,W*N> val{};
+ int lead=-1, cap=-1;
+ void find() { while(lead>=0 && val[lead]==0) --lead; }
+};
+struct State {
+ vector<Row> ps=vector<Row>(W);
+ long long count=0;
+ 
+ void add(Row r) {
+  while(r.lead>=0) {
+   auto &p=ps[r.lead%W];
+   if(p.lead<0 || p.lead>r.lead) swap(p,r);
+   if(r.lead<0) return;
+   int off=r.lead-p.lead;
+   assert(off%W==0 && off>=0);
+   int coef=r.val[r.lead];
+   int b=p.val[p.lead];
+   assert(b>=1 && b<13 && coef>0 && coef<13);
+   int x=1;
+   while ((b*x+coef)%13!=0) ++x;
+   assert(x<13);
+   for (int j=0;j<=p.lead;j++)r.val[off+j]=(r.val[off+j]+x*p.val[j])%13;
+   assert(r.val[r.lead]==0);
+   r.find();++count;
+   r.cap=max(r.cap,p.cap+off/W);
+  }
+ }
+ int residual(const array<u8,W>& wt)const {
+  int total=0;
+  for(int i=0;i<W;i++) {
+   if(ps[i].lead==-1)return -1;
+   assert(ps[i].lead%W==i && ps[i].lead/W>=wt[i]);
+   total+=ps[i].lead/W-wt[i];
+  }
+  return total;
+ }
+};
+int main(int argc,char**argv){
+ assert(argc>=2);
+ ifstream f(argv[1],ios::binary);
+ array<u8,W> wt;
+ array<u8,R> rw;
+ f.read((char*)wt.data(),W);f.read((char*)rw.data(),R);
+ vector<Row> source(R);
+ for(int n=0;n<N;n++)for(int i=0;i<R;i++)for(int j=0;j<W;j++){
+  int x=f.get();assert(x>=0 && x<13);
+  if(x){
+   int power=rw[i]-n;
+   assert(power>=wt[j]);
+   source[i].val[power*W+j]=x;
+  }
+ }
+ assert(f.get()==-1);
+ for(int i=0;i<R;i++){
+  source[i].cap=rw[i];source[i].lead=N*W-1;source[i].find();
+ }
+ if(argc>2) reverse(source.begin(),source.end());
+ else stable_sort(source.begin(),source.end(),[](const Row& r,const Row& s){return r.lead<s.lead;});
+ State st;
+ int i=0;
+ for(const auto &s:source) {
+  st.add(s);++i;
+  if(st.residual(wt)==0)break;
+ }
+ int h=0;
+ for(auto &p:st.ps)h=max(h,p.cap);
+ cout<<"input "<<i<<" residual "<<st.residual(wt)<<" reductions "<<st.count<<" cap "<<h<<endl;
+}
+

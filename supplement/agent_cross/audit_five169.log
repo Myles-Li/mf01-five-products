@@ -1,0 +1,14 @@
+exact full-polynomial reference/Jacobian obstruction g = 2 OK
+exact full-polynomial reference/Jacobian obstruction g = 4 OK
+weight 9-11-21 OK
+weight 22-24-34: g = 2 Jacobian 7
+weight 22-24-34: g = 4 Jacobian 6
+weight 48,60 symbolic in alpha,beta OK
+ordinary quadratic: true raw minors after saturation -> A
+collision over quadratic extension, determinant 11*A + 9
+cubic square: factor normalization 12
+A=0 obstruction 10
+both zero-constant subcases OK
+square zero constant: coefficients through order two OK
+quartic H14,H12 resultant and nilpotent branch OK
+quartic second scaling: independently recovered weights 2,5,8,11

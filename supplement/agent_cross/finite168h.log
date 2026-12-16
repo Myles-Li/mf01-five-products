@@ -1,0 +1,62 @@
+agent_cross/finite168h.exe agent_cross/hchart.txt 47 43 98 6
+degree 24 free 154 rel 2 piv 0 new 0 det 0 cost 0 sec 0.248989
+degree 25 free 169 rel 3 piv 0 new 0 det 0 cost 0 sec 0.250251
+degree 26 free 187 rel 4 piv 0 new 0 det 0 cost 0 sec 0.251499
+degree 27 free 202 rel 5 piv 0 new 0 det 0 cost 0 sec 0.253398
+degree 28 free 217 rel 9 piv 0 new 0 det 0 cost 0 sec 0.256276
+degree 29 free 232 rel 13 piv 0 new 0 det 0 cost 0 sec 0.260128
+degree 30 free 248 rel 17 piv 0 new 0 det 0 cost 0 sec 0.265332
+degree 31 free 262 rel 23 piv 0 new 0 det 0 cost 0 sec 0.272663
+degree 32 free 276 rel 28 piv 0 new 0 det 0 cost 0 sec 0.281611
+degree 33 free 288 rel 37 piv 0 new 0 det 0 cost 0 sec 0.293762
+degree 34 free 298 rel 47 piv 0 new 0 det 0 cost 0 sec 0.310556
+degree 35 free 305 rel 58 piv 0 new 0 det 0 cost 0 sec 0.332622
+degree 36 free 313 rel 74 piv 0 new 0 det 0 cost 0 sec 0.360734
+degree 37 free 317 rel 92 piv 0 new 0 det 0 cost 0 sec 0.398456
+degree 38 free 322 rel 112 piv 1 new 1 det 1 cost 7 sec 0.443951
+degree 39 free 326 rel 135 piv 3 new 2 det 3 cost 118 sec 0.502651
+degree 40 free 329 rel 164 piv 6 new 3 det 7 cost 475 sec 0.573834
+degree 41 free 329 rel 197 piv 8 new 2 det 10 cost 1247 sec 0.664952
+degree 42 free 332 rel 235 piv 11 new 3 det 17 cost 3188 sec 0.775481
+degree 43 free 334 rel 279 piv 14 new 3 det 27 cost 6963 sec 0.909365
+degree 44 free 336 rel 0 piv 14 new 0 det 27 cost 6963 sec 0.946859
+degree 45 free 337 rel 0 piv 14 new 0 det 27 cost 6963 sec 0.993779
+degree 46 free 340 rel 0 piv 14 new 0 det 27 cost 6963 sec 1.04388
+degree 47 free 341 rel 1 piv 15 new 1 det 29 cost 6963 sec 1.10431
+advance 60 free 366 rank 15 deg 29 cost 6963 sec 1.20355
+advance 80 free 403 rank 15 deg 29 cost 6963 sec 1.44453
+advance 98 free 437 rank 15 deg 29 cost 6963 sec 1.83932
+advance 41 free 437 rank 17 deg 30 cost 6969 sec 3.6363
+advance 43 free 437 rank 17 deg 30 cost 7026 sec 3.63813
+advance 45 free 437 rank 20 deg 38 cost 7313 sec 3.64528
+advance 47 free 437 rank 27 deg 71 cost 8165 sec 3.6621
+advance 49 free 437 rank 36 deg 115 cost 9868 sec 3.6861
+advance 51 free 437 rank 43 deg 152 cost 13206 sec 3.71991
+advance 53 free 437 rank 55 deg 204 cost 20226 sec 3.77828
+advance 55 free 437 rank 62 deg 241 cost 29538 sec 3.84599
+advance 57 free 437 rank 68 deg 292 cost 38906 sec 3.90969
+advance 59 free 437 rank 80 deg 391 cost 47630 sec 3.97323
+advance 61 free 437 rank 98 deg 575 cost 59534 sec 4.05577
+advance 63 free 437 rank 117 deg 831 cost 83438 sec 4.18758
+advance 65 free 437 rank 143 deg 1210 cost 113156 sec 4.33711
+advance 67 free 437 rank 174 deg 1762 cost 159202 sec 4.53247
+advance 69 free 437 rank 212 deg 2477 cost 234355 sec 4.81735
+advance 71 free 437 rank 258 deg 3432 cost 360146 sec 5.26063
+advance 73 free 437 rank 306 deg 4623 cost 556282 sec 5.89791
+advance 75 free 437 rank 362 deg 6164 cost 856478 sec 6.68844
+advance 77 free 437 rank 367 deg 2662 cost 4313596 sec 10.9301
+advance 79 free 437 rank 370 deg 2663 cost 4400478 sec 11.0411
+advance 81 free 437 rank 374 deg 2665 cost 4479653 sec 11.1434
+advance 83 free 437 rank 378 deg 2666 cost 4576595 sec 11.2752
+advance 85 free 437 rank 381 deg 2667 cost 4692058 sec 11.4182
+advance 87 free 437 rank 384 deg 2668 cost 4827825 sec 11.5976
+advance 89 free 437 rank 387 deg 2669 cost 4962726 sec 11.7759
+advance 91 free 437 rank 389 deg 2670 cost 5080321 sec 11.9347
+advance 93 free 437 rank 393 deg 2671 cost 5203030 sec 12.0998
+advance 95 free 437 rank 409 deg 1551 cost 9975176 sec 16.5303
+advance 97 free 437 rank 412 deg 1552 cost 10191115 sec 16.7541
+processed 6670
+advance 98 free 437 rank 417 deg 1566 cost 10414833 sec 17.0153
+test D^1 v4 u2 residual size 1240 wt 31
+test D^2 v4 u2 residual size 0 wt 0
+certified G20^2 v^4 u^2 = 0

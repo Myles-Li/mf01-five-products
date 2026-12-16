@@ -1,0 +1,8 @@
+f,q,g,r 2*a^5 + 12*a^3 + a 2*a^6 + 12*a^4 + a^2 7*a^7 + a^5 + 2*a^3 + 6*a 8*a^5 + 6*a^3 + 2*a
+f1,q1 4*a^6 + 11*a^4 + 12*a^2 + 9 3*a^5 + 9*a^3
+gcd tests for nonzero A done
+responses mod 169 checked
+[a*e^2 + 10*b*e^2 + c*e^2 + 10*c*e, 10*a*e^2 + 12*b*e^2 + 10*c*e^2 + 12*c*e + 7*e^2, 10*a*e^2 + b*e^2 + 3*c*e^2 + c*e + 3*e^2]
+A=0 checks passed
+13th power correction [5, 3, 6, 6, 11] (10*x^2 + 2*x + 3, x^6 + 9*x^5 + 10*x^4 + 9*x^3 + 3*x^2 + 6*x + 12)
+J projections [x^6 + 10*x^4 + 3*x^2 + 12, 9*x^6 + 12*x^5 + 2*x^3 + 12*x^2 + 12*x + 5, 7*x^6 + x^5 + 6*x^4 + 11*x^3 + 6*x^2 + x + 7, x^6 + 9*x^5 + 7*x^4 + 10*x^3 + 11*x^2 + 7*x + 7]

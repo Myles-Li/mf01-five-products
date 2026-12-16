@@ -1,0 +1,9 @@
+B j,e (1, [(z + 2, 8), (z, 24)])
+B regular factors (1, [(z + 3, 4), (z + 8, 4), (z + 2, 8), (z^2 + z + 2, 12), (z + 1, 34), (z^2 + 8*z + 1, 42), (z, 228)])
+factor z + 3 t-gcd 12*t
+factor z + 8 t-gcd 4*t
+factor z + 2 t-gcd 11*t^4
+factor z^2 + z + 2 t-gcd 4*t*z + 6*t + 11*z + 12
+factor z + 1 t-gcd 10*t
+factor z^2 + 8*z + 1 t-gcd 7*t*z + t + 7*z + 1
+B collision 3*t^2*z + 9*t^2 + 4*t*z + 11*t + 12*z + 10 10*t^2*z + 4*t^2 + 4*t*z + 6*t + 7*z + 2 resultant 10*z + 6

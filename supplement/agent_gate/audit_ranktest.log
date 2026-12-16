@@ -1,0 +1,4 @@
+triangular ring 1 80 79 expected 420 verified
+triangular ring 2 81 79 expected 210 verified
+triangular ring 1 51 223 expected 420 verified
+OK tests

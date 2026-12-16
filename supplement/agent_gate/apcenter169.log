@@ -1,0 +1,6 @@
+Jacobian rows and even obstruction 11,7 checked
+[6, 11, 7, 12,  0,  0]
+[2,  6, 0,  0,  0,  0]
+[6, 12, 3, 10, 12,  0]
+[6,  7, 2, 10, 10, 12]
+Hermite rows 6,4,3,5, endpoint coefficients 6,7,6, tilt 2 and cube roots checked

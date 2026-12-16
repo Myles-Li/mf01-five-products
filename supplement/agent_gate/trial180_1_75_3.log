@@ -1,0 +1,33 @@
+d 45 added 5 rank 5 dim 2261 res 2256 time 0.1239
+d 46 added 14 rank 19 dim 2265 res 2246 time 0.124452
+d 47 added 27 rank 46 dim 2268 res 2222 time 0.125776
+d 48 added 37 rank 83 dim 2273 res 2190 time 0.12841
+d 49 added 50 rank 133 dim 2276 res 2143 time 0.13327
+d 50 added 57 rank 190 dim 2280 res 2090 time 0.138591
+d 51 added 68 rank 258 dim 2283 res 2025 time 0.146398
+d 52 added 75 rank 333 dim 2288 res 1955 time 0.157657
+d 53 added 85 rank 418 dim 2291 res 1873 time 0.171546
+d 54 added 89 rank 507 dim 2295 res 1788 time 0.188706
+d 55 added 96 rank 603 dim 2298 res 1695 time 0.209685
+d 56 added 98 rank 701 dim 2303 res 1602 time 0.234127
+d 57 added 105 rank 806 dim 2306 res 1500 time 0.263033
+d 58 added 103 rank 909 dim 2310 res 1401 time 0.304074
+d 59 added 106 rank 1015 dim 2313 res 1298 time 0.338608
+d 60 added 103 rank 1118 dim 2318 res 1200 time 0.37598
+d 61 added 104 rank 1222 dim 2321 res 1099 time 0.415147
+d 62 added 96 rank 1318 dim 2325 res 1007 time 0.460796
+d 63 added 94 rank 1412 dim 2328 res 916 time 0.502828
+d 64 added 87 rank 1499 dim 2333 res 834 time 0.543353
+d 65 added 84 rank 1583 dim 2336 res 753 time 0.584999
+d 66 added 72 rank 1655 dim 2340 res 685 time 0.623108
+d 67 added 67 rank 1722 dim 2343 res 621 time 0.659136
+d 68 added 55 rank 1777 dim 2348 res 571 time 0.693236
+d 69 added 51 rank 1828 dim 2351 res 523 time 0.72407
+d 70 added 39 rank 1867 dim 2355 res 488 time 0.750806
+d 71 added 33 rank 1900 dim 2358 res 458 time 0.774957
+d 72 added 24 rank 1924 dim 2363 res 439 time 0.795109
+d 73 added 14 rank 1938 dim 2366 res 428 time 0.815351
+d 74 added 4 rank 1942 dim 2370 res 428 time 0.830804
+d 75 added 4 rank 1946 dim 2373 res 427 time 0.839914
+minor 1946 det 7 rows 115219 columns 61926 degree bound 26646
+time 0.9028600000310689 peakMiB 17.98828125 exit 0

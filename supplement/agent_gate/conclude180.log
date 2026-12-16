@@ -1,0 +1,15 @@
+degrees d0/d/regular/raw exception 16533 16533 16418 115
+degrees H,C [87, 90, 87, 81, 65] [16532, 16532, 16532, 16532, 16532]
+possible exception degree 115
+T values [(0, 19), (2, 18), (4, 17), (6, 6), (8, 4), (10, 33), (11, 3), (12, 15)] nonlinear degree 0
+degrees high / determinant / both 16355 13 13
+before regular restrictions degree 13
+T values [(3, 13)] nonlinear degree 0
+gcd(m,det)=gcd(m,g)=(Y-2)^13; z,c,d,e,g at T=3 are 5,1,10,0,0
+after z nonzero 13
+after g nonzero 0
+after e nonzero 0
+after Qz nonzero 0
+after regular restrictions degree 0
+all remaining degree 115
+T values [(0, 19), (2, 18), (4, 17), (6, 6), (8, 4), (10, 33), (11, 3), (12, 15)] nonlinear degree 0

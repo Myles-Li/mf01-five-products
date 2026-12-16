@@ -1,0 +1,9 @@
+✔ [2469/2469] Built NLA.MF01.StrictFour (2.8s)
+Build completed successfully (2469 jobs).
+'MF01.Hermite19.no_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.impossible_8_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.impossible_9_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.contact_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.strict_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.strict_four_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+Source checks passed.

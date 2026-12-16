@@ -1,0 +1,394 @@
+regular degree 16405
+high degree 16342
+determinant degree 0
+remaining degree 0
+180 terminal substitution passed 16533 16418
+running [local command omitted]
+1 six targets checked
+1 17 all nine relations checked
+1 19 all nine relations checked
+1 21 all nine relations checked
+1 25 all nine relations checked
+running [local command omitted]
+p=0 z=1 weight 67 terms 7946 both charts verified
+T=11 z=8 all coordinates verified. Scaled determinant 11
+T 0 weight 70 terms 18165 both charts verified
+T 2 weight 70 terms 17803 both charts verified
+T 4 weight 72 terms 19167 both charts verified
+T 6 weight 73 terms 19972 both charts verified
+T 8 weight 73 terms 19955 both charts verified
+T 10 weight 67 terms 15825 both charts verified
+T 11 weight 73 terms 19965 both charts verified
+T 12 weight 73 terms 19985 both charts verified
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+present180.cpp
+running [local command omitted]
+d 0 y 1 total 1 mon 1 dep 0 use 0 sec 0.912281
+d 1 y 1 total 2 mon 1 dep 0 use 0 sec 0.912333
+d 2 y 1 total 3 mon 1 dep 0 use 0 sec 0.912341
+d 3 y 2 total 5 mon 2 dep 0 use 0 sec 0.912347
+d 4 y 3 total 8 mon 3 dep 0 use 0 sec 0.912353
+d 5 y 4 total 12 mon 4 dep 0 use 0 sec 0.912359
+d 6 y 6 total 18 mon 6 dep 0 use 0 sec 0.912365
+d 7 y 7 total 25 mon 7 dep 0 use 0 sec 0.912371
+d 8 y 9 total 34 mon 9 dep 0 use 0 sec 0.912377
+d 9 y 11 total 45 mon 11 dep 0 use 0 sec 0.912383
+d 10 y 14 total 59 mon 14 dep 0 use 0 sec 0.912389
+d 11 y 17 total 76 mon 17 dep 0 use 0 sec 0.912395
+d 12 y 21 total 97 mon 21 dep 0 use 0 sec 0.912401
+d 13 y 24 total 121 mon 24 dep 0 use 0 sec 0.912407
+d 14 y 28 total 149 mon 28 dep 0 use 0 sec 0.912413
+d 15 y 33 total 182 mon 33 dep 0 use 0 sec 0.912419
+d 16 y 39 total 221 mon 39 dep 0 use 0 sec 0.912425
+d 17 y 43 total 264 mon 44 dep 0 use 0 sec 0.912473
+d 18 y 49 total 313 mon 50 dep 0 use 0 sec 0.912509
+d 19 y 54 total 367 mon 56 dep 0 use 0 sec 0.912657
+d 20 y 61 total 428 mon 64 dep 0 use 0 sec 0.912938
+d 21 y 66 total 494 mon 71 dep 0 use 0 sec 0.91325
+d 22 y 72 total 566 mon 79 dep 0 use 0 sec 0.913706
+d 23 y 77 total 643 mon 87 dep 0 use 0 sec 0.91453
+d 24 y 83 total 726 mon 96 dep 0 use 0 sec 0.915677
+d 25 y 86 total 812 mon 105 dep 0 use 0 sec 0.917755
+d 26 y 92 total 904 mon 115 dep 0 use 0 sec 0.920664
+d 27 y 95 total 999 mon 125 dep 0 use 0 sec 0.925203
+d 28 y 99 total 1098 mon 136 dep 0 use 0 sec 0.932095
+d 29 y 99 total 1197 mon 146 dep 0 use 0 sec 0.942829
+d 30 y 102 total 1299 mon 158 dep 0 use 0 sec 0.953801
+d 31 y 101 total 1400 mon 170 dep 0 use 0 sec 0.966875
+d 32 y 102 total 1502 mon 183 dep 0 use 0 sec 0.985678
+d 33 y 98 total 1600 mon 195 dep 0 use 0 sec 1.01283
+d 34 y 96 total 1696 mon 208 dep 0 use 0 sec 1.05029
+d 35 y 91 total 1787 mon 222 dep 0 use 0 sec 1.10353
+d 36 y 88 total 1875 mon 237 dep 1 use 0 sec 1.17992
+d 37 y 78 total 1953 mon 251 dep 1 use 0 sec 1.29026
+d 38 y 73 total 2026 mon 266 dep 2 use 0 sec 1.45067
+d 39 y 63 total 2089 mon 281 dep 3 use 0 sec 1.6687
+d 40 y 56 total 2145 mon 298 dep 5 use 0 sec 1.95329
+d 41 y 43 total 2188 mon 314 dep 7 use 0 sec 2.32888
+d 42 y 35 total 2223 mon 331 dep 11 use 0 sec 2.82704
+d 43 y 22 total 2245 mon 348 dep 14 use 0 sec 3.51244
+d 44 y 13 total 2258 mon 366 dep 20 use 0 sec 4.37652
+d 45 y 3 total 2261 mon 384 dep 30 use 8 sec 5.57803
+d 46 y 4 total 2265 mon 403 dep 48 use 19 sec 7.07717
+d 47 y 3 total 2268 mon 422 dep 69 use 63 sec 8.96652
+d 48 y 5 total 2273 mon 442 dep 91 use 91 sec 11.317
+d 49 y 3 total 2276 mon 461 dep 115 use 115 sec 14.2744
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+poly180.cpp
+running [local command omitted]
+rows 200 time 0.509366
+rows 400 time 1.08113
+rows 600 time 1.76378
+rows 800 time 2.55336
+rows 1000 time 3.3958
+rows 1200 time 4.32
+rows 1400 time 5.35117
+rows 1600 time 6.51824
+rows 1800 time 7.8512
+matrix 1946 x 2373 terms 66125634 seconds 9.16389
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+all180.cpp
+running [local command omitted]
+initialized 3.14418
+1000 coefficients checked 13.5308
+2000 coefficients checked 23.6552
+3000 coefficients checked 33.823
+4000 coefficients checked 44.2
+5000 coefficients checked 54.8194
+6000 coefficients checked 64.7215
+7000 coefficients checked 74.5808
+8000 coefficients checked 84.328
+9000 coefficients checked 93.996
+10000 coefficients checked 104.255
+11000 coefficients checked 114.345
+12000 coefficients checked 124.066
+13000 coefficients checked 134.335
+14000 coefficients checked 144.401
+15000 coefficients checked 154.292
+16000 coefficients checked 164.643
+17000 coefficients checked 174.994
+18000 coefficients checked 185.75
+19000 coefficients checked 196.038
+20000 coefficients checked 206.123
+21000 coefficients checked 216.328
+22000 coefficients checked 226.676
+23000 coefficients checked 237.265
+24000 coefficients checked 247.873
+25000 coefficients checked 258.067
+26000 coefficients checked 268.208
+All six polynomial identities verified on 2373 columns through coefficient 26675 in 275.012 seconds.
+180 rebuilt and checked all columns
+regular degree 19043
+high degree 18995
+determinant degree 0
+remaining degree 0
+176 terminal substitution passed 19159 19052
+running [local command omitted]
+2 six targets checked
+2 17 all nine relations checked
+2 19 all nine relations checked
+2 21 all nine relations checked
+2 25 all nine relations checked
+running [local command omitted]
+verified 0 target 1 weight 68 terms 8341
+verified 1 target 5 weight 69 terms 8708
+verified 1 target 6 weight 69 terms 8656
+verified 1 target 7 weight 69 terms 8640
+verified 1 target 8 weight 69 terms 8672
+verified 1 target 9 weight 69 terms 8686
+verified 2 target 0 weight 69 terms 8604
+verified 3 target 0 weight 69 terms 8614
+verified 4 target 0 weight 69 terms 8736
+verified 5 target 0 weight 69 terms 8722
+verified 6 target 0 weight 69 terms 8740
+verified 7 target 0 weight 69 terms 8668
+verified 8 target 0 weight 70 terms 8547
+verified 9 target 1 weight 65 terms 7309
+verified 10 target 1 weight 69 terms 8588
+verified 11 target 0 weight 69 terms 8554
+verified 12 target 0 weight 69 terms 8664
+running [local command omitted]
+T 0 weight 73 terms 20104 both charts verified
+T 2 weight 72 terms 19433 both charts verified
+T 7 weight 75 terms 21191 both charts verified
+T 8 weight 75 terms 21167 both charts verified
+T 9 weight 74 terms 20849 both charts verified
+T 10 weight 69 terms 17261 both charts verified
+T 12 weight 72 terms 19306 both charts verified
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+present.cpp
+running [local command omitted]
+d 0 y 1 total 1 mon 1 dep 0 use 0 sec 0.947437
+d 1 y 1 total 2 mon 1 dep 0 use 0 sec 0.947488
+d 2 y 1 total 3 mon 1 dep 0 use 0 sec 0.947495
+d 3 y 2 total 5 mon 2 dep 0 use 0 sec 0.947501
+d 4 y 3 total 8 mon 3 dep 0 use 0 sec 0.947507
+d 5 y 4 total 12 mon 4 dep 0 use 0 sec 0.947513
+d 6 y 6 total 18 mon 6 dep 0 use 0 sec 0.947519
+d 7 y 7 total 25 mon 7 dep 0 use 0 sec 0.947524
+d 8 y 9 total 34 mon 9 dep 0 use 0 sec 0.94753
+d 9 y 11 total 45 mon 11 dep 0 use 0 sec 0.947537
+d 10 y 14 total 59 mon 14 dep 0 use 0 sec 0.947542
+d 11 y 17 total 76 mon 17 dep 0 use 0 sec 0.947549
+d 12 y 21 total 97 mon 21 dep 0 use 0 sec 0.947554
+d 13 y 24 total 121 mon 24 dep 0 use 0 sec 0.94756
+d 14 y 28 total 149 mon 28 dep 0 use 0 sec 0.947566
+d 15 y 33 total 182 mon 33 dep 0 use 0 sec 0.947572
+d 16 y 39 total 221 mon 39 dep 0 use 0 sec 0.947578
+d 17 y 43 total 264 mon 44 dep 0 use 0 sec 0.947622
+d 18 y 49 total 313 mon 50 dep 0 use 0 sec 0.947658
+d 19 y 54 total 367 mon 56 dep 0 use 0 sec 0.947774
+d 20 y 61 total 428 mon 64 dep 0 use 0 sec 0.947935
+d 21 y 66 total 494 mon 71 dep 0 use 0 sec 0.94815
+d 22 y 72 total 566 mon 79 dep 0 use 0 sec 0.94852
+d 23 y 77 total 643 mon 87 dep 0 use 0 sec 0.949006
+d 24 y 83 total 726 mon 96 dep 0 use 0 sec 0.949766
+d 25 y 86 total 812 mon 105 dep 0 use 0 sec 0.950933
+d 26 y 92 total 904 mon 115 dep 0 use 0 sec 0.952382
+d 27 y 95 total 999 mon 125 dep 0 use 0 sec 0.954775
+d 28 y 99 total 1098 mon 136 dep 0 use 0 sec 0.958315
+d 29 y 99 total 1197 mon 146 dep 0 use 0 sec 0.963441
+d 30 y 102 total 1299 mon 158 dep 0 use 0 sec 0.971175
+d 31 y 101 total 1400 mon 170 dep 0 use 0 sec 0.983342
+d 32 y 102 total 1502 mon 183 dep 0 use 0 sec 1.0008
+d 33 y 98 total 1600 mon 195 dep 0 use 0 sec 1.02701
+d 34 y 96 total 1696 mon 208 dep 0 use 0 sec 1.06428
+d 35 y 91 total 1787 mon 222 dep 0 use 0 sec 1.11821
+d 36 y 88 total 1875 mon 237 dep 1 use 0 sec 1.19661
+d 37 y 78 total 1953 mon 251 dep 1 use 0 sec 1.30667
+d 38 y 73 total 2026 mon 266 dep 2 use 0 sec 1.45815
+d 39 y 63 total 2089 mon 281 dep 3 use 0 sec 1.67185
+d 40 y 56 total 2145 mon 298 dep 5 use 0 sec 1.95786
+d 41 y 43 total 2188 mon 314 dep 7 use 0 sec 2.34785
+d 42 y 35 total 2223 mon 331 dep 11 use 0 sec 2.83569
+d 43 y 22 total 2245 mon 348 dep 14 use 0 sec 3.4829
+d 44 y 13 total 2258 mon 366 dep 20 use 0 sec 4.29192
+d 45 y 2 total 2260 mon 384 dep 29 use 7 sec 5.47429
+d 46 y 3 total 2263 mon 403 dep 47 use 18 sec 6.93885
+d 47 y 2 total 2265 mon 422 dep 68 use 68 sec 8.82034
+d 48 y 4 total 2269 mon 442 dep 90 use 90 sec 11.0946
+d 49 y 2 total 2271 mon 461 dep 114 use 114 sec 13.8224
+d 50 y 3 total 2274 mon 482 dep 137 use 137 sec 17.0964
+d 51 y 2 total 2276 mon 503 dep 163 use 163 sec 20.9492
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+polymat.cpp
+running [local command omitted]
+rows 200 time 0.340123
+rows 400 time 0.764714
+rows 600 time 1.44451
+rows 800 time 2.1906
+rows 1000 time 3.00704
+rows 1200 time 3.89136
+rows 1400 time 4.91173
+rows 1600 time 6.03238
+rows 1800 time 7.24773
+rows 2000 time 8.67291
+matrix 2098 x 2342 terms 72998937 seconds 9.59277
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+checkall.cpp
+running [local command omitted]
+initialized 3.71319
+1000 coefficients checked 14.7106
+2000 coefficients checked 25.7256
+3000 coefficients checked 36.5707
+4000 coefficients checked 47.5053
+5000 coefficients checked 58.4482
+6000 coefficients checked 69.4953
+7000 coefficients checked 80.8239
+8000 coefficients checked 92.3752
+9000 coefficients checked 103.967
+10000 coefficients checked 115.264
+11000 coefficients checked 126.59
+12000 coefficients checked 137.889
+13000 coefficients checked 148.85
+14000 coefficients checked 159.846
+15000 coefficients checked 170.551
+16000 coefficients checked 181.71
+17000 coefficients checked 192.682
+18000 coefficients checked 203.62
+19000 coefficients checked 214.594
+20000 coefficients checked 225.566
+21000 coefficients checked 236.973
+22000 coefficients checked 248.56
+23000 coefficients checked 259.505
+24000 coefficients checked 270.601
+25000 coefficients checked 281.407
+26000 coefficients checked 292.336
+27000 coefficients checked 303.297
+28000 coefficients checked 314.493
+29000 coefficients checked 325.62
+30000 coefficients checked 336.826
+31000 coefficients checked 347.87
+All six polynomial identities verified on 2342 columns through coefficient 31188 in 349.973 seconds.
+176 rebuilt and checked all columns
+regular degree 18291
+high degree 18243
+determinant degree 0
+remaining degree 0
+170 terminal substitution passed 18390 18292
+running [local command omitted]
+3 six targets checked
+3 17 all nine relations checked
+3 19 all nine relations checked
+3 21 all nine relations checked
+3 25 all nine relations checked
+running [local command omitted]
+verified 1 target 0 weight 69 terms 8461
+running [local command omitted]
+T=8 z=1 ge=0 verified, both t charts
+T 0 weight 72 terms 19422 both charts verified
+T 1 weight 72 terms 19221 both charts verified
+T 2 weight 72 terms 19345 both charts verified
+T 3 weight 75 terms 21081 both charts verified
+T 4 weight 75 terms 21154 both charts verified
+T 5 weight 75 terms 21141 both charts verified
+T 6 weight 75 terms 21154 both charts verified
+T 7 weight 75 terms 21150 both charts verified
+T 8 weight 75 terms 21177 both charts verified
+T 9 weight 74 terms 20797 both charts verified
+T 10 weight 68 terms 16633 both charts verified
+T 11 weight 75 terms 21170 both charts verified
+T 12 weight 75 terms 21123 both charts verified
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+present.cpp
+running [local command omitted]
+d 0 y 1 total 1 mon 1 dep 0 use 0 sec 0.81547
+d 1 y 1 total 2 mon 1 dep 0 use 0 sec 0.815519
+d 2 y 1 total 3 mon 1 dep 0 use 0 sec 0.815527
+d 3 y 2 total 5 mon 2 dep 0 use 0 sec 0.815533
+d 4 y 3 total 8 mon 3 dep 0 use 0 sec 0.815539
+d 5 y 4 total 12 mon 4 dep 0 use 0 sec 0.815545
+d 6 y 6 total 18 mon 6 dep 0 use 0 sec 0.81555
+d 7 y 7 total 25 mon 7 dep 0 use 0 sec 0.815556
+d 8 y 9 total 34 mon 9 dep 0 use 0 sec 0.815562
+d 9 y 11 total 45 mon 11 dep 0 use 0 sec 0.815567
+d 10 y 14 total 59 mon 14 dep 0 use 0 sec 0.815573
+d 11 y 17 total 76 mon 17 dep 0 use 0 sec 0.815582
+d 12 y 21 total 97 mon 21 dep 0 use 0 sec 0.815588
+d 13 y 24 total 121 mon 24 dep 0 use 0 sec 0.815594
+d 14 y 28 total 149 mon 28 dep 0 use 0 sec 0.8156
+d 15 y 33 total 182 mon 33 dep 0 use 0 sec 0.815609
+d 16 y 39 total 221 mon 39 dep 0 use 0 sec 0.81562
+d 17 y 43 total 264 mon 44 dep 0 use 0 sec 0.81566
+d 18 y 49 total 313 mon 50 dep 0 use 0 sec 0.815708
+d 19 y 54 total 367 mon 56 dep 0 use 0 sec 0.815777
+d 20 y 61 total 428 mon 64 dep 0 use 0 sec 0.815884
+d 21 y 66 total 494 mon 71 dep 0 use 0 sec 0.816107
+d 22 y 72 total 566 mon 79 dep 0 use 0 sec 0.81643
+d 23 y 77 total 643 mon 87 dep 0 use 0 sec 0.816832
+d 24 y 83 total 726 mon 96 dep 0 use 0 sec 0.817412
+d 25 y 86 total 812 mon 105 dep 0 use 0 sec 0.81847
+d 26 y 92 total 904 mon 115 dep 0 use 0 sec 0.819929
+d 27 y 95 total 999 mon 125 dep 0 use 0 sec 0.822166
+d 28 y 99 total 1098 mon 136 dep 0 use 0 sec 0.825856
+d 29 y 99 total 1197 mon 146 dep 0 use 0 sec 0.831031
+d 30 y 102 total 1299 mon 158 dep 0 use 0 sec 0.838533
+d 31 y 101 total 1400 mon 170 dep 0 use 0 sec 0.850414
+d 32 y 102 total 1502 mon 183 dep 0 use 0 sec 0.867497
+d 33 y 98 total 1600 mon 195 dep 0 use 0 sec 0.893188
+d 34 y 96 total 1696 mon 208 dep 0 use 0 sec 0.929918
+d 35 y 91 total 1787 mon 222 dep 0 use 0 sec 0.98446
+d 36 y 88 total 1875 mon 237 dep 1 use 0 sec 1.06208
+d 37 y 78 total 1953 mon 251 dep 1 use 0 sec 1.17351
+d 38 y 73 total 2026 mon 266 dep 2 use 0 sec 1.32464
+d 39 y 63 total 2089 mon 281 dep 3 use 0 sec 1.54979
+d 40 y 56 total 2145 mon 298 dep 5 use 0 sec 1.82356
+d 41 y 43 total 2188 mon 314 dep 7 use 0 sec 2.20145
+d 42 y 35 total 2223 mon 331 dep 11 use 0 sec 2.68969
+d 43 y 22 total 2245 mon 348 dep 14 use 0 sec 3.34045
+d 44 y 13 total 2258 mon 366 dep 20 use 0 sec 4.14832
+d 45 y 2 total 2260 mon 384 dep 29 use 7 sec 5.33699
+d 46 y 3 total 2263 mon 403 dep 47 use 18 sec 6.80958
+d 47 y 2 total 2265 mon 422 dep 68 use 68 sec 8.65272
+d 48 y 4 total 2269 mon 442 dep 90 use 90 sec 10.9194
+d 49 y 2 total 2271 mon 461 dep 114 use 114 sec 13.6645
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+polymat.cpp
+running [local command omitted]
+rows 200 time 0.513086
+rows 400 time 1.08705
+rows 600 time 1.7809
+rows 800 time 2.52347
+rows 1000 time 3.33617
+rows 1200 time 4.22081
+rows 1400 time 5.21092
+rows 1600 time 6.32874
+rows 1800 time 7.56646
+rows 2000 time 9.14619
+matrix 2046 x 2342 terms 70545413 seconds 9.66683
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+checkall.cpp
+running [local command omitted]
+initialized 3.53619
+1000 coefficients checked 14.2567
+2000 coefficients checked 25.088
+3000 coefficients checked 35.8137
+4000 coefficients checked 46.6719
+5000 coefficients checked 57.4179
+6000 coefficients checked 67.8836
+7000 coefficients checked 78.4326
+8000 coefficients checked 89.0815
+9000 coefficients checked 99.8293
+10000 coefficients checked 110.628
+11000 coefficients checked 122.034
+12000 coefficients checked 133.39
+13000 coefficients checked 144.198
+14000 coefficients checked 154.516
+15000 coefficients checked 165.21
+16000 coefficients checked 176.467
+17000 coefficients checked 187.524
+18000 coefficients checked 197.858
+19000 coefficients checked 208.354
+20000 coefficients checked 218.68
+21000 coefficients checked 229.607
+22000 coefficients checked 240.803
+23000 coefficients checked 251.528
+24000 coefficients checked 262.232
+25000 coefficients checked 272.879
+26000 coefficients checked 283.712
+27000 coefficients checked 294.533
+28000 coefficients checked 305.522
+29000 coefficients checked 316.601
+All six polynomial identities verified on 2342 columns through coefficient 29795 in 325.331 seconds.
+170 rebuilt and checked all columns
+Checks passed for mode full

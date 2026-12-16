@@ -1,0 +1,5 @@
+k=1 Q=(7,5,2,1,6) g=2 D=8 L=(0,0,1,3) j=(3,8,4) eta=(9,10,7) q=(0,0,7) cross=(0,0,9) det=11 conic=0 projective=0
+k=1 Q=316368 unknowns=3796416 | D0=24336 both0=1868 J=291965 J_D0=22416 G15=22274 G14=1660 G13=122 Lrow=8 Erow=1 zeroL=0 projective=0
+k=2 Q=(1,10,12,9,7) g=8 D=8 L=(7,8,12,8) j=(0,4,2) eta=(2,1,0) q=(6,7,4) cross=(7,5,11) det=9 conic=0 projective=0
+k=2 Q=316368 unknowns=3796416 | D0=24336 both0=1854 J=291982 J_D0=22248 G15=22757 G14=1669 G13=145 Lrow=13 Erow=1 zeroL=0 projective=0
+k=3 Q=316368 unknowns=3796416 | D0=24336 both0=1850 J=291721 J_D0=22200 G15=22424 G14=1683 G13=128 Lrow=8 Erow=0 zeroL=0 projective=0

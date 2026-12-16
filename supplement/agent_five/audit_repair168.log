@@ -1,0 +1,9 @@
+order, bytes, degrees verified 221163452 [104, 107, 108, 109, 110, 111, 117] 36247 83
+input degrees [36247, 36247, 44, 43, 41, 39, 38, 17, 36246, 36246, 36246, 36246, 36246, 36246]
+repair in.meta in.bin in.fac too_short.fac 143 tail correction exceeds budget for target=0 next_probe=1
+repair in.meta in.bin in.fac out.fac 144 VERIFIED 7 identities on all 50 columns through coefficient 319, 0.211s
+corrected file checked, correction slots [144, 83, 61, 141, 140, 0, 135]
+Exact export and direct polynomial product verified for all 350 entries.
+verify in.meta in.bin out.fac -1 VERIFIED 7 identities on all 50 columns through coefficient 311, 0.009s
+verify in.meta bad.bin out.fac -1 nonzero identity term=0 variable=6 column=48 residue=2
+

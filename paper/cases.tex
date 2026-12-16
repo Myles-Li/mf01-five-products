@@ -1,0 +1,146 @@
+
+\start{The two thresholds of sum 27}
+Write the orders as $(13-k,14+k)$ for $k=2,3$, and include $k=1$ as a check.
+The reduction to the ordinary case is a substantive part of the proof. We use the
+following three auxiliary results of the supplement, in order.
+\begin{enumerate}
+\item With endpoints $0,1$, monic output and zero constant, the coefficients are
+integral at 13. Indeed, if any coefficient has negative valuation, the endpoint
+division in \doc{SQUARE27_UNIT.md} shows that some $p_i=[x^{32-i}]P$ for $1\le i\le6$
+does. Scale to $z^{32}P(x/z)$ with $\nu z=\max_{1\le i\le6}(-\nu p_i/i)>0$.
+The endpoints then coalesce and $\bar P=x^{26}M$, $M\ne x^6$.
+The exclusions of the three families \eqref{families} in this position are indexed in
+\doc{INFINITY27.md}. The late quartic coefficient requires the correction in \doc{L4_FIX.md}.
+\item After reduction, the lower order stays below 13 by \doc{FINITE27.md}.
+Equal endpoint values would give a common factorization by both endpoint powers.
+The corresponding cases are excluded in \doc{FINITE27_EQUAL.md}.
+\item A gain of order at either end would give sum at least 28 over the residue field.
+The overlap calculation in \doc{FINITE27_OVERLAP.md} excludes that possibility.
+\end{enumerate}
+Thus, allowing a unit separation $z$, we have over $\overline{\F}_{13}$
+\begin{align*}
+ P&=x^{13-k}(x-z)^{14+k}Q+g(x^{26}-2z^{13}x^{13}),\\
+ Q&=x^5+A x^4+B x^3+cx^2+dx+e,\qquad zegQ(z)\ne0 .
+\end{align*}
+Indeed the parenthesis equals $(x-z)^{26}-z^{26}$. Choose $g$ to match the
+second value. Subtraction preserves both first nonzero jets. Apply the six equations and the determinant condition of Lemma 3 to this output.
+
+\head{Polynomial certificates.} The zero slices are treated separately for
+\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/supplement/FIXED_T180.md}{score 180},
+\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/supplement/agent_cross/q4/SLICE.md}{score 176}
+and \href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/supplement/agent_cross/q4_170/MIGRATION.md}{score 170}.
+Scale the nonzero quantity in the third column to 1.
+\begin{center}\small
+\begin{tabular}{@{}crclrr@{}}
+\toprule
+$k$ & Score & Scale & Variable $Y$ & Matrix size & Last coefficient\\
+\midrule
+1&180&$A-2z$&$B-3z^2-1$&$1946\times2373$&26675\\
+2&176&$A-2z$&$B-3z^2-1$&$2098\times2342$&31188\\
+3&170&$A-z$&$B-6$&$2046\times2342$&29795\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the matrix $M(Y)$ and monomial column $w$, $Mw=0$ and the six target rows
+satisfy $b_iw=gz^{16}(1,z,c,d,e,g)_i$, starting at index zero.
+The all-column checks in \doc{REPLAY27.md} put $D b_0$ and $H_i b_i-C_i b_0$
+in the polynomial row span. Thus $D=0$ and $H_i x_i=C_i$ for the five coordinates.
+Removing all denominator factors and substituting as in Section 11 leaves only
+fixed slices, excluded by the corresponding \texttt{FIXED\_T} certificates.
+These gcd tests cover algebraic extensions. They do not require the eliminant to be square-free.
+
+\start{The balanced threshold}
+\head{Completion of the sextic test.} With $\gamma=0$ use the translated variable
+$y$ of Section 6. Write $M=y^6+by^4+cy^3+dy^2+ey+f$ and $A=[y^{12}]G$.
+Since $(P_0/M)'=0$, comparison of the two top degrees in
+$MG'-M'G=S(2MS'-M'S)$ gives $2MS'-M'S=6Ay$.
+For $A=0$, $G/M$ has zero derivative and numerator and denominator of degrees
+below 13, hence is constant. In original coordinates $S^2=(x^{26}+\kappa)M$.
+Parity of multiplicities gives the first or second family of \eqref{families}.
+
+Otherwise $(SM^6)'=3AyM^5$. The missing powers 25 and 12 in a derivative give
+$[z^6]W^5=[z^{19}]W^5=0$ for $W=1+bz^2+cz^3+dz^4+ez^5+fz^6$.
+The first gives $f=-4bd-2c^2-2b^3$. Expanding $(G/M)'=6AyS/M^2$
+through the first six terms and imposing $[y^{-1}]G/B=0$ gives $8e+7bc=0$.
+Row 9 then gives $c(3bd+3c^2-b^3)=0$. If $c\ne0$, normalize $b=1$
+and put $d=1/3-c^2$. For $s_i=[z^i]\sqrt W$, eliminating $u$ between
+$s_{17}=us_4$ and $s_{18}=us_5$ gives a polynomial with gcd $c$ against
+$[z^{19}]W^5$ (\doc{FROB13.md}, Section 4). Thus $c=e=0$. If $u\ne0$,
+rows 17 and 19 force $s_4=s_6=0$, whence $W=(1+bz^2/2)^2$ and $A=0$.
+Consequently $u=h=0$, giving the last family of \eqref{families}.
+
+\head{Application to $(13,13)$.} At endpoints $\pm Z$, up to a constant, write
+\[
+ P=(x^2-Z^2)^{13}M+gH,\qquad H'=13(x^2-Z^2)^{12},\quad H(0)=0.
+\]
+The gap determines $g\ne0$. It is an independent parameter here. The term in
+$x^{13}$ of $H$ is a unit times $Z^{12}$, and all other terms carry a factor 13.
+For $M_i=[x^{6-i}]M$, rescale by the minimum of
+$\nu Z,\ \nu M_i/i,\ (1+\nu g)/7,\ (\nu g+12\nu Z)/19$.
+The integrality of $13g$ and $gZ^{12}$ suffices. If $\bar Z=0$, the unit case for
+$13g$ must first be excluded by \doc{agent_gate/V169_FULL.md} and its zero-leading-coefficient
+case. The sextic test then forces $\overline{gZ^{12}}=0$.
+
+\head{Four remaining families.} The lifting proofs collected in \doc{MAP169.md} reduce the separated case to
+$x^6,(x^2-1)^3$ and the coalescing case to $x^6+x^2,x^2(x^2+1)^2$ up to scaling.
+The four exclusions are indexed there under the origin, endpoint triple,
+arithmetic progression and square cases. The coalescing calculation allows
+$-1<\nu g<0$. In the triple case division by $L_4$ can lose precision when
+$\nu L_4>\nu L_2$. The corrected argument in \doc{agent_five/L4_PATCH.md}
+retains the amplified term. On the unequal finite branch it gives $9(v-1)\ne0$
+for $v^5=1,\ v\ne1$. Here $v$ denotes the ratio of the two leading terms.
+
+\head{Why precision matters.} A typical term after eliminating the first row of the
+last product is $(2L_2-L_4B_6)(L_2/L_4)e_5/e_6$, where $e_i$ here denotes
+the coefficient of degree $i$ in $E^*$. Even if $e_6$ is a unit, a small $e_5$
+alone need not suppress this term. The corrected proofs return to the undivided
+rows when $L_4$ arrives later than $L_2$.
+
+\start{Three residue cases for orders 12 and 14}
+Place the higher-order end at 0, the other at $-z$, and subtract the higher value.
+Define $K(0)=0$, $K'=13x^{12}(x+z)^{12}$. There is a monic sextic $M$ with
+\begin{equation}
+ P=x^{13}(x+z)^{13}M+u x^{13}(x+z)^{12}+gK,\qquad
+ u+g=-zM(0). \label{split}
+\end{equation}
+Indeed $K(-z)$ is a unit times $z^{25}$ by integration and reduction.
+Subtract the unique multiple of $K$ matching the gap. The result is divisible by
+$x^{13}(x+z)^{12}$. Division of its monic septic quotient by $x+z$ gives $M,u$.
+The missing thirteenth coefficient at 0 gives the displayed constraint.
+
+Put $v=u+13g/25$. Rescale by the minimum of $\nu z$, $\nu M_i/i$ for $1\le i\le6$,
+and $\nu v/7$. Then $z,M_i,v$ are integral and at least one is a unit.
+Since $g=-25(v+zM(0))/12$, both $g$ and $u$ are integral as well.
+The following alternatives exhaust all possibilities, including ramified scalings.
+
+\head{Coalescing ends, $\bar z=0$.}
+The high-coefficient test and the sextic test force $\bar v=0$ and $\bar M\ne x^6$.
+The non-even terms in \eqref{families} give cubic squares and quadratic factors times
+squares. The special zero-constant cases after scaling are $x^2(x^2+x+b)^2$ for
+$b=6,10$ and $x^4(x+1)^2$. The even terms reduce to
+$x^6+x^2,\ x^2(x^2+1)^2,\ (x^2+1)^3$. The exclusion proofs and the needed
+precision for each family are listed in \doc{agent_cross/INF168_INDEX.md}.
+They keep the lower-order perturbation from \eqref{split}. In particular the last family
+uses the corrected Section 2.5 of \doc{agent_five/L4_PATCH.md}.
+
+\head{Separated ends with equal residues, $\bar z\ne0,\ \bar g=0$.}
+In coordinates with lower end 0 and higher end $d$, reduction gives
+$x^{12}(x-d)^{14}$ times a monic sextic. For a square sextic, split by the
+multiplicities of its cubic root at both ends, ten pairs in all. If the sextic
+is nonzero at 0 the unit argument forces a square. In the remaining case send the
+ends to $-1,1$ and call the transported sextic $\widetilde M$. Now
+$N=(x-1)\widetilde M/(x+1)$ is a polynomial, $N(1)=0$, and
+$\bar P=(x^{26}-1)N$ up to a constant. Apply \eqref{families} to $N$.
+For its even family put $Y=x^2-1$ and $N=Y^3+XY^2+VY$.
+Then $X(X^2+2V)=0$. The square intersection, both remaining curves and the
+other two families are covered in \doc{agent_gate/FINITE168_INDEX.md}, including
+the exceptional rank drops.
+\par
+The separation test here concerns reductions of values. In characteristic zero
+the gap remains nonzero throughout. For instance an element divisible by 13 can
+encode the whole gap on this branch. Substituting zero for that element before
+taking the next Taylor coefficient would lose precisely the information that
+the lifting argument uses.
+
+\head{Both separated, $\bar z\bar g\ne0$.} Sections 10 and 11 treat this case without
+assuming that the reduced quotient has degree four or that the common root is a unit.

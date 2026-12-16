@@ -1,0 +1,27 @@
+ordinary 10 18 roots 3 fiber 15 cost 55
+ordinary 12 16 roots 4 fiber 21 cost 56
+ordinary 14 14 roots 4 fiber 28 cost 56
+ordinary 16 12 roots 3 fiber 36 cost 55
+ordinary 18 10 roots 5 fiber 45 cost 57
+ordinary and symmetric Jacobian slopes, nonzero units and costs checked
+OK ordinary
+boundary 9 0 [5, 5, 5] (36, 28, 16, 12)
+boundary 9 2 [15, 17, 17] (70, 169, 62, 107)
+boundary 13 0 [5, 5, 5] (36, 28, 16, 12)
+boundary 13 2 [15, 17, 17] (70, 169, 62, 107)
+boundary 17 0 [5, 5, 5] (36, 28, 16, 12)
+boundary 17 2 [15, 17, 17] (70, 169, 62, 107)
+boundary 10 0 [5, 5, 5] (36, 28, 16, 12)
+boundary 10 2 [15, 17, 17] (70, 169, 62, 107)
+boundary 12 0 [5, 5, 5] (36, 28, 16, 12)
+boundary 12 2 [15, 17, 17] (70, 169, 62, 107)
+boundary 14 0 [5, 5, 5] (12, 9, 5, 4)
+boundary 14 2 [15, 17, 17] (35, 78, 31, 47)
+OK boundary
+original coefficients 9-19-79.txt verified
+original coefficients 13-15-79.txt verified
+original coefficients 17-11-79.txt verified
+original coefficients 10-18-79.txt verified
+original coefficients 12-16-79.txt verified
+original coefficients bal14.txt verified
+OK original

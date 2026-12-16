@@ -1,0 +1,7 @@
+28 dim_bound 1566 relations 1900 storageKiB 898 seconds 0.224795
+32 dim_bound 2132 relations 3160 storageKiB 2074 seconds 0.50051
+36 dim_bound 2607 relations 4712 storageKiB 3933 seconds 1.09265
+40 dim_bound 2867 relations 6275 storageKiB 6103 seconds 2.1653
+44 dim_bound 147 relations 9552 storageKiB 1278 seconds 7.05278
+pass 0 new 1900 terms 1914689 first 6
+variable 6 unit at weight 6

@@ -1,0 +1,71 @@
+rank 8 21 reflected p_i 223
+0 columns 1 MB 0 time 8.48e-05
+10 columns 92 MB 0.000227 time 0.0002696
+20 columns 583 MB 0.060048 time 0.0046013
+30 columns 1352 MB 0.649085 time 0.0682423
+40 columns 1259 MB 1.74175 time 0.416642
+50 columns 266 MB 0.161954 time 0.9556
+51 columns 262 MB 0.098059 time 0.961106
+cap 262
+
+rank 10 19 reflected p_i 223
+0 columns 1 MB 0 time 0.0001386
+10 columns 92 MB 0.000227 time 0.0003671
+20 columns 583 MB 0.060048 time 0.0049323
+30 columns 1352 MB 0.649085 time 0.0793535
+40 columns 1259 MB 1.74175 time 0.453925
+50 columns 253 MB 0.162182 time 1.00905
+51 columns 249 MB 0.094255 time 1.01454
+cap 249
+
+rank 12 17 reflected p_i 223
+0 columns 1 MB 0 time 7.62e-05
+10 columns 92 MB 0.000227 time 0.0002788
+20 columns 583 MB 0.060048 time 0.0046072
+30 columns 1352 MB 0.649085 time 0.0668665
+40 columns 1259 MB 1.74175 time 0.407585
+50 columns 210 MB 0.147837 time 0.937243
+51 columns 206 MB 0.079801 time 0.942547
+cap 206
+
+rank 14 15 reflected p_i 223
+0 columns 1 MB 0 time 6.32e-05
+10 columns 92 MB 0.000227 time 0.0002514
+20 columns 583 MB 0.060048 time 0.0047166
+30 columns 1352 MB 0.649085 time 0.0670705
+40 columns 1259 MB 1.74175 time 0.40901
+50 columns 272 MB 0.165382 time 0.931689
+51 columns 268 MB 0.100764 time 0.936697
+cap 268
+
+rank 16 13 reflected p_i 223
+0 columns 1 MB 0 time 6.77e-05
+10 columns 92 MB 0.000227 time 0.0002662
+20 columns 583 MB 0.060048 time 0.0048553
+30 columns 1352 MB 0.649085 time 0.0675943
+40 columns 1259 MB 1.74175 time 0.404148
+50 columns 168 MB 0.127895 time 0.940037
+51 columns 164 MB 0.063658 time 0.945579
+cap 164
+
+rank 18 11 reflected p_i 223
+0 columns 1 MB 0 time 6.88e-05
+10 columns 92 MB 0.000227 time 0.0002917
+20 columns 583 MB 0.060048 time 0.0046358
+30 columns 1352 MB 0.649085 time 0.0675411
+40 columns 1259 MB 1.74175 time 0.406043
+50 columns 279 MB 0.166363 time 0.940874
+51 columns 275 MB 0.103596 time 0.945757
+cap 275
+
+rank 20 9 reflected p_i 223
+0 columns 1 MB 0 time 6.56e-05
+10 columns 92 MB 0.000227 time 0.0002616
+20 columns 583 MB 0.060048 time 0.0056396
+30 columns 1352 MB 0.649085 time 0.0669036
+40 columns 1259 MB 1.74174 time 0.431823
+50 columns 136 MB 0.111175 time 0.968708
+51 columns 132 MB 0.0529 time 0.973321
+cap 132
+
+OK rank29

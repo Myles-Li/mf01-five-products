@@ -1,0 +1,33 @@
+flat 0 38 338 g
+0 
+36 dim_bound 819 relations 2733 storageKiB 11533 seconds 0.378348
+38 dim_bound 734 relations 3046 storageKiB 14296 seconds 0.520207
+pass 0 new 537 terms 311211 first 23
+36 dim_bound 180 relations 1163 storageKiB 6981 seconds 0.835554
+38 dim_bound 182 relations 1226 storageKiB 7232 seconds 0.869426
+pass 1 new 496 terms 141150 first 16
+36 dim_bound 179 relations 901 storageKiB 3470 seconds 1.08068
+variable 8 unit at weight 38
+both0 0 38 338 g
+0 
+36 dim_bound 1184 relations 2980 storageKiB 14561 seconds 0.416909
+38 dim_bound 1181 relations 3441 storageKiB 19649 seconds 0.597644
+pass 0 new 167 terms 151069 first 26
+36 dim_bound 857 relations 2953 storageKiB 20916 seconds 1.23069
+38 dim_bound 768 relations 3172 storageKiB 24829 seconds 1.41121
+pass 1 new 521 terms 411170 first 26
+36 dim_bound 260 relations 1962 storageKiB 13979 seconds 2.03502
+variable 8 unit at weight 38
+rank 1 38 3838 g
+0 
+36 dim_bound 298 relations 868 storageKiB 987 seconds 0.137028
+38 dim_bound 285 relations 954 storageKiB 1306 seconds 0.178028
+pass 0 new 43 terms 9159 first 31
+36 dim_bound 208 relations 792 storageKiB 849 seconds 0.320991
+38 dim_bound 163 relations 825 storageKiB 916 seconds 0.353429
+pass 1 new 110 terms 6157 first 18
+36 dim_bound 12 relations 105 storageKiB 327 seconds 0.431742
+38 dim_bound 8 relations 64 storageKiB 309 seconds 0.456563
+pass 2 new 115 terms 2295 first 6
+variable 8 unit at weight 19
+All three contradictions checked

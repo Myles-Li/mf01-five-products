@@ -1,0 +1,17 @@
+28 dim_bound 1275 relations 0 storageKiB 0 seconds 0.0028285
+32 dim_bound 1974 relations 0 storageKiB 0 seconds 0.0047269
+36 dim_bound 2925 relations 1 storageKiB 1 seconds 0.0073948
+40 dim_bound 4113 relations 73 storageKiB 168 seconds 0.0233994
+44 dim_bound 5311 relations 487 storageKiB 1327 seconds 0.162456
+48 dim_bound 6121 relations 1474 storageKiB 4461 seconds 0.810362
+52 dim_bound 26 relations 9010 storageKiB 809 seconds 25.1186
+pass 0 new 1918 terms 1700378 first 1
+28 dim_bound 1 relations 1274 storageKiB 1 seconds 25.154
+32 dim_bound 1 relations 1973 storageKiB 1 seconds 25.1886
+36 dim_bound 1 relations 2925 storageKiB 2 seconds 25.197
+40 dim_bound 1 relations 4185 storageKiB 4 seconds 25.2135
+44 dim_bound 1 relations 4 storageKiB 0 seconds 25.2267
+48 dim_bound 1 relations 4 storageKiB 0 seconds 25.2382
+52 dim_bound 1 relations 4 storageKiB 0 seconds 25.2566
+pass 1 new 0 terms 0 first 52
+weight 52 columns 10440 codimension at most 1

@@ -1,0 +1,144 @@
+
+\start{The separated case with distinct values}
+Over the residue field take the low end at 0 and the high end at $d_0$.
+Subtract the low value. Then
+\[
+ P=x^{12}(x^{13}-u)A(x)-\gamma x^{13},\quad u=d_0^{13},\quad
+ \gamma=d_0^{12}A(d_0)\ne0 ,
+\]
+where $A$ is monic of degree seven. Indeed $P+\gamma x^{13}$ cancels the value
+at $d_0$, is divisible by $(x-d_0)^{13}$, and its thirteenth jet there is $\gamma$.
+If $v=A(0)=0$, the sextic test at the midpoint forces $\gamma=0$. Thus $uv\gamma\ne0$.
+
+\head{Two identities before reduction.}
+In Lemma 3 put $q=(2L_2+(\beta^2-B_6)L_4,\,2L_1+2\beta L_2-B_5L_4)$.
+The first two entries of $Q$ are $L_4q$. Let brackets denote determinants of the
+first two entries and put $X=[j,e],\,D=[j,q],\,Y=[e,q]$. We obtain
+\[
+ XQ_3+L_4(Yj_3-De_3)=0,\qquad L_4D^2-4XY=0 .
+\]
+The first is the determinant condition. For the second write $L=2kU$ as in
+Lemma 3, $s=U_4$, $D_U=[j,q(U)]$, where $q(U)$ replaces $L$ by $U$.
+Then $(X,D,Y)=(s,2k,2k^3)D_U$ and $L_4=2ks$.
+No division by a gate parameter occurs. Both identities descend even when
+their derivation from the reduced projective root alone would fail.
+
+\head{Seventeen equations.}
+Set $y=1/x$, $W=y^7 A(1/y)$, $H=y^{16}S(1/y)$.
+The first six nonconstant coefficients of $H$ are denoted $a,b,c,d,f,h$ locally.
+Thus $W$ is the square of $1+ay+by^2+cy^3+dy^4+fy^5+hy^6$
+truncated through degree six, plus $vy^7$. By \doc{A0Q168.md}, Section 2,
+$a=0$ forces $v^7=0$ if $b=0$ and $u\gamma^5=0$ otherwise. Normalize $a=1$.
+Row 19 sets $\gamma=[y^{19}]((1-uy^{13})W-H^2)$. We retain the endpoint equation
+\begin{equation}
+ \Phi=\gamma^{13}-\sum_{i=0}^7 W_i^{13}u^{19-i}=0 . \label{end}
+\end{equation}
+Five other high rows and the two identities above give seven equations.
+For nine more, put $N=xA'-A$, $\mathcal L=2xAS'-NS$.
+Then $S\mathcal L=xAG'-NG+\gamma x^{13}N$ gives $\deg\mathcal L\le4$.
+Set $C=y^4\mathcal L(1/y)/\gamma$, $R=y^{13}G(1/y)/\gamma$, $\theta=y\,d/dy$.
+The identity $HC=(6W-\theta W)(1-R)-W\theta R$ gives eight affine conditions on
+$R_1,R_3,R_4$. Taking four-row minors with indices $(0,1,i,k)$,
+$2\le i<k\le7$, $i+k\le9$, gives nine equations. Finally take the determinant
+of the five divided-difference columns from a reference solution with $v=0$.
+The difference vector is nonzero since $v\ne0$. The recurrence and reference
+solution are detailed in \doc{FIRST168.md} and Appendix A.
+
+\start{The univariate certificate and conclusion}
+The elimination keeps $s=b-2$ as parameter. Put $\xi=(c,d,f,h,v,u)$ and
+$G_0=v^4\gamma^4$. The weighted reductions of \doc{SCALAR168.md} give
+a matrix $A(s)$ of size $1995\times3026$ and degree at most 83, a monomial
+column $w$ and seven target rows satisfying
+\[
+ Aw=0,\qquad T_0w=G_0\ne0,\qquad T_iw=\xi_iG_0\quad(1\le i\le6).
+\]
+The weights of $(b,\xi)$ are $(2,3,4,5,6,7,13)$. At weight $d$ a monomial
+of relative weight $l$ has coefficient degree at most $\lfloor(d-l)/2\rfloor$ in $b$.
+Only constant pivots are used within a layer. Since $d\le166$, the coefficient
+bound is 83. Evaluations at 42 conjugate pairs in $\F_{13^2}$ determine these
+polynomials exactly. Row selection at one point fixes a plan to replay.
+
+\head{Checking row membership.}
+The seven proposed rows are $DT_0$ and $H_i T_i-C_i T_0$.
+For each such row $R$ write $A=\sum A_j s^j$. The stored set $I$ selects a
+square submatrix $A_0[:,I]$ of determinant 7. Recursively compute
+\[
+ U_k=[s^k]R-\sum_{j=1}^{\min(k,83)}V_{k-j}A_j,\qquad
+ V_k=U_k[:,I]\,A_0[:,I]^{-1}.
+\]
+Check $V_k A_0=U_k$ on \emph{all} 3026 columns. With $\deg V\le N$, set
+$V_k=0$ past $N$ and continue through $\max(\deg R,N+83)$. This proves
+$VA=R$. The recorded run in \doc{END168.md} used $N=36330$ and checked through index
+36557. The seven tail factors were all 1, so the coefficients beyond $N$ needed
+for the polynomial identity vanish. Hence $D=0$ and $H_i\xi_i=C_i$ at any candidate.
+No rank assumption at the candidate is needed.
+
+\head{Handling zero denominators.}
+The monic $D$ has degree 36247. Repeatedly divide out $\gcd(D,H_i)$
+from the current polynomial until it is coprime to all denominators. The result
+$m$ has degree 36182. The removed factor, in $b$, is
+\[
+ b^{16}(b-3)^4(b-4)(b-5)^4(b-6)^2(b-10)^{25}(b-11)^8(b-12)^5 .
+\]
+The fixed-fibre tests in \doc{PRIME168.md} and Appendix A exclude these values.
+In $\F_{13}[s]/(m)$ reconstruct the six coordinates by inversion and recompute
+$\Phi$ from \eqref{end}. The gcd of $m$ and $\Phi$ has degree 75 and divides
+$\gamma$. Every possible common root therefore violates $\gamma\ne0$,
+without any separability hypothesis.
+
+\claim{\textbf{Conclusion of the upper argument.} This removes the last case of
+Section 9. Together with the lifting results cited in Sections 7--9 and the first
+three exclusions in Section 5, the threshold table gives $ab\le165$. Independent
+review of the cited case analyses and their computations remains necessary.}
+
+\start{Verification status and interpretation}
+\head{Three kinds of evidence.}
+The proof of Theorem 1 depends only on the finite inequalities in Section 3 and
+a standard fixed-point argument. A second implementation uses interval jets
+at the five gates. The upper claim uses exact finite computations \emph{and}
+the mathematical reductions in the electronic supplement. In particular, checking
+the last gcd does not establish the polynomial row identities. The reductions must also show that every characteristic-zero candidate reaches
+one of the tested cases. The long lifting arguments are the main review priority.
+
+The Lean archive separately contains the unconditional upper bound 224.
+For the stricter goal, \lean{StrictProbe} proves that any violation implies one of
+four refined necessary systems. No theorem in this release excludes all four.
+The snapshot includes dependency hashes and extracts of previous build and axiom
+reports. A contributing formalizer can start from the simpler \lean{StrictFour}
+or reuse the additional hypotheses in \lean{StrictProbe}.
+Appendix B gives a local example of what survives the formal reduction.
+
+\head{What contact measures.}
+If $q(x)=-p(-x)$, composition $q\circ p$ multiplies the two local orders at
+either fixed point. The construction gives order 156 at both ends in ten products.
+Under Claim 2 the per-product factor for such a paired five-product block, charged
+at its full budget, is bounded by
+\[
+ 165^{1/10}\simeq1.66628 <60^{1/8}\simeq1.66828.
+\]
+This comparison with the four-product block of~\cite{S} is local.
+For the constructed polynomial $0.14<p(0)<0.15$ by the same box estimates,
+so monotonicity alone does not give an odd approximant. Uniform error for a
+given spectral gap and finite-precision performance require separate analyses.
+
+\head{Provenance and review.}
+The work used OpenAI Codex for mathematical exploration, proof drafting,
+programming, Lean development and preparation of this text. Checks described
+as independent implementations were performed within this project. No external
+peer review or complete formal verification is claimed. The English guide
+links the original Chinese technical derivations and identifies superseded steps.
+Corrections, shorter arguments and Lean contributions are welcome.
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}
+\bibitem{MF} \emph{Open Problems in Numerical Linear Algebra}.
+\href{https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/matrix-functions-and-stability/MF-01/README.md}{MF-01, Optimal sign approximation with a multiplication budget}.
+Problem statement and status entry dated 3 December 2026.
+\bibitem{S} N. Sahraneshinsamani.
+\href{https://github.com/snima/mf01-optimal-sign-budget/tree/aab84c537aafc713edabb1b67ca3ab1687d30202}{MF-01 manuscript and verification package},
+revision \texttt{aab84c53}, 2026. See Theorems 3.2 and 5.1 and the research log.
+\bibitem{RJL} E. H. Rubensson, E. Jarlebring and G. Lorentzon.
+\emph{Recursive expansion of the matrix step function using polynomials of degree eight}.
+\href{https://arxiv.org/abs/2606.24701}{arXiv:2606.24701}, 2026, Theorem 1.
+\end{thebibliography}
+\endgroup

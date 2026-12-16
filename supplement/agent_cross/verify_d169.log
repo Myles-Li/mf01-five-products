@@ -1,0 +1,8 @@
+rank checks passed for 6 column sets
+t=0 minor [[12, 6, 10], [3, 12, 7], [5, 8, 5]] determinant 3
+odd shift coefficients [(2, [11, 12]), (3, [6, 8]), (5, [4, 3, 10]), (7, [4, 5, 8, 9])]
+Odd rows [12, 11*s^2 + 7*s + 12, 7*s + 12] [10*s^8, 7*s^10, 8*s^9] minor 10*s^8
+pivot 2 A,B 12 9
+matrix [[0, 7, 11], [0, 2, 11]] det 3
+t=-2 leading high ratios [4, 3, 11, 10, 6]
+s1=12, d9=8, d8=7, equations (5,3)+(1,-3)t1=0

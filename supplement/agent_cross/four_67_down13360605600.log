@@ -1,0 +1,5 @@
+28 dim_bound 1195 relations 2063 storageKiB 811 seconds 0.307006
+32 dim_bound 1344 relations 3092 storageKiB 1479 seconds 0.608741
+36 dim_bound 37 relations 4785 storageKiB 115 seconds 1.76324
+pass 0 new 1348 terms 871813 first 6
+zero monomial exponents z,e,g 0 1 1

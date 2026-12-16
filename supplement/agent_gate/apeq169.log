@@ -1,0 +1,4 @@
+responses 7*x^9 + 11*x^7 + 4*x^3 10*x^11 + 2*x^9 + 7*x^7 + x^5 + 11*x^3 5*x^10 + 8*x^8 + 3*x^4 2*x^9 + 11*x^7 + x^5 + 8*x^3 10*x^10 + 3*x^8 + 4*x^6 + 10*x^4 + 4*x^2 11*x^9 + 8*x^7 + 5*x^5 + 10*x^3 + 9*x 8*x^9 + 9*x^7 + 2*x^5 + x 3*x^9 + 4*x^7 + 7*x^5 + 7*x^3
+gate adjustments [[8, 1, 12, 1, 11, 3, 4, 2, 0, 9, 9], [6, 3, 12, 1, 11, 0, 3, 2, 0, 9, 9]]
+diagonal jets and exceptional polynomial checked
+distinct-center gcd checks passed

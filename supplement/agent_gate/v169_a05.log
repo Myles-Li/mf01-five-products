@@ -1,0 +1,104 @@
+28 dim_bound 115 relations 77 storageKiB 23 seconds 0.0116327
+32 dim_bound 154 relations 153 storageKiB 65 seconds 0.013597
+im 35 rank 1 not_divisible 1 tried 1
+im 36 rank 0 not_divisible 0 tried 0
+36 dim_bound 192 relations 166 storageKiB 143 seconds 0.0170708
+im 37 rank 1 not_divisible 0 tried 1
+im 38 rank 1 not_divisible 1 tried 1
+im 39 rank 2 not_divisible 1 tried 2
+im 40 rank 2 not_divisible 1 tried 2
+40 dim_bound 227 relations 233 storageKiB 202 seconds 0.021699
+im 41 rank 4 not_divisible 2 tried 4
+im 42 rank 4 not_divisible 2 tried 4
+im 43 rank 6 not_divisible 2 tried 6
+im 44 rank 6 not_divisible 2 tried 7
+44 dim_bound 255 relations 299 storageKiB 282 seconds 0.0287321
+im 45 rank 10 not_divisible 4 tried 10
+im 46 rank 10 not_divisible 4 tried 10
+im 47 rank 15 not_divisible 5 tried 15
+im 48 rank 15 not_divisible 5 tried 15
+48 dim_bound 277 relations 361 storageKiB 396 seconds 0.0472602
+im 49 rank 21 not_divisible 6 tried 21
+im 50 rank 22 not_divisible 7 tried 22
+im 51 rank 29 not_divisible 8 tried 29
+im 52 rank 30 not_divisible 8 tried 31
+52 dim_bound 292 relations 410 storageKiB 505 seconds 0.0589892
+im 53 rank 39 not_divisible 10 tried 40
+im 54 rank 41 not_divisible 11 tried 41
+im 55 rank 51 not_divisible 12 tried 51
+im 56 rank 52 not_divisible 11 tried 54
+56 dim_bound 301 relations 446 storageKiB 597 seconds 0.0755759
+im 57 rank 65 not_divisible 14 tried 65
+im 58 rank 66 not_divisible 14 tried 67
+im 59 rank 80 not_divisible 15 tried 80
+im 60 rank 81 not_divisible 15 tried 82
+60 dim_bound 307 relations 469 storageKiB 669 seconds 0.0956745
+im 61 rank 98 not_divisible 18 tried 98
+im 62 rank 98 not_divisible 17 tried 98
+im 63 rank 115 not_divisible 17 tried 115
+im 64 rank 115 not_divisible 17 tried 117
+64 dim_bound 311 relations 480 storageKiB 716 seconds 0.119379
+im 65 rank 135 not_divisible 20 tried 136
+65 dim_bound 266 relations 548 storageKiB 729 seconds 0.126042
+im 66 rank 133 not_divisible 18 tried 134
+im 67 rank 153 not_divisible 18 tried 155
+67 dim_bound 265 relations 557 storageKiB 743 seconds 0.141112
+im 68 rank 151 not_divisible 18 tried 152
+68 dim_bound 314 relations 486 storageKiB 744 seconds 0.148804
+im 69 rank 173 not_divisible 20 tried 173
+69 dim_bound 266 relations 560 storageKiB 755 seconds 0.156413
+im 70 rank 169 not_divisible 18 tried 170
+im 71 rank 187 not_divisible 14 tried 192
+71 dim_bound 265 relations 567 storageKiB 763 seconds 0.174228
+im 72 rank 185 not_divisible 16 tried 188
+72 dim_bound 317 relations 487 storageKiB 759 seconds 0.183846
+im 73 rank 196 not_divisible 9 tried 207
+73 dim_bound 266 relations 569 storageKiB 770 seconds 0.194153
+im 74 rank 195 not_divisible 10 tried 200
+im 75 rank 196 not_divisible 0 tried 213
+75 dim_bound 265 relations 576 storageKiB 775 seconds 0.216436
+im 76 rank 196 not_divisible 1 tried 204
+76 dim_bound 320 relations 488 storageKiB 769 seconds 0.228453
+im 77 rank 196 not_divisible 0 tried 204
+77 dim_bound 266 relations 578 storageKiB 781 seconds 0.240785
+im 78 rank 196 not_divisible 0 tried 197
+im 79 rank 196 not_divisible 0 tried 197
+79 dim_bound 265 relations 585 storageKiB 786 seconds 0.264774
+im 80 rank 196 not_divisible 0 tried 196
+80 dim_bound 323 relations 489 storageKiB 777 seconds 0.277119
+im 81 rank 196 not_divisible 0 tried 196
+81 dim_bound 266 relations 587 storageKiB 791 seconds 0.288976
+im 82 rank 196 not_divisible 0 tried 196
+im 83 rank 196 not_divisible 0 tried 196
+83 dim_bound 265 relations 594 storageKiB 795 seconds 0.318388
+im 84 rank 196 not_divisible 0 tried 196
+84 dim_bound 326 relations 490 storageKiB 785 seconds 0.33456
+im 85 rank 196 not_divisible 0 tried 196
+85 dim_bound 266 relations 596 storageKiB 800 seconds 0.350552
+im 86 rank 196 not_divisible 0 tried 196
+im 87 rank 196 not_divisible 0 tried 196
+87 dim_bound 265 relations 603 storageKiB 805 seconds 0.384495
+im 88 rank 196 not_divisible 0 tried 196
+88 dim_bound 329 relations 491 storageKiB 792 seconds 0.40318
+im 89 rank 196 not_divisible 0 tried 196
+89 dim_bound 266 relations 605 storageKiB 810 seconds 0.422893
+im 90 rank 196 not_divisible 0 tried 196
+im 91 rank 196 not_divisible 0 tried 196
+91 dim_bound 265 relations 612 storageKiB 815 seconds 0.467358
+im 92 rank 196 not_divisible 0 tried 196
+92 dim_bound 332 relations 492 storageKiB 799 seconds 0.490435
+im 93 rank 196 not_divisible 0 tried 196
+93 dim_bound 266 relations 614 storageKiB 819 seconds 0.514054
+im 94 rank 196 not_divisible 0 tried 196
+im 95 rank 196 not_divisible 0 tried 196
+95 dim_bound 265 relations 621 storageKiB 824 seconds 0.565074
+im 96 rank 196 not_divisible 0 tried 196
+96 dim_bound 335 relations 493 storageKiB 806 seconds 0.592415
+im 97 rank 196 not_divisible 0 tried 196
+97 dim_bound 266 relations 623 storageKiB 828 seconds 0.621242
+im 98 rank 196 not_divisible 0 tried 196
+im 99 rank 196 not_divisible 0 tried 196
+99 dim_bound 265 relations 630 storageKiB 833 seconds 0.690278
+im 100 rank 196 not_divisible 0 tried 196
+100 dim_bound 338 relations 494 storageKiB 812 seconds 0.723731
+weight 100 columns 30880 codimension at most 338

@@ -1,0 +1,10 @@
+coordinate degrees [98, 96, 94, 92, 68] [19158, 19158, 19158, 19157, 19158]
+d0 = m E; degrees 19052 107
+gcd with high rows 19003 with determinant alone 6
+gcd(m,det) = (s^2+7s+2)^3 divides g
+gcd with high rows and determinant 6
+after requiring nonzero z 6
+after requiring nonzero g 0
+after requiring nonzero Q(z) 0
+after requiring nonzero e 0
+No candidate with s outside the seven recorded F13 elements.

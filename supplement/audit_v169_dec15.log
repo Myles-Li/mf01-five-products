@@ -1,0 +1,234 @@
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /DFROBENIUS /DIMAGE_IDEAL /DPLAIN /Fe:[local command omitted]
+border_rank.cpp
+running [local command omitted]
+im 97 rank 196 not_divisible 0 tried 196
+97 dim_bound 266 relations 623 storageKiB 828 seconds 0.805452
+im 98 rank 196 not_divisible 0 tried 196
+im 99 rank 196 not_divisible 0 tried 196
+99 dim_bound 265 relations 630 storageKiB 833 seconds 0.885869
+im 100 rank 196 not_divisible 0 tried 196
+100 dim_bound 338 relations 494 storageKiB 812 seconds 0.925628
+weight 100 columns 30880 codimension at most 338
+running [local command omitted]
+no zero-first-coordinate candidate via weight 98 rank 196
+size 392
+det rank 356
+ranks of successive v powers on det kernel [36, 30, 24, 20, 16, 13, 10, 8, 6, 4, 2, 0]
+running [local command omitted]
+T 0
+im 110 rank 452 not_divisible 0 tried 452
+im 111 rank 452 not_divisible 0 tried 452
+111 dim_bound 573 relations 1047 storageKiB 3000 seconds 4.7115
+im 112 rank 452 not_divisible 0 tried 452
+112 dim_bound 574 relations 1045 storageKiB 2998 seconds 4.90272
+im 113 rank 452 not_divisible 0 tried 452
+113 dim_bound 573 relations 1049 storageKiB 3001 seconds 5.10215
+weight 113 columns 104269 codimension at most 573
+no zero-first-coordinate candidate via weight 112 rank 452
+size 452
+det rank 432
+ranks of successive v powers on det kernel [20, 16, 13, 10, 8, 6, 4, 2, 0]
+T 2
+im 110 rank 452 not_divisible 0 tried 452
+im 111 rank 452 not_divisible 0 tried 452
+111 dim_bound 573 relations 1047 storageKiB 3000 seconds 4.62253
+im 112 rank 452 not_divisible 0 tried 452
+112 dim_bound 574 relations 1045 storageKiB 2998 seconds 4.81631
+im 113 rank 452 not_divisible 0 tried 452
+113 dim_bound 573 relations 1049 storageKiB 3001 seconds 5.01831
+weight 113 columns 104269 codimension at most 573
+no zero-first-coordinate candidate via weight 112 rank 452
+size 452
+det rank 432
+ranks of successive v powers on det kernel [20, 16, 13, 10, 8, 6, 4, 2, 0]
+T 10
+im 110 rank 411 not_divisible 0 tried 411
+im 111 rank 411 not_divisible 0 tried 411
+111 dim_bound 573 relations 1047 storageKiB 3000 seconds 4.68311
+im 112 rank 411 not_divisible 0 tried 411
+112 dim_bound 574 relations 1045 storageKiB 2998 seconds 4.86587
+im 113 rank 411 not_divisible 0 tried 411
+113 dim_bound 573 relations 1049 storageKiB 3001 seconds 5.05825
+weight 113 columns 104269 codimension at most 573
+no zero-first-coordinate candidate via weight 112 rank 411
+size 411
+det rank 393
+ranks of successive v powers on det kernel [18, 15, 12, 10, 8, 6, 4, 2, 0]
+same relative relations for all four special charts
+running [local command omitted]
+Block 17 OK
+Block 21 OK
+Block 25 OK
+Six RHS rows OK
+determinant row OK
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+present169.cpp
+running [local command omitted]
+wt 52 left 6,0,6,2 1,0,11,1 5,0,8,1 0,0,13,0 8,0,10,0 4,0,10,0
+wt 53 left 0,0,12,1 8,0,9,1 4,0,9,1 3,0,11,0
+wt 54 left 0,2,10,0 1,1,11,0 3,0,10,1 7,0,12,0 2,0,12,0 6,0,9,0
+wt 55 left 0,1,12,0 1,0,13,0 5,0,10,0
+wt 56 left 0,0,14,0 8,0,11,0 4,0,11,0
+wt 57 left 4,0,10,1 3,0,12,0
+wt 58 left 0,2,11,0 1,1,12,0 7,0,13,0 2,0,13,0
+wt 59 left 0,1,13,0 1,0,14,0
+wt 60 left 0,0,15,0 8,0,12,0
+wt 61 left 3,0,13,0
+wt 62 left 0,2,12,0 1,1,13,0 7,0,14,0 2,0,14,0
+wt 63 left 0,1,14,0 1,0,15,0
+wt 64 left 0,0,16,0 8,0,13,0
+wt 65 left 3,0,14,0
+wt 66 left 0,2,13,0 1,1,14,0 7,0,15,0 2,0,15,0
+wt 67 left 0,1,15,0 1,0,16,0
+wt 68 left 0,0,17,0 8,0,14,0
+wt 69 left 3,0,15,0
+wt 70 left 0,2,14,0 1,1,15,0 7,0,16,0 2,0,16,0
+wt 71 left 0,1,16,0 1,0,17,0
+wt 72 left 0,0,18,0 8,0,15,0
+wt 73 left 3,0,16,0
+wt 74 left 0,2,15,0 1,1,16,0 7,0,17,0 2,0,17,0
+wt 75 left 0,1,17,0 1,0,18,0
+wt 76 left 0,0,19,0 8,0,16,0
+wt 77 left 3,0,17,0
+wt 78 left 0,2,16,0 1,1,17,0 7,0,18,0 2,0,18,0
+wt 79 left 0,1,18,0 1,0,19,0
+wt 80 left 0,0,20,0 8,0,17,0
+wt 81 left 3,0,18,0
+wt 82 left 0,2,17,0 1,1,18,0 7,0,19,0 2,0,19,0
+d 0 y 1 total 1 mon 1 dep 0 use 0 sec 0.173654
+d 1 y 0 total 1 mon 0 dep 0 use 0 sec 0.173704
+d 2 y 0 total 1 mon 0 dep 0 use 0 sec 0.173713
+d 3 y 1 total 2 mon 1 dep 0 use 0 sec 0.173721
+d 4 y 1 total 3 mon 1 dep 0 use 0 sec 0.173729
+d 5 y 1 total 4 mon 1 dep 0 use 0 sec 0.173737
+d 6 y 2 total 6 mon 2 dep 0 use 0 sec 0.173744
+d 7 y 2 total 8 mon 2 dep 0 use 0 sec 0.173752
+d 8 y 2 total 10 mon 2 dep 0 use 0 sec 0.173759
+d 9 y 2 total 12 mon 2 dep 0 use 0 sec 0.173767
+d 10 y 4 total 16 mon 4 dep 0 use 0 sec 0.173775
+d 11 y 4 total 20 mon 4 dep 0 use 0 sec 0.173783
+d 12 y 5 total 25 mon 5 dep 0 use 0 sec 0.17379
+d 13 y 5 total 30 mon 5 dep 0 use 0 sec 0.173798
+d 14 y 6 total 36 mon 6 dep 0 use 0 sec 0.173806
+d 15 y 7 total 43 mon 7 dep 0 use 0 sec 0.173813
+d 16 y 8 total 51 mon 8 dep 0 use 0 sec 0.173821
+d 17 y 8 total 59 mon 9 dep 0 use 0 sec 0.173839
+d 18 y 10 total 69 mon 10 dep 0 use 0 sec 0.17385
+d 19 y 11 total 80 mon 11 dep 0 use 0 sec 0.17386
+d 20 y 12 total 92 mon 13 dep 0 use 0 sec 0.173882
+d 21 y 11 total 103 mon 13 dep 0 use 0 sec 0.173911
+d 22 y 14 total 117 mon 15 dep 0 use 0 sec 0.173931
+d 23 y 14 total 131 mon 16 dep 0 use 0 sec 0.173964
+d 24 y 15 total 146 mon 18 dep 0 use 0 sec 0.174003
+d 25 y 15 total 161 mon 19 dep 0 use 0 sec 0.174061
+d 26 y 18 total 179 mon 21 dep 0 use 0 sec 0.174103
+d 27 y 17 total 196 mon 23 dep 0 use 0 sec 0.174201
+d 28 y 17 total 213 mon 24 dep 0 use 0 sec 0.17433
+d 29 y 17 total 230 mon 25 dep 0 use 0 sec 0.174484
+d 30 y 20 total 250 mon 28 dep 0 use 0 sec 0.174649
+d 31 y 18 total 268 mon 30 dep 0 use 0 sec 0.174939
+d 32 y 19 total 287 mon 32 dep 0 use 0 sec 0.175261
+d 33 y 18 total 305 mon 33 dep 0 use 0 sec 0.175755
+d 34 y 20 total 325 mon 36 dep 0 use 0 sec 0.176306
+d 35 y 18 total 343 mon 38 dep 0 use 0 sec 0.177058
+d 36 y 18 total 361 mon 40 dep 0 use 0 sec 0.178005
+d 37 y 16 total 377 mon 42 dep 0 use 0 sec 0.179378
+d 38 y 19 total 396 mon 45 dep 1 use 0 sec 0.18096
+d 39 y 16 total 412 mon 47 dep 0 use 0 sec 0.183031
+d 40 y 16 total 428 mon 50 dep 0 use 0 sec 0.18561
+d 41 y 14 total 442 mon 52 dep 1 use 0 sec 0.188806
+d 42 y 16 total 458 mon 55 dep 2 use 0 sec 0.192743
+d 43 y 12 total 470 mon 57 dep 1 use 0 sec 0.197885
+d 44 y 12 total 482 mon 60 dep 2 use 0 sec 0.204345
+d 45 y 11 total 493 mon 63 dep 3 use 0 sec 0.211204
+d 46 y 13 total 506 mon 66 dep 4 use 0 sec 0.219123
+d 47 y 8 total 514 mon 69 dep 3 use 0 sec 0.229525
+d 48 y 9 total 523 mon 72 dep 6 use 0 sec 0.241657
+d 49 y 7 total 530 mon 74 dep 7 use 0 sec 0.255582
+d 50 y 9 total 539 mon 78 dep 8 use 0 sec 0.272258
+d 51 y 4 total 543 mon 81 dep 8 use 0 sec 0.292806
+d 52 y 6 total 549 mon 85 dep 12 use 0 sec 0.316055
+d 53 y 4 total 553 mon 87 dep 13 use 0 sec 0.341754
+d 54 y 6 total 559 mon 91 dep 15 use 0 sec 0.371596
+d 55 y 3 total 562 mon 95 dep 17 use 4 sec 0.407138
+d 56 y 3 total 565 mon 98 dep 20 use 10 sec 0.451998
+d 57 y 2 total 567 mon 101 dep 23 use 12 sec 0.499202
+d 58 y 4 total 571 mon 105 dep 26 use 13 sec 0.551117
+d 59 y 2 total 573 mon 109 dep 29 use 16 sec 0.607535
+d 60 y 2 total 575 mon 113 dep 31 use 20 sec 0.67152
+d 61 y 1 total 576 mon 116 dep 35 use 35 sec 0.742505
+d 62 y 4 total 580 mon 121 dep 40 use 40 sec 0.824311
+d 63 y 2 total 582 mon 124 dep 44 use 44 sec 0.912222
+d 64 y 2 total 584 mon 128 dep 47 use 47 sec 1.0079
+d 65 y 1 total 585 mon 132 dep 51 use 51 sec 1.11499
+d 66 y 4 total 589 mon 137 dep 56 use 56 sec 1.23489
+d 67 y 2 total 591 mon 141 dep 60 use 60 sec 1.36416
+d 68 y 2 total 593 mon 145 dep 64 use 64 sec 1.50878
+d 69 y 1 total 594 mon 149 dep 69 use 0 sec 1.58289
+d 70 y 4 total 598 mon 154 dep 74 use 0 sec 1.66154
+d 71 y 2 total 600 mon 158 dep 79 use 0 sec 1.74628
+d 72 y 2 total 602 mon 163 dep 84 use 0 sec 1.8354
+d 73 y 1 total 603 mon 167 dep 89 use 0 sec 1.92971
+d 74 y 4 total 607 mon 172 dep 94 use 0 sec 2.02901
+d 75 y 2 total 609 mon 177 dep 99 use 0 sec 2.13823
+d 76 y 2 total 611 mon 182 dep 105 use 0 sec 2.25078
+d 77 y 1 total 612 mon 186 dep 111 use 0 sec 2.36591
+d 78 y 4 total 616 mon 191 dep 117 use 0 sec 2.48385
+d 79 y 2 total 618 mon 196 dep 123 use 0 sec 2.61149
+d 80 y 2 total 620 mon 202 dep 128 use 0 sec 2.74647
+d 81 y 1 total 621 mon 206 dep 134 use 0 sec 2.89412
+d 82 y 4 total 625 mon 212 dep 141 use 0 sec 3.04524
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+poly169.cpp
+running [local command omitted]
+rows 200 time 0.986286
+rows 400 time 1.61212
+rows 600 time 2.41446
+matrix 662 x 780 terms 17157128 seconds 2.73414
+running [local command omitted]
+relative169.txt 39197 terms, no duplicates
+targets169.txt 17 terms, no duplicates
+det169.txt 58279 terms, no duplicates
+case 169 basis 625 780 high v,e inputs 160 raw 473 sources {-1: 20, 1: 571, 2: 62, 0: 9} weight delta 43819
+relations {'vectors': 2319, 'nnz': 7515533, 'cells': 8499760, 'padding': 287736, 'units': 1080} poly {'vectors': 662, 'nnz': 17157128, 'cells': 19166960, 'padding': 324192}
+running cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 /D_CRT_SECURE_NO_WARNINGS /Fe:[local command omitted]
+all169.cpp
+running [local command omitted]
+initialized 1.61085
+1000 coefficients checked 4.12177
+2000 coefficients checked 6.7555
+3000 coefficients checked 9.46872
+4000 coefficients checked 12.0403
+5000 coefficients checked 14.9481
+6000 coefficients checked 17.5242
+7000 coefficients checked 20.1138
+8000 coefficients checked 22.7555
+9000 coefficients checked 25.3732
+10000 coefficients checked 28.0632
+11000 coefficients checked 30.7469
+12000 coefficients checked 33.3037
+13000 coefficients checked 35.9224
+14000 coefficients checked 38.4457
+15000 coefficients checked 40.9991
+16000 coefficients checked 43.4872
+17000 coefficients checked 46.1091
+18000 coefficients checked 48.7056
+19000 coefficients checked 51.2384
+20000 coefficients checked 53.9123
+21000 coefficients checked 56.6275
+22000 coefficients checked 59.0824
+All six polynomial identities verified on 780 columns through coefficient 22016 in 59.1202 seconds.
+running [local command omitted]
+Frobenius roots, Sylvester determinant gcd 174 common with v 6
+gcd(m,Res)=gcd(m,v)^29 with gcd(m,v)= x^6 + 10*x^5 + 11*x^4 + 4*x^3 + 10*x^2 + 4*x + 11
+all surviving roots force v=0
+running [local command omitted]
+degrees D0,D,m,H,exc 13602 13602 13536 [55, 55, 55, 54, 52] 66
+exception T roots [(10, 7), (0, 22), (2, 37)]
+exception factors [(x + 9, 7), (x + 6, 22), (x + 4, 37)]
+v common degree 6
+after removing v zeros 13362
+after high five 9296
+after determinant 9296
+after pair 1 2 0
+All V169 checks passed

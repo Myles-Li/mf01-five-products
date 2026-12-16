@@ -1,0 +1,10 @@
+Jacobian 10 11*h
+Jacobian 7 8*h
+e 0 big F25 radical test passed
+e 0 small F25 radical test passed
+c 0 big F25 radical test passed
+c 0 small F25 radical test passed
+e 1 big F25 radical test passed
+e 1 small F25 radical test passed
+c 1 big F25 radical test passed
+c 1 small F25 radical test passed

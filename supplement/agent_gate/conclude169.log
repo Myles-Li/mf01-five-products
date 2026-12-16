@@ -1,0 +1,8 @@
+degrees D0,D,m,H,exc 13602 13602 13536 [55, 55, 55, 54, 52] 66
+exception T roots [(10, 7), (0, 22), (2, 37)]
+exception factors [(x + 9, 7), (x + 6, 22), (x + 4, 37)]
+v common degree 6
+after removing v zeros 13362
+after high five 9296
+after determinant 9296
+after pair 1 2 0

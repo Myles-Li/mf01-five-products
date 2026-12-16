@@ -1,0 +1,21 @@
+case 0 seed [8, 4, 9, 2] residue [0, 0, 0, 0, 0, 0, 0]
+det 8
+contradiction order 6 remainder [1, 0, 3]
+case 1 seed [8, 4, 6*x + 3, 6*x + 12] residue [0, 0, 0, 0, 0, 0, 0]
+det 8*x + 7
+contradiction order 6 remainder [3*x + 7, 0, 9*x + 8]
+case 2 seed [x, 2*x + 1, 10*x + 3, 2] residue [0, 0, 0, 0, 0, 0, 0]
+det 3*x
+contradiction order 6 remainder [7*x + 8, 11*x + 1, 0]
+case 3 seed [x, 2*x + 1, 8*x, 6*x + 12] residue [0, 0, 0, 0, 0, 0, 0]
+det 10*x + 8
+contradiction order 6 remainder [6*x + 8, 10*x + 4, 0]
+case 4 seed [x, 2*x + 1, 10*x + 8, 7*x + 4] residue [0, 0, 0, 0, 0, 0, 0]
+det x + 5
+contradiction order 6 remainder [12*x + 7, 9*x + 6, 0]
+case 5 seed [11, 7, 1, 4] residue [0, 0, 0, 0, 0, 0, 0]
+det 8
+contradiction order 1 remainder [4, 1, 4]
+case 6 seed [11, 10*x + 11, 1, 5*x + 12] residue [0, 0, 0, 0, 0, 0, 0]
+det 8
+contradiction order 1 remainder [7, 5, 7]

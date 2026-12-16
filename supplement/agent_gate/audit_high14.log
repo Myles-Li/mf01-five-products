@@ -1,0 +1,14 @@
+rank 14 14 reflected p_i 79
+0 columns 1 MB 0 time 6.44e-05
+10 columns 65 MB 0.000104 time 0.000217
+20 columns 525 MB 0.056927 time 0.0032501
+30 columns 1737 MB 1.73718 time 0.0747171
+40 columns 3100 MB 10.9313 time 0.644746
+50 columns 3282 MB 22.3846 time 3.1953
+60 columns 2103 MB 14.941 time 9.77908
+70 columns 1092 MB 2.67241 time 12.6685
+80 columns 1135 MB 2.37053 time 12.9665
+81 columns 972 MB 2.38802 time 12.9975
+cap 972
+
+OK high_14_79

@@ -1,0 +1,7 @@
+b=0
+93 dim_bound 36 relations 166 storageKiB 7 seconds 1.86637
+pass 0 new 113 terms 3542 first 32
+variable 5 unit at weight 49
+b!=0
+zero at 108 exponents (b,v,u,g) 0 0 1 5
+PASS: a=0 excluded

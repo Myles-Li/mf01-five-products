@@ -1,0 +1,4 @@
+implicit, weight 3 {'c': 8*h*v^2 + 2*h*v*g + 8*v + 11*g, 'e': 5*h^2*v + 8*v^3 + 8*v^2*g + 11*v*g^2 + 8*g^3 + 8*g*b, 'f': 8*v^2 + 12*v*g + 7*g^2 + 5*b, 'u': 2*h^2*v + v^3 + 6*v^2*g + 7*v*g^2 + 5*v*b + 2*g^3}
+pivot 4*h^36 + 4*h^32 + 10*h^28 + 12*h^24 + 11*h^20 + 12*h^16 + h^12 + h^8 + 12*h^4 + 8
+pivot 8
+leading resultants: 3,10,9

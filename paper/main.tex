@@ -1,0 +1,172 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=26mm,top=26mm,bottom=25mm,headheight=16pt,headsep=15pt,footskip=29pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,microtype,enumitem,fancyhdr,xcolor,hyperref}
+\definecolor{ink}{HTML}{112C3D}
+\definecolor{accent}{HTML}{006762}
+\definecolor{muted}{HTML}{486070}
+\definecolor{tint}{HTML}{EDF6F4}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,
+pdftitle={Endpoint contact with five nonscalar multiplications},pdfauthor={},pdfsubject={MF-01. Hermite contact, exact certificates and partial Lean formalization}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{accent}MF-01\quad\color{muted} Endpoint contact with five products}
+\fancyhead[R]{\sffamily\small\color{muted}Preprint\quad 16 December 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Five-product contact\quad / \quad v1.0}
+\fancyfoot[R]{\sffamily\small\color{accent}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\setlist{leftmargin=1.6em,topsep=2pt,itemsep=2pt,parsep=1pt}
+\newcommand{\Cfive}{\mathcal C_5}
+\newcommand{\F}{\mathbb F}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\doc}[1]{\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/supplement/#1}{\texttt{\detokenize{#1}}}}
+\newcommand{\lean}[1]{\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/lean/NLA/MF01/#1.lean}{\texttt{\detokenize{#1}}}}
+\newcommand{\head}[1]{\par\smallskip{\sffamily\bfseries\color{accent}#1}\quad}
+\newcommand{\start}[1]{\clearpage\section{#1}}
+\newcommand{\tagline}[1]{\par{\sffamily\small\color{muted}#1}\par}
+\newcommand{\claim}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{8pt}\noindent\colorbox{tint}{\parbox{\dimexpr\linewidth-16pt}{\color{ink}#1}}\endgroup\par\smallskip}
+\renewcommand{\thesection}{\arabic{section}}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-3pt}{7pt}{\normalfont\LARGE\sffamily\bfseries\color{ink}}}
+\makeatother
+\raggedbottom
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\arraystretch}{1.13}
+\begin{document}
+\color{ink}
+\small\linespread{1.06}\selectfont
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 1pt}
+{\sffamily\small\bfseries\color{accent}NUMERICAL LINEAR ALGEBRA\quad / \quad COMPUTER-ASSISTED PROOF}\par
+\vspace{5pt}
+{\fontsize{25}{29}\selectfont\bfseries Endpoint contact with five\\nonscalar multiplications\par}
+\vspace{6pt}
+{\large\itshape A monotone construction, an upper bound under review\\and a partial Lean formalization\par}
+\vspace{10pt}
+\textbf{Abstract.}
+How flat can a polynomial be at two prescribed fixed points when only five products are available?
+We construct a strictly increasing degree-32 polynomial with exact contact orders
+$(12,13)$ using five products. A rational contraction certificate proves existence and monotonicity.
+For the converse problem we give a computer-assisted argument for $\Cfive\le165$, with the
+case analysis in an electronic supplement. Its main ingredients are a last-product test, reduction
+at primes above 13, and polynomial row identities valid over extensions of the residue field.
+The existing Lean development proves $\Cfive\le224$ and reduces a violation of 165 to four systems.
+The exclusion of those systems remains open in Lean. The proposed sharper bound is submitted for scrutiny.
+\medskip
+\section{Problem and results}
+Let $\mathcal P_m$ consist of polynomials obtainable from $1,x$ by at most $m$ products.
+At any time we may take real linear combinations for free and reuse all earlier outputs.
+If $p(-1)=-1$ and $p(1)=1$, put
+\[
+ a=\ord_{-1}(p+1),\quad b=\ord_1(p-1),\qquad
+ \mathcal C_m=\max_{p\in\mathcal P_m,\ p(\pm1)=\pm1}ab.
+\]
+This maximum exists since $x$ qualifies and $a+b\le\deg p+1\le 2^m+1$ by differentiation.
+For example $(3x-x^3)/2$ has orders $(2,2)$ and score 4. A large order means the local
+error decays to a correspondingly high power of the distance to the endpoint.
+We follow the contact formulation of Sahraneshinsamani~\cite{S}, who gives
+$\mathcal C_4=60$ and $\Cfive\le238$. The MF-01 entry~\cite{MF} singles out the threshold 168.
+\claim{\textbf{Theorem 1.} There exists a strictly increasing $p\in\mathcal P_5$ with $(a,b)=(12,13)$.
+\par\smallskip\textbf{Computer-assisted claim 2.} Every qualifying $p\in\mathcal P_5$ satisfies
+$ab\le165$. Together these give the proposed interval $156\le\Cfive\le165<168$.}
+Sections 2--3 prove Theorem 1. Sections 4--11 give the upper argument. The linked supplement contains the long case proofs in Chinese and forms part of this claim. Section 12 describes the limits of verification.
+The exact maximum remains undetermined.
+\head{Scope.} MF-01 asks for matching bounds on the best uniform sign error on
+$[-1,-\delta]\cup[\delta,1]$ for $0<\delta<1$, with both parameters explicit.
+Our results concern endpoint orders. They give no such matching bounds and imply no training speedup.
+\par\medskip
+\tagline{Electronic supplement and Lean sources \quad
+\href{https://github.com/Myles-Li/mf01-five-products/tree/v1.0}{github.com/Myles-Li/mf01-five-products \enspace(v1.0)}}
+
+\clearpage\linespread{1}\normalsize\section{A five-product construction}
+Consider the following ordered list of 23 parameters, independent of the input $x$,
+\[
+ y=(b_0,\ldots,b_7,r,\ell,m,a_0,a_2,a_1,a_c,k,t,h,n,v,e,f,g).
+\]
+The four coefficients indexed by $0,2,1,c$ multiply $C,X_2,x,1$ in that order.
+Write $B=x^8+\sum_{i=0}^7 b_i x^i$ and $\beta=b_7/2$. The first two products are
+\[
+ X_2=x\cdot x,\qquad C=X_2(X_2+\beta x).
+\]
+Set
+\begin{align*}
+ s&=(b_6-\beta^2)/2,&q&=(b_5-2s\beta)/2,\\
+ A&=b_4-s^2-2\beta q+1,&z&=(2sq+A\beta-b_3)/2,\\
+ T&=C+sX_2+qx,&N&=X_2+zx .
+\end{align*}
+One more product gives the desired octic,
+\begin{equation}
+ B=(T+N)(T-N)+AC+(b_2-q^2+z^2)X_2+b_1x+b_0. \label{octic}
+\end{equation}
+Indeed the coefficients of $x^7,x^6,x^5$ in $T^2$ are $2\beta,\beta^2+2s,2q+2s\beta$.
+Those of $x^4,x^3$ in $T^2-N^2+AC$ are $s^2+2\beta q-1+A,2sq-2z+A\beta$.
+The displayed low-degree correction completes the identity. See also the general
+three-product evaluation of octics in~\cite{RJL}.
+\head{The last two gates.} Define
+\begin{align}
+ U&=rC+\ell X_2+mx, \nonumber\\
+ S&=(B+U)(B-U)+r^2 B+a_0 C+a_2 X_2+a_1x+a_c, \label{S}\\
+ V&=kB+tC+hX_2+nx,\nonumber\\
+ P&=(S+V)(S-V)+k^2 S+vB+eC+fX_2+gx. \label{P}
+\end{align}
+Thus $P$ is monic of degree 32. Let $\Delta=P(1)-P(-1)$. Whenever $\Delta\ne0$, the output
+\[
+ p(x)=\frac{2P(x)-P(1)-P(-1)}{\Delta}
+\]
+fixes both endpoints. Evaluations at the two fixed scalars can be absorbed into the real coefficients.
+This count applies to matrices of any size, with the identity matrix for the constant 1.
+\head{Specifying the coefficients exactly.} Write $J_i^\sigma(P)=[u^i]P(\sigma+u)$.
+The map $F\colon\R^{23}\to\R^{23}$ concatenates the jets $J_1^{-1},\ldots,J_{11}^{-1}$
+and $J_1^1,\ldots,J_{12}^1$ of $P$. Let $y_0$ be the entries of \doc{centre156.txt}
+rounded to multiples of $10^{-80}$, with ties to even. Take $\rho=10^{-50}$.
+Our $y$ is the unique zero of $F$ in $\|y-y_0\|_\infty\le\rho$.
+Finite decimal coefficients by themselves need not give even the first vanishing jet.
+
+\start{Rational certificate for the construction}
+\head{Checks at the centre.} Use maximum absolute row sum for the matrix norm. With
+$A=DF(y_0)$, the integer calculations in \doc{verify156.py} supply a rational $R$ such that
+\begin{align*}
+ \|y_0\|_\infty&<410, &\|F(y_0)\|_\infty&<10^{-60},\\
+ \|R\|_\infty&<100,&\|I-RA\|_\infty&<1/100.
+\end{align*}
+The program chooses $R$ by elimination in decimal arithmetic and then checks the two
+matrix inequalities using integers. The choice need only satisfy these inequalities.
+Take $D=2\cdot 10^{80}$. Denominators $D,D^2,D^4,D^8$ suffice successively
+for $(B,C),(U,V),S,P$. The respective degrees in the parameters are at most $1,2,4,8$.
+For $f(t)=F(y_0+t e_i)$ we therefore have exactly
+\[
+ 840 f'(0)=\sum_{j=1}^4 w_j\bigl(f(j)-f(-j)\bigr),\qquad w=(672,-168,32,-3).
+\]
+The checker tests this formula on all monomials through degree eight.
+\head{Checks throughout the box.} Give parameter variables weight $W=512$ and $x$ weight 1.
+The sum of absolute coefficients multiplied by the corresponding monomial weights is
+submultiplicative. From \eqref{S}--\eqref{P} the following quantities majorize the weighted sums,
+\begin{align*}
+ B_*&=1+8W,\quad C_*=257,\quad U_*=W(C_*+2),\quad V_*=W(B_*+C_*+2),\\
+ S_*&=B_*^2+U_*^2+W^2B_*+W(C_*+3),\\
+ M&=S_*^2+V_*^2+W^2S_*+W(B_*+C_*+2),\qquad 2^{32}M<10^{37}.
+\end{align*}
+Shifting $x$ by $\pm1$ costs a factor at most $2^{32}$. Differentiating parameter monomials
+once or twice costs factors at most $8$ and $56$ respectively, summed over indices.
+Each jet thus has gradient and Hessian entrywise absolute sums below $10^{38}$ and $10^{39}$.
+For $T(y)=y-RF(y)$,
+\[
+ \sup\|DT\|_\infty<1/100+100\cdot10^{39}\rho<1/2,\quad
+ \|T(y_0)-y_0\|_\infty<100\cdot10^{-60}<\rho/2 .
+\]
+Hence $T$ contracts the closed box into itself. Since $RA$ is invertible, its unique fixed point
+solves $F=0$ and is the only such zero there.
+\head{Exact orders and monotonicity.} At $y_0$ the gap and the jets $J_{12}^{-1},J_{13}^1$
+belong respectively to $(633,634),(139971,139972),(88556,88557)$. Each jet
+changes by less than $10^{-12}$, so all three remain positive. At the zero of $F$,
+\[
+ W_1(t)=(1+t)^{31}P'\bigl((t-1)/(t+1)\bigr)
+\]
+can have terms only in degrees 11 through 19, by the two multiplicities of $P'$.
+All nine coefficients exceed $10^9$ at $y_0$. Each varies by at most
+$8\cdot32\cdot2^{31}M\rho<1$. Thus $P'>0$ on $(-1,1)$, proving Theorem 1. \hfill$\square$
+
+\input{reduction}
+\input{cases}
+\input{elimination}
+\input{appendix}

@@ -1,0 +1,21 @@
+43 dim_bound 93 relations 525 storageKiB 407 seconds 0.128207
+pass 0 new 28 terms 1020 first 15
+variable 6 unit at weight 35
+44 dim_bound 2705 relations 5189 storageKiB 63731 seconds 1.42836
+pass 0 new 22 terms 6709 first 15
+44 dim_bound 1010 relations 3230 storageKiB 23407 seconds 2.31191
+pass 1 new 242 terms 141929 first 15
+44 dim_bound 624 relations 2329 storageKiB 19119 seconds 3.09159
+pass 2 new 318 terms 169437 first 26
+44 dim_bound 552 relations 1890 storageKiB 16404 seconds 3.72885
+pass 3 new 59 terms 29694 first 26
+44 dim_bound 540 relations 2050 storageKiB 16635 seconds 4.39224
+pass 4 new 19 terms 9436 first 26
+44 dim_bound 537 relations 2291 storageKiB 17574 seconds 5.03013
+pass 5 new 0 terms 0 first 44
+weight 44 columns 17830 codimension at most 537
+basis 537 rules 127
+krylov 537
+gcd endpoint 1 gamma 1 v 0
+x + 10
+Verified: neither zero nor linear L in this chart.

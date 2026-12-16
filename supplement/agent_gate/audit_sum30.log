@@ -1,0 +1,21 @@
+cover 50 by [(7, 24), (8, 21), (9, 19), (10, 18), (11, 17), (12, 16), (13, 15), (14, 14)]
+sum 31 7 ordinary gcd support -1/4 0 fiber rank 1
+sum 31 8 ordinary gcd support -5/4 1/4 fiber rank 1
+sum 31 9 ordinary gcd support -5/16 0 fiber rank 1
+sum 31 10 ordinary gcd support -21/16 5/16 fiber rank 1
+sum 31 11 ordinary gcd support -3/8 0 fiber rank 1
+sum 31 12 ordinary gcd support -11/8 3/8 fiber rank 1
+sum 31 13 ordinary gcd support -7/16 0 fiber rank 1
+sum 31 14 ordinary gcd support -23/16 7/16 fiber rank 1
+sum 31 15 ordinary gcd support -1/2 0 fiber rank 1
+all 32 and 33 sums with product >=168 verified
+OK cover
+projection 8 gcd degree 48 local [46, 46] ordinary 2
+projection 9 gcd 1
+projection 10 gcd degree 19 local [14, 15] ordinary 5
+projection 11 gcd degree 42 local [42, 44] ordinary 0
+projection 12 gcd degree 36 local [33, 33] ordinary 3
+projection 13 gcd 1
+projection 14 gcd degree 27 local [23, 24] ordinary 4
+projection 15 gcd degree 45 local [45, 45] ordinary 0
+OK sum30

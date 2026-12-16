@@ -1,0 +1,72 @@
+# Reproducing the calculations
+
+Work from the root of a fresh [v1.0 checkout](https://github.com/Myles-Li/mf01-five-products/tree/v1.0). Keep Python and C++ assertions enabled. Avoid `-O`, `PYTHONOPTIMIZE` and `NDEBUG`. The reference environment uses Python 3.13.7 and python-flint 0.9.0 on Windows x64. The lightweight verifier requires Python 3.11 or later. Python-flint is only needed for the algebra checks. The full native checks were developed with MSVC.
+
+## Check in stages
+
+| Command | What it checks | What remains |
+| --- | --- | --- |
+| `python -B verify.py --integrity-only` | Release hashes and three archived Lean input lists | All mathematics and compilation |
+| `python -B verify.py` | Also checks the seven minimal thresholds, exact lower certificate, saved prime fibres and two small matrices | Generation of matrices, all large row identities and the lifting proofs |
+| `python -B verify.py --algebra` | Adds an interval construction, 22 sextic multiplier identities, selected triple-root corrections, all three sum-27 input and terminal checks and two scalar back-substitutions | Full polynomial matrix identities, reconstruction of saved scalar inputs and review of the proof |
+| `python -B scripts/replay168.py` | Regenerates the 17 equations, interpolation samples, scalar matrix and prime fibres, then checks the exceptional cases and endpoints | Seven large row identities and the case reductions |
+| `python -B scripts/replay168.py --rows` | Adds the seven full row identities in the distinct-value case | Other branches and mathematical review |
+
+For the algebra layer, install the pinned package in a fresh environment.
+
+```sh
+python -m venv .venv
+# Activate .venv using the command for your shell
+python -m pip install -r requirements.txt
+python -B verify.py --algebra
+```
+
+The programs fail on assertion or process errors. A message in `terminal168.py` reminds you to handle the exceptional roots separately. The other scripts account for those roots. The [Lean instructions](lean/README.md) are independent of these commands.
+
+## Lower bound and sextic obstruction
+
+- [verify156.py](supplement/verify156.py) uses the decimal [centre](supplement/centre156.txt) as rational input. It checks existence in a radius $10^{-50}$ box, the signs of the first surviving jets and the nine possible derivative coefficients. An approximate inverse is only a witness generator. The inequalities are checked with integers. [gate_audit156.py](supplement/gate_audit156.py) instead uses interval arithmetic at the factors.
+- [audit_frob13_relations.py](supplement/audit_frob13_relations.py) multiplies out the 22 stored [identities](supplement/frob13_relations.json.gz) directly. Expected output includes 44 spanning monomials and determinant 10 in characteristic 13. The remaining sextic classification is a separate argument.
+
+## Sum-27 polynomial matrices
+
+Run in an **x64 MSVC developer shell** with AVX2 support and the Python environment active. Use a disposable checkout for research scripts that generate files. The replay below isolates generated matrices in a temporary directory.
+
+```sh
+cd supplement
+python -B replay27.py full
+cd ..
+```
+
+An optional final argument `1`, `2` or `3` restricts the run to score 180, 176 or 170. The modes `terminal` and `ends` skip the middle polynomial matrix identities. A successful `full` run must report all columns through the indicated coefficient, starting at zero.
+
+| Score | Coefficient file | Columns | Last index | Eliminant / regular degrees |
+| --- | --- | ---: | ---: | ---: |
+| 180 | [final.coeff](supplement/agent_gate/final.coeff) | 2373 | 26675 | 16533 / 16418 |
+| 176 | [final.coeff](supplement/agent_cross/q4/final.coeff) | 2342 | 31188 | 19159 / 19052 |
+| 170 | [final.coeff](supplement/agent_cross/q4_170/final.coeff) | 2342 | 29795 | 18390 / 18292 |
+
+The three runs share code. The [earlier complete run](supplement/row-checks-27.txt) records about 950 seconds in total for the native identity checks. Scores 170 and 176 are the required branches. Score 180 checks an overlapping case.
+
+## Distinct values for orders 12 and 14
+
+Use the same developer shell. Allow several gigabytes for scratch space. The interpolation and fixed fibres use AVX2. The additional full row check requires **AVX-VNNI**. It may take many minutes on a single CPU core. The wrapper creates a temporary working directory and recompiles the checkers from source.
+
+```sh
+python -B scripts/replay168.py --rows
+```
+
+To resume after rebuilding a matrix separately, supply `--matrix PATH_TO_SCALAR_BIN`. This skips matrix generation, uses the archived metadata and requires the exact SHA-256 below. The default workflow needs no external data file.
+
+1. [The reduction plan](supplement/scalar168/plan2.txt) fixes row choices. The 42 conjugate pairs reconstruct the polynomial matrix. Its 221,163,452 bytes have SHA-256 `e4df6dccc9ce3fcb0e609c87187e9c8edfdb1e89bc3c2a4f6ed796ff1d8765f9`.
+2. [The scalar certificate](supplement/scalar168/final.coeff) has 14 padded segments, each of length 56,237. The first polynomial is the eliminant, the second is auxiliary, and the next twelve are six denominators and six numerators. Coefficients are bytes in ascending powers of $s=b-2$.
+3. The direct row check passes 227 as the extra degree allowance and supplies **no truncation limit**. Expect seven identities across 3,026 columns through coefficient 36,557. The [archived run](supplement/scalar168/repair.log) used a tail-repair variant. All seven correction factors were 1. See [the equivalence argument](supplement/END168.md).
+4. Expect degrees 36,247 and 36,182 before and after stripping denominator factors. The endpoint gcd has degree 75 and divides the required nonzero quantity. The exceptional parameter support is $0,3,4,5,6,10,11,12$. Two cases require additional matrices, with determinant 3 at 4 and a disagreement of 3 versus 2 at 10.
+
+## Boundaries and provenance
+
+The full native runs above check particular polynomial identities. They do not replay every local valuation calculation. Use [the proof guide](PROOF_GUIDE.md) for the separate case arguments and entry points. Earlier Chinese notes assume that the current directory is the original research root. In this archive that directory is `supplement/`. Activate the Python environment instead of setting the historical `tmp/deps` path. Create `supplement/tmp` if using the individual compilation recipes. Some optional search and exploration programs require NumPy, SciPy or SymPy and intermediate data regenerated by the surrounding notes. The release checkers do not depend on those searches.
+
+[CHANGELOG.md](CHANGELOG.md) separates the checks repeated for release from historical runs. [SHA256SUMS](SHA256SUMS) records the distributed files other than itself. A hash establishes byte identity and does not establish the correctness of a computation.
+
+To typeset the paper, run `tectonic main.tex` in [paper](paper/). Standard XeLaTeX with the packages in the preamble is another option. Rebuilding the PDF may change the timestamp and digest.

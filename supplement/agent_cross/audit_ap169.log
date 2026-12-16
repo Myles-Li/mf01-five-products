@@ -1,0 +1,17 @@
+normalized row 9 [8, 3, 9]
+normalized row 11 [9, 2, 3]
+normalized row 13 [5, 2, 10]
+normalized row 15 [8, 12, 4]
+P5 initial triple 5 10 2
+P5 initial triple 3 6 9
+D slope^2=3, weight5 4*q*u + 10
+F0 slope^2=3, weight5 8*q*u + 6
+H0 slope^2=3, weight5 5*q*u + 4
+B1 slope^2=3, weight5 9*q*u + 9
+B2 slope^2=3, weight5 6*q*u + 4
+truncated 13 13*x^12*u + 78*x^11*u^2 + 286*x^10*u^3 + 715*x^9*u^4 + 1287*x^8*u^5
+truncated 14 -91*x^12*u^2 - 728*x^11*u^3 - 3003*x^10*u^4 - 8008*x^9*u^5
+truncated 16 -1820*x^12*u^4 - 17472*x^11*u^5
+t^2-scaled odd determinant -15/65536
+F18,F19 pivots -35/128
+pure even polynomial identity (0, 9*x^13, 0)

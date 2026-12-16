@@ -1,0 +1,11 @@
+# Retain original certificate bytes and archived Lean source hashes.
+* -text
+*.pdf binary
+*.coeff binary
+*.gz binary
+*.bin binary
+*.cert -diff
+*.lean linguist-language=Lean
+supplement/** linguist-vendored=false
+lean/NLA/MF01/Elim*.lean linguist-generated=true
+lean/NLA/MF01/*Data*.lean linguist-generated=true

@@ -1,0 +1,12 @@
+rows 200 time 0.489676
+rows 400 time 1.06241
+rows 600 time 1.75274
+rows 800 time 2.49864
+rows 1000 time 3.3105
+rows 1200 time 4.19474
+rows 1400 time 5.18702
+rows 1600 time 6.31233
+rows 1800 time 7.57161
+rows 2000 time 9.00954
+matrix 2046 x 2342 terms 70545413 seconds 9.53452
+time 9.633021999965422 peakMiB 101.7578125 exit 0

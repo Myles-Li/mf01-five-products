@@ -1,0 +1,105 @@
+28 dim_bound 447 relations 179 storageKiB 195 seconds 0.033934
+32 dim_bound 603 relations 402 storageKiB 692 seconds 0.0456619
+im 34 rank 1 not_divisible 1 tried 1
+im 35 rank 1 not_divisible 0 tried 1
+im 36 rank 2 not_divisible 1 tried 2
+36 dim_bound 758 relations 483 storageKiB 1656 seconds 0.0680783
+im 37 rank 3 not_divisible 1 tried 3
+im 38 rank 4 not_divisible 1 tried 5
+im 39 rank 6 not_divisible 2 tried 6
+im 40 rank 8 not_divisible 2 tried 8
+40 dim_bound 909 relations 723 storageKiB 3049 seconds 0.10202
+im 41 rank 10 not_divisible 2 tried 10
+im 42 rank 13 not_divisible 3 tried 13
+im 43 rank 15 not_divisible 2 tried 16
+im 44 rank 19 not_divisible 4 tried 19
+44 dim_bound 1062 relations 981 storageKiB 5096 seconds 0.158456
+im 45 rank 22 not_divisible 3 tried 22
+im 46 rank 26 not_divisible 4 tried 26
+im 47 rank 28 not_divisible 2 tried 31
+im 48 rank 29 not_divisible 1 tried 32
+48 dim_bound 1225 relations 1242 storageKiB 7719 seconds 0.242429
+im 49 rank 30 not_divisible 1 tried 32
+im 50 rank 30 not_divisible 0 tried 31
+im 51 rank 30 not_divisible 0 tried 31
+im 52 rank 30 not_divisible 0 tried 30
+52 dim_bound 1398 relations 1503 storageKiB 11228 seconds 0.360682
+im 53 rank 30 not_divisible 0 tried 30
+im 54 rank 30 not_divisible 0 tried 30
+im 55 rank 30 not_divisible 0 tried 30
+im 56 rank 30 not_divisible 0 tried 30
+56 dim_bound 1579 relations 1778 storageKiB 15376 seconds 0.513226
+im 57 rank 30 not_divisible 0 tried 30
+im 58 rank 30 not_divisible 0 tried 30
+im 59 rank 30 not_divisible 0 tried 30
+im 60 rank 30 not_divisible 0 tried 30
+60 dim_bound 1767 relations 2070 storageKiB 20269 seconds 0.711911
+im 61 rank 30 not_divisible 0 tried 30
+im 62 rank 30 not_divisible 0 tried 30
+im 63 rank 30 not_divisible 0 tried 30
+im 64 rank 30 not_divisible 0 tried 30
+64 dim_bound 1963 relations 2378 storageKiB 26062 seconds 0.965042
+im 65 rank 30 not_divisible 0 tried 30
+65 dim_bound 2013 relations 2459 storageKiB 27668 seconds 1.03907
+im 66 rank 30 not_divisible 0 tried 30
+im 67 rank 30 not_divisible 0 tried 30
+67 dim_bound 2115 relations 2622 storageKiB 31084 seconds 1.19972
+im 68 rank 30 not_divisible 0 tried 30
+68 dim_bound 2167 relations 2704 storageKiB 32898 seconds 1.28877
+im 69 rank 30 not_divisible 0 tried 30
+69 dim_bound 2220 relations 2788 storageKiB 34784 seconds 1.3817
+im 70 rank 30 not_divisible 0 tried 30
+im 71 rank 30 not_divisible 0 tried 30
+71 dim_bound 2326 relations 2958 storageKiB 38781 seconds 1.58126
+weight 71 columns 23092 codimension at most 2326
+degree-30 action on p, primitive polynomial x^30 + 9*x^29 + 4*x^28 + 12*x^27 + 8*x^26 + 3*x^25 + 8*x^24 + 4*x^23 + 2*x^22 + 10*x^21 + 5*x^20 + 6*x^19 + 5*x^18 + 3*x^17 + 9*x^15 + 7*x^14 + 6*x^13 + 7*x^12 + 11*x^11 + x^10 + 3*x^9 + 10*x^8 + 4*x^7 + 3*x^6 + 10*x^5 + 9*x^4 + 4*x^3 + 2*x + 12
+two high endpoint conditions give gcd 1
+[237, 268, 334, 398, 474, 555]
+28 dim_bound 1592 relations 2269 storageKiB 988 seconds 0.259028
+32 dim_bound 1971 relations 3565 storageKiB 2087 seconds 0.610749
+36 dim_bound 2312 relations 4700 storageKiB 3183 seconds 1.26963
+40 dim_bound 2649 relations 5658 storageKiB 4245 seconds 2.17066
+41 dim_bound 2733 relations 5896 storageKiB 4540 seconds 2.43958
+pass 0 new 70 terms 69187 first 18
+28 dim_bound 1574 relations 2450 storageKiB 873 seconds 2.74294
+32 dim_bound 1967 relations 3681 storageKiB 1791 seconds 3.12156
+36 dim_bound 2311 relations 4195 storageKiB 2535 seconds 3.72076
+40 dim_bound 2648 relations 5221 storageKiB 3433 seconds 4.57951
+41 dim_bound 2733 relations 5478 storageKiB 3671 seconds 4.84041
+pass 1 new 205 terms 116057 first 14
+28 dim_bound 767 relations 3100 storageKiB 785 seconds 5.19633
+32 dim_bound 875 relations 3751 storageKiB 1027 seconds 5.45958
+36 dim_bound 983 relations 2490 storageKiB 610 seconds 5.7175
+40 dim_bound 1091 relations 2854 storageKiB 757 seconds 5.99066
+41 dim_bound 1118 relations 2947 storageKiB 799 seconds 6.07877
+pass 2 new 255 terms 34369 first 8
+variable 6 unit at weight 24
+28 dim_bound 1592 relations 2269 storageKiB 1030 seconds 0.280118
+32 dim_bound 1971 relations 3565 storageKiB 2155 seconds 0.699069
+36 dim_bound 2312 relations 4700 storageKiB 3271 seconds 1.41547
+37 dim_bound 2395 relations 4939 storageKiB 3518 seconds 1.66884
+pass 0 new 70 terms 69187 first 18
+28 dim_bound 1574 relations 2429 storageKiB 895 seconds 1.95883
+32 dim_bound 1967 relations 3635 storageKiB 1851 seconds 2.36939
+36 dim_bound 2311 relations 4321 storageKiB 2602 seconds 3.01213
+37 dim_bound 2395 relations 4579 storageKiB 2830 seconds 3.21274
+pass 1 new 199 terms 149323 first 17
+28 dim_bound 984 relations 3126 storageKiB 1040 seconds 3.66336
+32 dim_bound 1144 relations 3162 storageKiB 1058 seconds 4.06243
+36 dim_bound 1304 relations 3122 storageKiB 1042 seconds 4.39473
+37 dim_bound 1344 relations 3256 storageKiB 1113 seconds 4.48581
+pass 2 new 379 terms 100593 first 10
+28 dim_bound 380 relations 2494 storageKiB 86 seconds 4.62929
+variable 6 unit at weight 30
+simple 0 (1, [(a + 12, 6), (a, 10)])
+double 0 5
+simple 1 (1, [(a, 7), (a + 12, 9)])
+double 1 6
+both 12
+nonzero simple (1, [(a + 6, 13)])
+nonzero ordinary (1, [(a, 2), (a + 10, 21)]) (5, [(a + 2, 1), (a + 12, 1), (a, 2), (a + 10, 21)])
+exceptional h=1/2 [ 8,  6, 11]
+[10, 10,  6]
+[ 5,  8,  0]
+[12,  9,  0]
+deep X^9 leading coefficients 3,2

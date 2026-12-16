@@ -1,0 +1,21 @@
+denominator of first row 0 16533 16533 seconds 0.395
+first row denominator passes all columns 16533 seconds 0.66
+common denominator passes all columns 16533 seconds 2.01
+projection combination 0 0 seconds 2.354
+coordinate residual nonzero counts [65888, 65879, 65947, 65831, 65868] seconds 3.353
+correction 1 1 degree 87 new exceptions 87 seconds 3.603
+correction 2 1 degree 90 new exceptions 90 seconds 3.619
+correction 3 1 degree 87 new exceptions 87 seconds 3.634
+correction 4 1 degree 80 new exceptions 80 seconds 3.65
+correction 5 1 degree 65 new exceptions 65 seconds 3.666
+coordinate residual nonzero counts [0, 0, 0, 64898, 0] seconds 4.648
+correction 4 2 degree 1 new exceptions 81 seconds 4.924
+coordinate residual nonzero counts [0, 0, 0, 0, 0] seconds 5.917
+all polynomial identities pass seconds 5.96
+unresolved factors from coordinate denominators degree 115 linear roots [(10, 3), (7, 4), (5, 6), (11, 15), (3, 17), (1, 18), (12, 19), (9, 33)]
+degree after open conditions 16405 of 16418 seconds 6.529
+degree after high rows 16342 seconds 7.655
+remaining after determinant degree 0 linear roots []
+residual factors stored 115 0 seconds 7.847
+combined residual degree 115 linear roots [(10, 3), (7, 4), (5, 6), (11, 15), (3, 17), (1, 18), (12, 19), (9, 33)]
+time 8.235821400012355 peakMiB 58.8046875 exit 0

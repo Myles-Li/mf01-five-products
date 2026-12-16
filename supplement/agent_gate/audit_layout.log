@@ -1,0 +1,12 @@
+relative.txt 255001 terms, no duplicates
+six.txt 395 terms, no duplicates
+case 180 basis 2276 2373 high z-splits 97 raw 296 sources {-1: 133, 0: 1731, 1: 82} weight delta 53293
+relations {'vectors': 7097, 'nnz': 33843920, 'cells': 37223712, 'padding': 398826, 'units': 4586} poly {'vectors': 1946, 'nnz': 66125634, 'cells': 72649248, 'padding': 468857}
+relative.txt 255812 terms, no duplicates
+six.txt 523 terms, no duplicates
+case 176 basis 2276 2342 high z-splits 66 raw 597 sources {-1: 251, 0: 1783, 1: 64} weight delta 62319
+relations {'vectors': 7408, 'nnz': 41607367, 'cells': 45727472, 'padding': 461303, 'units': 4586} poly {'vectors': 2098, 'nnz': 72998937, 'cells': 80452640, 'padding': 499144}
+relative.txt 255291 terms, no duplicates
+six.txt 390 terms, no duplicates
+case 170 basis 2271 2342 high z-splits 71 raw 297 sources {-1: 128, 0: 1836, 1: 82} weight delta 59532
+relations {'vectors': 7093, 'nnz': 33965224, 'cells': 37354160, 'padding': 398340, 'units': 4578} poly {'vectors': 2046, 'nnz': 70545413, 'cells': 77764496, 'padding': 484933}

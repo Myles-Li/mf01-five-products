@@ -1,0 +1,136 @@
+
+\start{The information left by the last two products}
+If $ab>165$, then $a+b\ge26$ and $\deg p\ge25$. Before the first failure to
+double the current maximum degree $n$, exactly one generator has degree $n$.
+Omitting that generator from one factor leaves degree at most $n/2$, so even
+with all later doublings the final degree is at most 24. Failure at the first step,
+or discarding the fifth product, gives at most 16. Thus all five degrees double,
+and the output has degree 32. This argument permits cancellations and reuse.
+
+For a monic polynomial of even degree let $\lfloor\sqrt{\cdot}\rfloor$ denote the polynomial
+part, including the constant, of its monic Laurent square root at infinity.
+For the monic rescaling $P$ of an output, form
+\[
+ S=\lfloor\sqrt P\rfloor,\quad B=\lfloor\sqrt S\rfloor,\quad
+ G=S^2-P,\quad J=B^2-S,\quad \beta=B_7/2,\quad C=x^4+\beta x^3.
+\]
+We use $U_i=[x^i]U$ for coefficients. Put $V_2=\langle1,x,x^2,C\rangle$, $V_3=V_2+\langle B\rangle$.
+Let $L$ be the strictly positive-degree part of the quotient of $G$ by $B$, and $E=G-BL$.
+For $\deg U\le8$ set $U^*=U-U_8 B$ and
+$\pi(U)=(U^*_6,U^*_5,U^*_3-\beta U^*_4)$.
+\claim{\textbf{Lemma 3.} With $j=\pi(J),\ e=\pi(E),\ Q=\pi(L^2)$ one has
+\begin{align}
+ J_7=G_{15}=G_{14}=G_{13}&=0,\quad L_3=\beta L_4,\quad E_7=B_7 E_8, \label{six}\\
+ 4w^2j-4we+Q&=0\quad\text{for some }w\in\R. \label{last}
+\end{align}
+In particular the three columns have zero determinant.}
+\textit{Proof.}
+Suppose the preceding largest monic generator is $M$ of degree $n$, with lower
+space $V$ of degree at most $n/2$. A monic output at the next step has the form
+$(M+U)(M+U')+\alpha M+W$ for $U,U',W\in V$. Completing the square gives
+$T^2-D^2+H$ with $T=M+(U+U'+\alpha)/2$, $D=(U-U')/2$, $H\in V$.
+If $r=D_{n/2}$, the polynomial square root is $T_0=T-r^2/2$ by comparison
+through degree $n$. Its square minus the output equals $D^2-r^2T_0$ modulo $V$.
+
+Applying this twice identifies $S,B$ in their preceding spaces. The degree-seven
+term of the octic is twice the cubic term of the monic quartic, which gives $V_2,V_3$.
+At the fourth gate the terms of degrees eight and seven cancel in $J$, so $\deg J\le6$.
+At the fifth gate write $D=kB+U$ with $U\in V_2$ and remove the constant component of $U$
+modulo $V_3$. Then
+\[
+ G\equiv k^2J+2kBU+U^2\pmod {V_3},\qquad L=2kU .
+\]
+This gives \eqref{six} since $(U^2)_7=2\beta(U^2)_8$. Projection gives
+$e=k^2j+\pi(U^2)$, proving \eqref{last} with $w=k^2$, even when $k=0$.\hfill$\square$
+
+\start{Reducing the contact pairs}
+We now describe the global reduction. All pairs below are lower thresholds on
+orders. If a program meets a larger pair coordinatewise, it also meets the smaller
+one. The mirror $-p(-x)$ interchanges the two orders at no cost, so suppose $a\le b$.
+For $a\le6$, the derivative bound gives $ab\le a(33-a)\le162$. Otherwise
+$b\ge\max(a,\lfloor165/a\rfloor+1)$ for a violation. This gives the following
+antichain, since all $a\ge13$ are covered by $(13,13)$.
+\begin{center}\small
+\begin{tabular}{@{}rrrl@{}}
+\toprule
+$a$ & $b$ & $ab$ & Exclusion used in the argument\\
+\midrule
+7&24&168& \lean{StrictSix}, integer elimination\\
+8&21&168& \lean{StrictFour}, characteristic 7 and lifting\\
+9&19&171& \lean{StrictFour}, characteristic 19 and lifting\\
+10&17&170& Section 7, third matrix\\
+11&16&176& Section 7, second matrix\\
+12&14&168& Sections 9--11, three residue cases\\
+13&13&169& Section 8, balanced orders\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first three exclusions can be read directly as Lean proofs. For a separate
+mathematical route see \doc{agent_gate/AUDIT_HIGH.md}, especially the minimal
+coverage in its first section. This avoids using the later global bounds as premises.
+The pair $(12,15)$ is redundant in this table. It occurs in a common elimination
+below and supplies an additional check.
+
+\head{What the Lean implications say.}
+\lean{Definitions} models every intermediate state as the set of available linear
+combinations. A step adjoins the product of two elements of the same state.
+In \lean{Bridge}, $\mathrm{Candidate}(a,b)$ asks for the monic row data, a nonzero
+$t$, and divisibilities $(x+1)^a\mid P+t$, $(x-1)^b\mid P-t$.
+The theorem \texttt{MF01.strict\_four} derives the disjunction of the last four
+candidate systems in the table from any violation. \texttt{MF01.contact\_box} also places
+both orders in $[10,18]$ whenever $ab>162$. A candidate is a necessary system.
+Our later argument retains the originating program whenever extra identities are needed.
+
+\head{An unconditional checkpoint.} The separate proof \lean{Bound224}
+first uses $a+b\le30$ for $ab>168$ from the preceding formal reduction.
+If $ab\ge225$, then $(a+b)^2-4ab=(a-b)^2$ forces $a=b=15$.
+For these orders the derivative is $32(x^2-1)^{14}$ times a monic cubic after
+normalization. Substituting its three free coefficients in the six rows, the certificate
+in \lean{Elim30_15} expresses a nonzero multiple of the squared endpoint difference
+as a polynomial combination of vanishing rows. The endpoints differ, a contradiction.
+This proof of 224 is independent of the four outstanding exclusions.
+
+\start{Reduction at 13 and a common sextic test}
+The coefficients of the two factors at each gate, expressed in previous generators,
+and those of the output are finitely many variables. The contact equations have
+rational coefficients. Nonvanishing conditions can be encoded by adjoining inverses.
+A real solution therefore gives a solution over $\overline{\mathbb Q}$ by the weak
+Nullstellensatz. We seek contradictions over a finite extension of $\mathbb Q_{13}$
+containing the resulting coefficients. We allow further extensions and normalize
+$\nu(13)=1$. Bars denote reduction in the valuation ring. No integrality of the original
+gate coefficients is presumed. Equations \eqref{six} are integral once $P$ is integral,
+since the only divisions are by 2 or by a monic polynomial. Homogenize \eqref{last}
+and scale its two coordinates until at least one is a unit. A common projective root
+survives reduction, possibly at zero or infinity.
+
+\head{Sextic test.} Over $\overline{\F}_{13}$ consider, up to a constant,
+\[
+ P_0=(x^{26}-Z^{26})M+\gamma x^{13},\qquad M\ \text{monic of degree six}.
+\]
+By the computation below, the six rows and a common projective root imply $\gamma=0$. Moreover $M$ belongs
+to at least one of the following families, with $D_i$ monic of degree $i$,
+\begin{equation}
+ D_3^2,\quad (x^2+t)D_2^2,\quad
+ x^6+b x^4+d x^2+f \quad (b^3+2bd+7f=0). \label{families}
+\end{equation}
+The indices $9,17,18,19,21,25$ are the weights of the six rows in \eqref{six}, in order. Translate to $x=y-h$ to kill the
+quintic term of $M$, writing the remaining coefficients as $b,c,d,e,f$ in descending
+order. Put $u=h^{13}$, $v=Z^{26}-u^2$, $P_*=(y^{26}-2uy^{13})M$.
+Form the quotient rows using only degrees 12 down to 9 of $G$, enforcing the higher rows separately. Thus adding $\gamma y^{13}-vM$ leaves both roots and these quotient coefficients unchanged and shifts the projected remainder by $v(1,0,c)^t$. With the sign convention in \doc{FROB13.md}, the five rows
+$F_9,F_{17},F_{18},F_{21},F_{25}$ of $P_*$ vanish and $F_{19}=\gamma$.
+Project the three columns by $T\mapsto(T_2,T_3-cT_1)$ to obtain $(A,B),(D,H),(U,V)$.
+The binary resultant gives
+\[
+ (AV-BU)^2-4(AH-BD)(DV-HU)=0 .
+\]
+The certificate \doc{frob13_relations.json.gz} checks 22 identities
+$V_i F_{19}^3=\sum_{j\ne19}C_{ij}F_j$ using exactly the five rows.
+If $\gamma\ne0$, every $V_i$ vanishes. Reducing by the 22 indicated monomials
+strictly increases lexicographic order at fixed weight. At $b=0$ only 44 monomials
+of weight at most 19 remain, forcing $F_{19}^2=0$ by weight 38.
+Otherwise scale to $b=1$. The same reductions now lower weight or increase
+lexicographic order. On the 44 evaluations, including 1, multiplication by each
+projected entry is represented by a matrix. Substitution in the resultant in the
+given order yields a matrix of determinant $10\bmod13$ annihilating that nonzero
+column. This contradiction uses no commutativity of the matrices. The direct
+checker is \doc{audit_frob13_relations.py}. Section 8 completes the classification.

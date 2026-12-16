@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.obj
+*.exe
+.venv/
+.lake/
+supplement/tmp/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.xdv
+paper/*.synctex.gz
+.DS_Store
+Thumbs.db

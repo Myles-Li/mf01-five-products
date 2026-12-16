@@ -1,0 +1,5 @@
+Hermite normalization and half interpolation checked
+endpoint radical coefficients checked
+non-endpoint square case 5*a^5 + 3*a^3 + 7*a^2 + 11*a + 12 4*a^4 + 5*a^3 + 12*a^2 + a + 12 gcd 1
+multiplicity one 6 residual gcd (1, [(b, 25)]) (1, [(a + 1, 39)])
+multiplicity one 7 residual gcd (1, [(b + 12, 13), (b, 28)]) (1, [(a + 12, 4), (a + 2, 13), (a, 28)])

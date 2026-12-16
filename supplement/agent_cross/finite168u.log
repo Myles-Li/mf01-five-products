@@ -1,0 +1,25 @@
+tmp/qproof168.exe agent_cross/u168_1.txt 5 37 1 4567d 2 uv:45
+32 dim_bound 4 relations 212 storageKiB 0 seconds 0.0042071
+36 dim_bound 1 relations 28 storageKiB 0 seconds 0.0058707
+37 dim_bound 1 relations 25 storageKiB 0 seconds 0.0062138
+pass 0 new 29 terms 231 first 6
+variable 5 unit at weight 13
+tmp/qproof168.exe agent_cross/u168_2flat.txt 6 33 1 12567d 2 uv:56
+32 dim_bound 13 relations 3203 storageKiB 22 seconds 0.0487542
+33 dim_bound 10 relations 3639 storageKiB 18 seconds 0.0552618
+pass 0 new 46 terms 1003 first 11
+variable 6 unit at weight 26
+tmp/qproof168.exe agent_cross/u168_2.txt 6 33 1 12567d 3 uv:565
+32 dim_bound 573 relations 2643 storageKiB 625 seconds 0.270614
+33 dim_bound 555 relations 3094 storageKiB 697 seconds 0.324283
+pass 0 new 155 terms 52781 first 22
+32 dim_bound 152 relations 3064 storageKiB 97 seconds 0.529537
+33 dim_bound 152 relations 3497 storageKiB 101 seconds 0.542723
+pass 1 new 211 terms 22614 first 6
+variable 5 unit at weight 28
+tmp/qproof168.exe agent_cross/u168_4azero.txt 7 47 1 223347d 2 uv:76
+32 dim_bound 377 relations 8702 storageKiB 215 seconds 0.184396
+36 dim_bound 394 relations 15708 storageKiB 386 seconds 0.417335
+47 dim_bound 249 relations 1115 storageKiB 80 seconds 1.27909
+pass 0 new 584 terms 57703 first 7
+variable 6 unit at weight 14

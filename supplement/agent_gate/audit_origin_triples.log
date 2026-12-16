@@ -1,0 +1,5 @@
+Both low terms and translated coefficient 26h checked
+F U R through weight 8, coprime minors, V through weight 9 checked
+K rows, three singular kernels and projection columns verified {'m': [8, 9, 12, 8, 2], 'n': [6, 0, 4, 11, 7], 'H': [11, 7, 11, 7, 0], 'J': [0, 12, 0, 0, 0], 'X': [1, 5, 2, 9, 4], 'V': [8, 2, 8, 9, 2], 'W': [10, 6, 9, 8, 4], 'U': [3, 12, 12, 0, 6], 'T': [11, 8, 11, 7, 0]}
+omega 3 weight 12 1
+omega 9 weight 12 4

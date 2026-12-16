@@ -1,0 +1,19 @@
+28 dim_bound 3722 relations 1760 storageKiB 2164 seconds 0.381053
+32 dim_bound 5526 relations 3541 storageKiB 6392 seconds 1.19739
+36 dim_bound 7451 relations 6175 storageKiB 15095 seconds 3.36575
+40 dim_bound 9155 relations 9562 storageKiB 29350 seconds 8.39744
+43 dim_bound 10017 relations 12414 storageKiB 43256 seconds 15.6901
+pass 0 new 32 terms 216573 first 29
+28 dim_bound 3722 relations 1750 storageKiB 2293 seconds 16.1366
+32 dim_bound 5524 relations 3513 storageKiB 6852 seconds 17.0287
+36 dim_bound 7444 relations 6171 storageKiB 16577 seconds 19.5668
+40 dim_bound 9138 relations 8405 storageKiB 27797 seconds 26.421
+43 dim_bound 10022 relations 10781 storageKiB 40016 seconds 38.886
+pass 1 new 268 terms 1700961 first 28
+28 dim_bound 3721 relations 1834 storageKiB 2291 seconds 39.3798
+32 dim_bound 5509 relations 3839 storageKiB 7092 seconds 40.2951
+36 dim_bound 7290 relations 7043 storageKiB 17681 seconds 43.1388
+40 dim_bound 57 relations 18372 storageKiB 8526 seconds 86.5848
+43 dim_bound 46 relations 16455 storageKiB 7704 seconds 88.4072
+pass 2 new 3014 terms 4773987 first 5
+zero monomial exponents z,e,g 0 0 1

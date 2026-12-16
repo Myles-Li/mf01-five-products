@@ -1,0 +1,30 @@
+input perturbation 2 [0, 0, 9*a, 0, 0, 0, 0]
+input perturbation 4 [0, 0, 11*a^3 + 7*a*b + 11*c, 0, 6, 11*a, 5*a]
+input perturbation 6 [0, 9*a, 3*a^3*b + 9*a^2*c + 9*a*b^2 + 9*a*d + 9*b*c + 3*e, 4, 11*a^2 + 3*b, 3*a^3 + 9*a*b + 3*c, 6*a^3 + 8*a*b + 5*c]
+input perturbation 8 [3, 7*a*b + 3*c, 3*a^3*d + 5*a^2*b*c + 9*a^2*e + 9*a*b^3 + 10*a*b*d + 5*a*c^2 + 9*a*f + b^2*c + 5*b*e + 5*c*d, 3*b, 9*a^2*b + 9*a*c + 9*b^2 + 3*d, 3*a^3*b + 9*a^2*c + 5*a*b^2 + 9*a*d + 5*b*c + 3*e, 12*a^3*b + 12*a^2*c + 11*a*b^2 + 3*a*d + 6*b*c + 6*e]
+F9 0 [0, 0, 0, 2, 0, 0]
+F17 0 [0, 6, 0, 0, 0, 0]
+F19 0 [0, 0, 0, 6, 0, 0]
+F18 0 [0, 0, 6, 0, 0, 0]
+F21 0 [12, 0, 0, 0, 0, 6]
+F25 12 [0, 0, 0, 0, 8, 0]
+L4 8 [0, 0, 0, 0, 6, 0]
+L2 0 [0, 3, 0, 0, 0, 0]
+L1 0 [0, 0, 3, 0, 0, 0]
+S2 0 [0, 0, 4, 0, 0, 0]
+e step 1 [0, 0, 0, 0, 9, 0, 0] 0
+e step 2 [0, 0, 0, 8, 0, 3, 0] 0
+e step 3 [0, 7, 0, 0, 0, 0, 0] 0
+e step 4 [0, 0, 0, 0, 0, 0, 0] 0
+e step 5 [8, 0, 6, 0, 0, 0, 10] 11
+big e branch jets [a, 8*a^2, 7*a^13 + 9*a^3, 6*a^4, 1, 5*a^6 + 11*a, 0]
+triple 3 4 3 x^4
+triple 9 1 10 4*x^4
+c 0 big 8 power 16 OK
+c 0 small 16 power 16 OK
+c 0 edge 16 power 16 OK
+e 0 even 3 power 16 OK
+c 1 big 9 power 16 OK
+c 1 small 18 power 16 OK
+c 1 edge 18 power 16 OK
+e 1 even 4 power 16 OK

@@ -1,0 +1,83 @@
+d 0 y 1 total 1 mon 1 dep 0 use 0 sec 0.890907
+d 1 y 1 total 2 mon 1 dep 0 use 0 sec 0.89104
+d 2 y 1 total 3 mon 1 dep 0 use 0 sec 0.891058
+d 3 y 2 total 5 mon 2 dep 0 use 0 sec 0.891069
+d 4 y 3 total 8 mon 3 dep 0 use 0 sec 0.891077
+d 5 y 4 total 12 mon 4 dep 0 use 0 sec 0.891086
+d 6 y 6 total 18 mon 6 dep 0 use 0 sec 0.891094
+d 7 y 7 total 25 mon 7 dep 0 use 0 sec 0.891102
+d 8 y 9 total 34 mon 9 dep 0 use 0 sec 0.89111
+d 9 y 11 total 45 mon 11 dep 0 use 0 sec 0.891118
+d 10 y 14 total 59 mon 14 dep 0 use 0 sec 0.891126
+d 11 y 17 total 76 mon 17 dep 0 use 0 sec 0.891134
+d 12 y 21 total 97 mon 21 dep 0 use 0 sec 0.891142
+d 13 y 24 total 121 mon 24 dep 0 use 0 sec 0.891151
+d 14 y 28 total 149 mon 28 dep 0 use 0 sec 0.891159
+d 15 y 33 total 182 mon 33 dep 0 use 0 sec 0.891167
+d 16 y 39 total 221 mon 39 dep 0 use 0 sec 0.891175
+d 17 y 43 total 264 mon 44 dep 0 use 0 sec 0.891205
+d 18 y 49 total 313 mon 50 dep 0 use 0 sec 0.891228
+d 19 y 54 total 367 mon 56 dep 0 use 0 sec 0.891261
+d 20 y 61 total 428 mon 64 dep 0 use 0 sec 0.891307
+d 21 y 66 total 494 mon 71 dep 0 use 0 sec 0.891379
+d 22 y 72 total 566 mon 79 dep 0 use 0 sec 0.891475
+d 23 y 77 total 643 mon 87 dep 0 use 0 sec 0.8916
+d 24 y 83 total 726 mon 96 dep 0 use 0 sec 0.891785
+d 25 y 86 total 812 mon 105 dep 0 use 0 sec 0.892085
+d 26 y 92 total 904 mon 115 dep 0 use 0 sec 0.892496
+d 27 y 95 total 999 mon 125 dep 0 use 0 sec 0.893097
+d 28 y 99 total 1098 mon 136 dep 0 use 0 sec 0.893918
+d 29 y 99 total 1197 mon 146 dep 0 use 0 sec 0.895327
+d 30 y 102 total 1299 mon 158 dep 0 use 0 sec 0.897069
+d 31 y 101 total 1400 mon 170 dep 0 use 0 sec 0.899303
+d 32 y 102 total 1502 mon 183 dep 0 use 0 sec 0.902275
+d 33 y 98 total 1600 mon 195 dep 0 use 0 sec 0.906742
+d 34 y 96 total 1696 mon 208 dep 0 use 0 sec 0.912128
+d 35 y 91 total 1787 mon 222 dep 0 use 0 sec 0.919275
+d 36 y 88 total 1875 mon 237 dep 1 use 0 sec 0.929204
+d 37 y 78 total 1953 mon 251 dep 1 use 0 sec 0.942105
+d 38 y 73 total 2026 mon 266 dep 2 use 0 sec 0.958625
+d 39 y 63 total 2089 mon 281 dep 3 use 0 sec 0.980583
+d 40 y 56 total 2145 mon 298 dep 5 use 0 sec 1.00792
+d 41 y 43 total 2188 mon 314 dep 7 use 0 sec 1.04314
+d 42 y 35 total 2223 mon 331 dep 11 use 0 sec 1.08592
+d 43 y 22 total 2245 mon 348 dep 14 use 0 sec 1.1377
+d 44 y 13 total 2258 mon 366 dep 20 use 0 sec 1.19847
+d 45 y 2 total 2260 mon 384 dep 29 use 7 sec 1.28333
+d 46 y 3 total 2263 mon 403 dep 47 use 18 sec 1.38321
+d 47 y 2 total 2265 mon 422 dep 68 use 68 sec 1.50568
+d 48 y 4 total 2269 mon 442 dep 90 use 90 sec 1.63956
+d 49 y 2 total 2271 mon 461 dep 114 use 114 sec 1.79617
+d 45 added 4 rank 4 dim 2260 res 2256 time 0.0397428
+d 46 added 13 rank 17 dim 2263 res 2246 time 0.0401356
+d 47 added 26 rank 43 dim 2265 res 2222 time 0.0413837
+d 48 added 36 rank 79 dim 2269 res 2190 time 0.0438702
+d 49 added 49 rank 128 dim 2271 res 2143 time 0.0484598
+d 50 added 56 rank 184 dim 2274 res 2090 time 0.053406
+d 51 added 67 rank 251 dim 2276 res 2025 time 0.0607821
+d 52 added 74 rank 325 dim 2280 res 1955 time 0.0715206
+d 53 added 84 rank 409 dim 2282 res 1873 time 0.0854784
+d 54 added 88 rank 497 dim 2285 res 1788 time 0.103148
+d 55 added 95 rank 592 dim 2287 res 1695 time 0.124897
+d 56 added 97 rank 689 dim 2291 res 1602 time 0.149485
+d 57 added 104 rank 793 dim 2293 res 1500 time 0.177291
+d 58 added 102 rank 895 dim 2296 res 1401 time 0.210015
+d 59 added 105 rank 1000 dim 2298 res 1298 time 0.252012
+d 60 added 103 rank 1103 dim 2302 res 1199 time 0.292697
+d 61 added 105 rank 1208 dim 2304 res 1096 time 0.335948
+d 62 added 98 rank 1306 dim 2307 res 1001 time 0.375813
+d 63 added 97 rank 1403 dim 2309 res 906 time 0.420433
+d 64 added 91 rank 1494 dim 2313 res 819 time 0.463774
+d 65 added 89 rank 1583 dim 2315 res 732 time 0.50694
+d 66 added 78 rank 1661 dim 2318 res 657 time 0.547415
+d 67 added 75 rank 1736 dim 2320 res 584 time 0.586932
+d 68 added 64 rank 1800 dim 2324 res 524 time 0.629053
+d 69 added 61 rank 1861 dim 2326 res 465 time 0.668272
+d 70 added 49 rank 1910 dim 2329 res 419 time 0.704064
+d 71 added 44 rank 1954 dim 2331 res 377 time 0.73478
+d 72 added 34 rank 1988 dim 2335 res 347 time 0.761133
+d 73 added 32 rank 2020 dim 2337 res 317 time 0.782407
+d 74 added 20 rank 2040 dim 2340 res 300 time 0.800641
+d 75 added 6 rank 2046 dim 2342 res 296 time 0.815544
+minor 2046 det 4 rows 122477 columns 62945 degree bound 29766
+time 2.6516405000002123 peakMiB 26.02734375 exit 0

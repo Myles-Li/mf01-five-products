@@ -1,0 +1,6 @@
+Tail for columns 0..6, rows 8..31, independent g and shifted H checked [[8, 3, 9, 3], [9, 2, 3, 6], [5, 2, 10, 5], [8, 12, 4, 3]]
+K rows, three singular kernels and projection columns verified {'m': [8, 9, 12, 8, 2], 'n': [6, 0, 4, 11, 7], 'H': [11, 7, 11, 7, 0], 'J': [0, 12, 0, 0, 0], 'X': [1, 5, 2, 9, 4], 'V': [8, 2, 8, 9, 2], 'W': [10, 6, 9, 8, 4], 'U': [3, 12, 12, 0, 6], 'T': [11, 8, 11, 7, 0]}
+F U R through weight 8, coprime minors, V through weight 9 checked
+weight 12, lambda 3 C [3, 0, 11, 7, 4] m9 X V H J [0, 5, 1, 8, 5]
+weight 12, lambda 9 C [12, 0, 5, 2, 3] m9 X V H J [0, 7, 4, 6, 7]
+Omega: 7, 3k+4, 13*7; final cube 5

@@ -1,0 +1,3 @@
+Frobenius roots, Sylvester determinant gcd 174 common with v 6
+gcd(m,Res)=gcd(m,v)^29 with gcd(m,v)= x^6 + 10*x^5 + 11*x^4 + 4*x^3 + 10*x^2 + 4*x + 11
+all surviving roots force v=0

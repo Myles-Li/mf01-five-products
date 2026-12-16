@@ -1,0 +1,5 @@
+Outer W12,W11 and W12..W9 tests passed
+The x^25 term cannot survive either non-even double-root scaling
+r=2a, a 2 G10 6 e6,e5 [0, 4] q6 10
+r=2a, a 11 G10 7 e6,e5 [0, 4] q6 10
+Reference J_6/13 checked

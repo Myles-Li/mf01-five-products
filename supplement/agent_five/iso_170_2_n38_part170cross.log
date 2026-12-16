@@ -1,0 +1,5 @@
+28 dim_bound 3735 relations 2104 storageKiB 2726 seconds 0.386336
+32 dim_bound 5242 relations 4331 storageKiB 7946 seconds 1.42916
+36 dim_bound 6270 relations 7561 storageKiB 17633 seconds 4.47544
+partial 38 columns 6479 rank 3699 primitive 277 first 23
+exported 302 rows; no contradiction claimed

@@ -1,0 +1,11 @@
+rank gcd verified for columns [0, 1, 2]
+rank gcd verified for columns [0, 1, 2, 3]
+rank gcd verified for columns [0, 1, 2, 3, 6]
+rank gcd verified for columns [0, 1, 2, 3, 4]
+rank gcd verified for columns [0, 1, 2, 3, 4, 6]
+rank gcd verified for columns [0, 1, 2, 3, 4, 5]
+E t 8 pivot 2 derivative det 6
+E t 11 pivot 11 derivative det 8
+E t=0 rows [[0, 12*t, 0], [10, 0, 0], [8, 12, t], [0, 0, 12]]
+E final small-root columns [[12, 3, 5], [6, 12, 8], [10, 7, 5]]
+shifted odd rows [0, 12*t + 9*b + 12, b + 6, 8*t + 10*b + 9]

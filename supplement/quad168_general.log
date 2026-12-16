@@ -1,0 +1,13 @@
+coordinate change, 15 linear equations and both projections agree
+coeff 45 input equations 46849 terms
+65 dim_bound 1937 relations 17157 storageKiB 17540 seconds 41.0716
+pass 0 new 173 terms 232543 first 31
+65 dim_bound 1936 relations 5817 storageKiB 3452 seconds 50.4404
+pass 1 new 88 terms 24221 first 6
+weight 65 columns 110473 codimension at most 1936
+first 60 consequences. One forces the two-row determinant to vanish
+quotient 78 input equations 31644 terms
+38 dim_bound 462 relations 2484 storageKiB 321 seconds 1.56068
+pass 0 new 1279 terms 760315 first 11
+variable 8 unit at weight 38
+PASS: gamma^2 = 0, excluding the general quadratic quotient

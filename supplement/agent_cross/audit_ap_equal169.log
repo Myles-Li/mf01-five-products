@@ -1,0 +1,17 @@
+raw Laurent pivots determinant -1225/2097152
+CJ exact residual in Q3(10)-6F/8 -730249/2048*C*V
+Q exact root 5/64 T9=0 Q6 through 9 zero; Q5 weight 7 -1/64*V
+Q exact root -7/64 T9=0 Q6 through 9 zero; Q5 weight 7 7/32*V
+D17 ascending [6, 0, 5, 0, 4, 0, 3, 0, 2, 0, 1] H19 minus 1, mod 13 = zero
+m=3lambda norms (5, [(v^4 + 7*v^3 + 5*v + 8, 1), (v, 2)]) (6, [(v + 9, 1), (v + 11, 1), (v, 2)])
+3lambda<m<7lambda: d=6, C=11
+D = 11*d^4*x + 10*d^3*x^4 + d^3*x^2 + 11*d^3 + 11*d^2*v + 7*d^2*x^5 + 9*d^2*x^3 + 2*d^2*x + 4*d*v*x^3 + 5*d*v*x + 2*d*x^6 + 6*d*x^4 + 2*d*x^2 + 4*d + 11*v*x^6 + 11*v*x^4 + 8*v*x^2 + 11*v + 2*x^13
+singular: clearing v (10, [(x, 1), (x^2 + 5, 1), (x^2 + 7, 1), (x^4 + 11*x^2 + 7, 1), (x^6 + 12*x^4 + 5*x^2 + 2, 1)]) (9, [(x + 2, 2), (x + 4, 2), (x + 9, 2), (x + 11, 2), (x^2 + 2, 2), (x, 4)]) gcd x
+regular first norm (4, [(x^13 + 6*x^12 + 5*x^11 + 3*x^10 + 12*x^9 + 7*x^8 + 6*x^7 + 8*x^6 + 10*x^5 + 10*x^4 + 10*x^3 + 11*x^2 + x + 4, 1), (x^13 + 7*x^12 + 5*x^11 + 10*x^10 + 12*x^9 + 6*x^8 + 6*x^7 + 5*x^6 + 10*x^5 + 3*x^4 + 10*x^3 + 2*x^2 + x + 9, 1)])
+regular root 8 U = 4*d^6*x + 6*d^5*x^4 + 4*d^5*x^2 + d^5 + 7*d^4*x^5 + 11*d^4*x^3 + 4*d^4*x + 12*d^3*x^6 + 2*d^3*x^2 + 3*d^3 + 12*d^2*x^7 + 2*d^2*x^5 + d^2*x^3 + 5*d^2*x
+norm (2, [(x^2 + 8, 1), (x^4 + 4*x^2 + 6, 1), (x^4 + 8*x^2 + 8, 1), (x^2 + 6, 2)]) gcd 1
+regular root 7 U = 4*d^6*x + 2*d^5*x^4 + 4*d^5 + 11*d^4*x^5 + 9*d^4*x^3 + 9*d^4*x + 4*d^3*x^6 + 8*d^3*x^4 + 4*d^3*x^2 + 7*d^3 + 4*d^2*x^7 + 5*d^2*x^3 + 3*d^2*x
+norm (6, [(x^2 + 2*x + 12, 1), (x^2 + 11*x + 12, 1), (x^6 + 7*x^4 + 11*x^2 + 6, 1), (x^2 + 6, 2)]) gcd 1
+isolated input 13 W,H,F,H-8F: -6*z 1/2*z 1/16*z 0
+isolated input 17 W,H,F,H-8F: 6*z -3/2*z -1/16*z -z
+isolated input 19 W,H,F,H-8F: 0 0 0 0

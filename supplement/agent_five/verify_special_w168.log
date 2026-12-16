@@ -1,0 +1,31 @@
+b = 4 target ell^2, max weight 85
+40 dim 1835 free 1835 rank 0 degree 0 sec 2.17602
+44 dim 2055 free 2055 rank 0 degree 0 0:x sec 3.08465
+48 dim 2204 free 2202 rank 2 degree 8 0:xxxx sec 4.27849
+52 dim 2278 free 2265 rank 13 degree 38 0:xxxxxx sec 5.79603
+56 dim 2307 free 2257 rank 50 degree 122 0:xxxxxxx sec 7.50453
+60 dim 2329 free 2172 rank 157 degree 627 0:xxxxxxx sec 9.12885
+64 dim 2348 free 1999 rank 349 degree 2260 0:xxxxxxx sec 10.5254
+68 dim 2370 free 1756 rank 614 degree 5572 0:xxxxxxx sec 11.5997
+72 dim 2391 free 1450 rank 941 degree 10931 0:xxxxxxx sec 12.6761
+76 dim 2412 free 1127 rank 1285 degree 17844 0:xxxxxxx sec 13.8819
+80 dim 2434 free 842 rank 1592 degree 25102 0:xxxxxxx sec 15.3194
+84 dim 2453 free 629 rank 1824 degree 31268 0:xxxxxxx sec 16.823
+testing 85 0:7 elapsed 17.2282
+b=4 commutator minor determinant 11
+b = 10 target ell^2, max weight 85
+40 dim 1835 free 1835 rank 0 degree 0 sec 2.1643
+44 dim 2055 free 2055 rank 0 degree 0 0:x sec 3.02246
+48 dim 2204 free 2202 rank 2 degree 8 0:xxxx sec 4.17593
+52 dim 2278 free 2265 rank 13 degree 37 0:xxxxxx sec 5.70956
+56 dim 2307 free 2258 rank 49 degree 113 0:xxxxxxx sec 7.5652
+60 dim 2329 free 2172 rank 157 degree 627 0:xxxxxxx sec 9.20453
+64 dim 2348 free 1998 rank 350 degree 2262 0:xxxxxxx sec 10.4638
+68 dim 2370 free 1756 rank 614 degree 5572 0:xxxxxxx sec 11.5521
+72 dim 2391 free 1450 rank 941 degree 10931 0:xxxxxxx sec 12.669
+76 dim 2412 free 1126 rank 1286 degree 17867 0:xxxxxxx sec 13.8959
+80 dim 2434 free 849 rank 1585 degree 24914 0:xxxxxxx sec 15.5314
+84 dim 2453 free 653 rank 1800 degree 30557 0:xxxxxxx sec 17.0679
+testing 85 0:1 elapsed 17.4625
+b=10 [1, 2, 8, 6, 7, 3, 4, 10] g 3 ell 8 residual 1
+

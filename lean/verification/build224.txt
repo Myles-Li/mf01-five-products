@@ -1,0 +1,13 @@
+✔ [1494/1497] Built NLA.MF01.Sound30 (2.9s)
+✔ [1495/1497] Built NLA.MF01.FiveCandidates (1.6s)
+✔ [1496/1497] Built NLA.MF01.Bound224 (2.0s)
+Build completed successfully (1497 jobs).
+'MF01.bound225' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.candidate13_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.TriPoly.checkDot_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.ScalarRows.Data.exclude30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.exclude30_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.five_candidates_of_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.ScalarRows.Data.exclude30_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.exclude30_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.bound224' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+file initial.coeff SHA256 7c45b85f882e05b15f1c070d56cf40b382e857d717d051cd902f838f1a40cce7
+D,H,C degrees [36247, 44, 43, 41, 39, 38, 17, 36246, 36246, 36246, 36246, 36246, 36246]
+denominator roots b and multiplicities {0: 16, 3: 4, 4: 1, 5: 4, 6: 2, 10: 25, 11: 8, 12: 5} regular degree 36182
+endpoint gcd degree 75 gamma vanishes modulo gcd True
+b 3 gamma 7 direct gamma-u^12 A(u) 12
+b 5 gamma 7 direct gamma-u^12 A(u) 7
+b 7 gamma 4 direct gamma-u^12 A(u) 4
+b 8 gamma 4 direct gamma-u^12 A(u) 11
+special charts required [4, 10]
+exceptional b requiring separate proof [4, 10]
+Conditional endpoint verification only. Requires the seven all-column identities.

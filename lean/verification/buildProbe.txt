@@ -1,0 +1,21 @@
+✔ [3225/3229] Built NLA.MF01.TwinsMovingProbe (3.5s)
+✔ [3226/3229] Built NLA.MF01.TwinsProbeRows (5.2s)
+✔ [3227/3229] Built NLA.MF01.TwinsThreeProbes (3.9s)
+✔ [3228/3229] Built NLA.MF01.TwinsProbeTest (3.6s)
+✔ [3229/3229] Built NLA.MF01.StrictProbe (2.0s)
+Build completed successfully (3229 jobs).
+'MF01.strict_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.refine_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.probe_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.Common.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.ValueJets.probe_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.EndJets.probe_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.ValueJets.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.HighCenter.square_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.CubicScale.probe_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.CubicScale.skew_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.CubicScale.probe_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.probe_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.LastGate.ContactLift.Ends.Twins.eighth_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MF01.strict_recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Source checks passed.

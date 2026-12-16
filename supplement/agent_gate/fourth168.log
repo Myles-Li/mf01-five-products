@@ -1,0 +1,7 @@
+endpoint radical coefficients checked
+r != 6 checked. Large-root plane = (5, [(a + 2, 1), (a + 12, 1), (a^2 + 8*a + 5, 1), (a + 11, 2), (a, 3)])
+r = 6 checked. L, E, Q = [8*a + 3*b, 3*a + 6*b, 10*a + 7*b, 5*a + 11*b] [3*a + 4*b, 11*a + b, 4*a + 11*b] [8*a^2 + 6*a*b + 6*b^2, 4*a^2 + 6*a*b + 9*b^2, 10*a^2 + 9*a*b + 4*b^2]
+r = 2 [5*a^2 + 7*a*b + 12*b^2 + 3*b, 6*a^2 + a*b + 9*b^2 + b, 11*a^2 + 7*a*b + b^2 + 6*b] quadratic roots [[7, 4*a], [6*a + 7, 4*a + 2], [3*a + 3, 6*a + 9]] r = 5 [5*a^2 + 8*a*b + 11*b^2, 7*a^2 + 6*a*b + 5*b^2, 7*a^2 + 6*a*b + 2*b^2]
+r = 6 test 0 [5*b, 2*a*b + 12*b, a*b + 3*b]
+r = 6 test 1 [a*b + 8*b, 11*a*b + 10*b, 4*a*b + 6*b]
+r = 6 test 10 [a*b^2 + 3*b^2, 11*a*b^2 + 4*b^2, 4*a*b^2 + 4*b^2]

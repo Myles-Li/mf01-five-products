@@ -1,0 +1,19 @@
+l exception 1 regular (1, [(t^2 + t + 12, 1), (t^9 + 9*t^8 + 5*t^7 + 5*t^6 + 6*t^5 + 10*t^3 + 5*t^2 + 7*t + 5, 1), (t, 2)])
+q exception t + 10 regular (1, [(t^2 + 4*t + 10, 1), (t^3 + 11*t + 7, 1), (t^4 + 11*t^3 + 3*t^2 + 5*t + 10, 1), (t^5 + 5*t^4 + 4*t^3 + 8*t^2 + 8*t + 11, 1), (t^13 + 7*t^12 + 3*t^11 + 9*t^10 + 10*t^9 + 3*t^7 + 2*t^6 + 9*t^5 + 8*t^4 + 3*t^3 + 8*t^2 + 11*t + 9, 1)])
+d exception 1 regular (1, [])
+r exception 1 regular (1, [])
+-3 [[9, 9], [6, 4], [2, 1]] [11, 9, 8] [3, 9]
+5 [[12, 4], [11, 4], [8, 8]] [4, 1, 4] [8, 8]
+-2 [[7, 5], [7, 2], [6, 0]] [1, 4, 5] [1, 11]
+quartic x^12 [[7, 2], [3, 2]] [12, 6]
+quartic 2*x^12*t^3 + 12*x^12*t^2 + 12*x^12*t + 9*x^12 + x^11*t + 3*x^11 + 8*x^10*t + 11*x^10 + x^9 [[7, 2], [3, 2]] [9*t^6 + 4*t^5 + 4*t^4 + 11*t^3 + 3*t^2 + t, 11*t^6 + 2*t^5 + 11*t^4 + 4*t^3 + 10*t^2 + 12*t + 2]
+exceptional jet [[1, 12, 0, 0, 0, 0, 0, 12], [0, 0, 1, 0, 0, 0, 0, 10], [0, 0, 0, 1, 0, 0, 0, 4], [0, 0, 0, 0, 1, 0, 0, 1], [0, 0, 0, 0, 0, 1, 0, 5], [0, 0, 0, 0, 0, 0, 1, 4]] [0, 2, 3, 4, 5, 6]
+regular l factor degree 2 first rank 4
+regular l factor degree 9 first rank 4
+regular l factor degree 1 first rank 3
+two quadratics [3*x^2 + 8*x + 9, 2*x^2 + 12*x + 5]
+regular q factor degree 2 first rank 4
+regular q factor degree 3 first rank 4
+regular q factor degree 4 first rank 4
+regular q factor degree 5 first rank 4
+regular q factor degree 13 first rank 4

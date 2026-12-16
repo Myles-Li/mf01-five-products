@@ -1,0 +1,10 @@
+Extract from the original full replay, 15 December 2026
+Original log SHA-256 d0625b8fd19dc4c9e1be7afbbad3c4036b36e5aff174ea5a50461d68417a9e2d
+
+All six polynomial identities verified on 2373 columns through coefficient 26675 in 275.012 seconds.
+180 rebuilt and checked all columns
+All six polynomial identities verified on 2342 columns through coefficient 31188 in 349.973 seconds.
+176 rebuilt and checked all columns
+All six polynomial identities verified on 2342 columns through coefficient 29795 in 325.331 seconds.
+170 rebuilt and checked all columns
+Checks passed for mode full

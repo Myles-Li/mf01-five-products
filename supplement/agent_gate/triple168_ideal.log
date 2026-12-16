@@ -1,0 +1,8 @@
+case 0 j 1 powers [27, 26] basis 217 cached 8065
+case 0 j 2 powers [13, 13] basis 37 cached 359
+case 0 j 3 powers [9, 8] basis 10 cached 28
+case 0 j 4 powers [6, 6] basis 3 cached 3
+case 1 j 1 powers [27, 26] basis 64 cached 2310
+case 1 j 2 powers [13, 13] basis 17 cached 153
+case 1 j 3 powers [9, 8] basis 6 cached 21
+case 1 j 4 powers [6, 6] basis 2 cached 4

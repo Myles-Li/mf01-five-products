@@ -1,0 +1,93 @@
+n=1995 m=3026 rhs=7 shift=2 maxweight=166 det<=56236 numerator<=56269
+packed bytes 222181184
+det at center (sorted pivots) 7
+loaded 4.718
+factors count=56237 degree=36247 max solution degree=36330 check through=36557
+50 elapsed 5.445s 14.452 ms/term
+100 elapsed 6.696s 19.736 ms/term
+150 elapsed 7.951s 21.525 ms/term
+200 elapsed 9.197s 22.377 ms/term
+250 elapsed 10.546s 23.297 ms/term
+300 elapsed 11.792s 23.567 ms/term
+500 elapsed 16.842s 24.240 ms/term
+1000 elapsed 29.725s 25.003 ms/term
+1500 elapsed 42.992s 25.513 ms/term
+2000 elapsed 55.891s 25.584 ms/term
+2500 elapsed 68.770s 25.619 ms/term
+3000 elapsed 81.602s 25.627 ms/term
+3500 elapsed 94.817s 25.741 ms/term
+4000 elapsed 107.617s 25.724 ms/term
+4500 elapsed 120.381s 25.702 ms/term
+5000 elapsed 133.297s 25.715 ms/term
+5500 elapsed 146.121s 25.709 ms/term
+6000 elapsed 158.931s 25.702 ms/term
+6500 elapsed 171.920s 25.723 ms/term
+7000 elapsed 184.931s 25.744 ms/term
+7500 elapsed 197.824s 25.747 ms/term
+8000 elapsed 210.852s 25.766 ms/term
+8500 elapsed 224.088s 25.808 ms/term
+9000 elapsed 236.918s 25.800 ms/term
+9500 elapsed 249.795s 25.797 ms/term
+10000 elapsed 262.952s 25.823 ms/term
+10500 elapsed 276.164s 25.852 ms/term
+11000 elapsed 288.771s 25.823 ms/term
+11500 elapsed 301.172s 25.778 ms/term
+12000 elapsed 313.800s 25.756 ms/term
+12500 elapsed 326.900s 25.774 ms/term
+13000 elapsed 339.837s 25.778 ms/term
+13500 elapsed 352.645s 25.772 ms/term
+14000 elapsed 365.392s 25.762 ms/term
+14500 elapsed 378.567s 25.782 ms/term
+15000 elapsed 391.533s 25.787 ms/term
+15500 elapsed 404.613s 25.799 ms/term
+16000 elapsed 418.041s 25.832 ms/term
+16500 elapsed 430.899s 25.829 ms/term
+17000 elapsed 443.818s 25.829 ms/term
+17500 elapsed 456.582s 25.821 ms/term
+18000 elapsed 469.304s 25.810 ms/term
+18500 elapsed 481.852s 25.791 ms/term
+19000 elapsed 494.539s 25.780 ms/term
+19500 elapsed 507.239s 25.770 ms/term
+20000 elapsed 520.106s 25.769 ms/term
+20500 elapsed 532.642s 25.752 ms/term
+21000 elapsed 545.348s 25.744 ms/term
+21500 elapsed 557.976s 25.733 ms/term
+22000 elapsed 571.025s 25.741 ms/term
+22500 elapsed 584.123s 25.751 ms/term
+23000 elapsed 596.758s 25.741 ms/term
+23500 elapsed 609.454s 25.733 ms/term
+24000 elapsed 622.648s 25.747 ms/term
+24500 elapsed 636.156s 25.773 ms/term
+25000 elapsed 649.275s 25.782 ms/term
+25500 elapsed 661.916s 25.772 ms/term
+26000 elapsed 674.939s 25.778 ms/term
+26500 elapsed 688.319s 25.796 ms/term
+27000 elapsed 701.638s 25.812 ms/term
+27500 elapsed 714.523s 25.811 ms/term
+28000 elapsed 727.546s 25.815 ms/term
+28500 elapsed 740.459s 25.815 ms/term
+29000 elapsed 753.501s 25.820 ms/term
+29500 elapsed 766.273s 25.815 ms/term
+30000 elapsed 778.812s 25.803 ms/term
+30500 elapsed 791.313s 25.790 ms/term
+31000 elapsed 804.235s 25.791 ms/term
+31500 elapsed 817.508s 25.803 ms/term
+32000 elapsed 830.353s 25.801 ms/term
+32500 elapsed 843.106s 25.796 ms/term
+33000 elapsed 855.883s 25.793 ms/term
+33500 elapsed 868.800s 25.793 ms/term
+34000 elapsed 881.718s 25.794 ms/term
+34500 elapsed 894.691s 25.796 ms/term
+35000 elapsed 907.503s 25.794 ms/term
+35500 elapsed 921.575s 25.827 ms/term
+36000 elapsed 934.733s 25.834 ms/term
+36500 elapsed 947.656s 25.834 ms/term
+factor[0] (ascending s) 1
+factor[1] (ascending s) 1
+factor[2] (ascending s) 1
+factor[3] (ascending s) 1
+factor[4] (ascending s) 1
+factor[5] (ascending s) 1
+factor[6] (ascending s) 1
+corrected coefficients tmp/nonpar/final.coeff width 56237, auxiliary second polynomial unchanged
+VERIFIED 7 identities on all 3026 columns through coefficient 36557, 949.112s

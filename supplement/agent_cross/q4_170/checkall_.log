@@ -1,0 +1,32 @@
+initialized 3.53818
+1000 coefficients checked 14.3899
+2000 coefficients checked 25.6037
+3000 coefficients checked 37.0059
+4000 coefficients checked 47.6502
+5000 coefficients checked 58.4206
+6000 coefficients checked 69.4916
+7000 coefficients checked 80.4088
+8000 coefficients checked 91.5079
+9000 coefficients checked 102.584
+10000 coefficients checked 113.272
+11000 coefficients checked 124.025
+12000 coefficients checked 134.956
+13000 coefficients checked 146.224
+14000 coefficients checked 156.776
+15000 coefficients checked 167.16
+16000 coefficients checked 177.513
+17000 coefficients checked 188.337
+18000 coefficients checked 199.361
+19000 coefficients checked 209.88
+20000 coefficients checked 220.992
+21000 coefficients checked 231.71
+22000 coefficients checked 242.44
+23000 coefficients checked 253.33
+24000 coefficients checked 264.43
+25000 coefficients checked 275.523
+26000 coefficients checked 286.396
+27000 coefficients checked 297.3
+28000 coefficients checked 308.174
+29000 coefficients checked 319.172
+All six polynomial identities verified on 2342 columns through coefficient 29795 in 328.207 seconds.
+time 328.31274259998463 peakMiB 124.3671875 exit 0

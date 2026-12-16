@@ -1,0 +1,5 @@
+gamma c^4*v + 10*c^3*f^2 + 7*c^2*h*v + 11*c*f^2*h + 4*f*v^2 + 8*h^2*v + 12*h*u
+row spaces imply u^19 = 0 after linkage
+87 64
+size 391 254 [99, 47, 20, 15, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+maximum columns 214

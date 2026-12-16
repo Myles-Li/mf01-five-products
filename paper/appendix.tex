@@ -1,0 +1,89 @@
+
+\appendix
+\start{Checking the separated-case equations}
+\tagline{Details for Sections 10 and 11 \quad / \quad characteristic 13}
+\head{Recurrence.}
+As $H^2\equiv W\pmod{y^{13}}$, coefficient comparison in the differential
+identity of Section 10 gives, for $i\le6$,
+\[
+ C_i=2(3-i)H_i+\sum_{j=1}^i(7+2i-3j)R_jH_{i-j}.
+\]
+The quotient relation gives $R_2=3\beta R_1$. Use $C_5=0$ to determine
+$R_5$ with pivot 2, and then $[y^6](R/\widehat B)=0$, where
+$\widehat B=y^8 B(1/y)$, to determine $R_6$. The latter equality is
+$E_7=B_7E_8$. The first unused equation is $C_6=0$.
+Replace $R$ by $Y=R-R_7y^7W$. This changes the right side of the
+differential identity by $13R_7 y^7W^2=0$. Now $Y_7=0$, although $Y_{14}$
+must be retained. Row 7 gives a constraint. Rows 8 through 14 determine $Y_i$
+with pivots $7-i$ in the residue field. Rows 15 through 20 supply the remaining
+six constraints. The resulting $8\times4$ matrix kills $(1,R_1,R_3,R_4)^t$,
+which accounts for the nine selected minors.
+
+\head{Reference solution.} For given $a,b,d$ put $\ell=a/3$ and
+\begin{align*}
+ V_2&=a^2+2b-15\ell^2,&c_0&=(20\ell^3+4V_2\ell-2ab)/2,\\
+ V_4&=2d+2ac_0+b^2-15\ell^4-6V_2\ell^2,& V_6&=-(V_2^3+2V_2V_4)/7 .
+\end{align*}
+Reverse $(x+\ell)^6+V_2(x+\ell)^4+V_4(x+\ell)^2+V_6$ and take its square
+root with constant 1 through order six. Denote coefficients five and six by
+$f_0,h_0$. At $(c,f,h,v,u)=(c_0,f_0,h_0,0,-2\ell^{13})$ the five high rows
+vanish by substitution. Replace coordinates one at a time, factoring each
+difference of rows by the corresponding difference of coordinates as a polynomial
+identity. This works when a difference vanishes. The determinant condition
+follows by telescoping. See \doc{agent_five/PARALLEL168_LINE.md}, Section 2.3.
+
+\head{Fixed fibres.} For $b=1,2,9,11$ the target $G_0$ vanishes. For
+$b=0,6,12$ the common eigenvector equations force $v=u=0$. For $b=3,5,7,8$
+the respective residuals in \eqref{end} are $12,7,4,11$. Two additional
+matrix certificates in \doc{SCALAR_SMALL168.md} use a simultaneous eigenvector
+with first coordinate $G_0$. At $b=4$, the first two actions satisfy
+\[
+ (0,3,2,1,3,-1)(CD-DC)=(1,0,0,0,0,0).
+\]
+This contradicts the nonzero first coordinate. At $b=10$ we get
+$\xi=(6,6,7,8,10,1)$, giving $\gamma=3$ while \eqref{end} requires 2.
+
+\start{A local Lean result and a review path}
+\tagline{What is known in one of the four remaining systems}
+\head{An example of ramification.}
+Consider the two-cluster case inside the $(12,14)$ reduction. We use the notation
+of \lean{TwinsEighthScale}. Assume its nonzero upper layer, both residual
+centres zero, and distinct quadratic parameters $b,u$ with $b^5=u^5\ne0$.
+Let $t$ be the cluster scale and $a$ the actual translation of the left octic.
+For an integral quotient write $X/Y\leadsto r$ when its reduction is $r$.
+With $\nu(13)=1$ the formal coefficient identities give
+\begin{align*}
+ 13 a^5/t&\leadsto C=2(u^3+b^2u-2b^3),\\
+ a^{13}/t&\leadsto D=b^4u(u-b)(3u+8b).
+\end{align*}
+The first comes from a three-variable linear system of determinant 152, a unit
+at 13. For the second, the middle coefficient initially contains $a^{13}+20w$.
+It is only on the distinct branch that $w/t$ is known to reduce to zero.
+The nonvanishing of $C$ follows by factoring $r^3+r-2$ with $r=u/b$ and
+taking its gcd with $r^5-1$ in $\F_{13}[r]$, which gives $r-1$.
+For $D$ the exceptional ratio $6$ has fifth power $2$ in $\F_{13}$.
+Hence
+\[
+ \frac{a^8}{13}\leadsto\frac{D}{C},\qquad
+ \frac{t^8}{13^{13}}\leadsto\frac{D^5}{C^{13}},\qquad
+ \nu(a)=\tfrac18,\quad \nu(t)=\tfrac{13}{8}.
+\]
+These valuations constrain a hypothetical solution. Further equations are
+required to exclude it. In \lean{TwinsProbeTest} two projected rows share a
+nonzero homogeneous pair. Determining their leading coefficients in the same
+moving coordinates is a possible next step. The condition $b=u$ requires a
+separate argument.
+\head{How to audit the release.}
+Start in the project root. Run \texttt{python -B verify.py} for the standard-library
+checks and \texttt{python -B verify.py --algebra} with python-flint for the two
+endpoint substitutions, the sextic test and the input and output checks for the sum-27
+certificates. See \href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/REPRODUCE.md}{\texttt{REPRODUCE.md}}
+for the computationally intensive row checks. A hash comparison alone establishes
+file identity. The pinned Lean toolchain and the three audit entry points are in
+\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/lean/README.md}{\texttt{lean/README.md}}.
+\claim{\textbf{For reviewers.} The most useful independent checks concern exhaustiveness of
+the valuation cases and precision after division. For formalization, the four
+targets and their dependencies are in
+\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/CONTRIBUTING.md}{\texttt{CONTRIBUTING.md}}.
+Each local lemma is useful even if it does not close a whole branch.}
+\end{document}

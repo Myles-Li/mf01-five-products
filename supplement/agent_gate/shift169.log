@@ -1,0 +1,8 @@
+mod 169 local jets verified
+weight-13 counterterm and all eight residual coefficients verified
+H = 8 correction columns checked
+H = 11 correction columns checked
+J and E odd projections checked
+H = 0 obstruction gcd: x + 12
+opposite centers: J direction (1,9)
+exact odd ratio -10/3 by Hermite interpolation checked

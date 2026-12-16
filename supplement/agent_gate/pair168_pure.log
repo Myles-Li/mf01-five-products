@@ -1,0 +1,15 @@
+Local terms mod 13 [12*b*c, 3*b^3 + 6*c^2, 10*b^3*c + 9*c^3, 8*b^5 + 2*b^2*c^2, b^4*c + 10*b*c^3, 7*b^6 + 2*b^3*c^2 + 9*c^4]
+W0(1,0,0) mod 169 [65, 143, 130, 91] [143, 91]
+phi 0 0
+phi 5 -1
+phi -5 1
+Five-row response [8, 8, 1, 0, 0] 6*x^4 + x^2 + 6 0
+Five-row response [2, 2, 0, 1, 0] 7*x^4 + 11*x^2 + 8 0
+Five-row response [3, 3, 7, 8, 0] 5*x^4 + 9*x^2 + 12*x + 11 0
+Five-row response [9, 9, 6, 5, 0] 11*x^4 + 5*x^2 + x + 9 0
+Five-row response [5, 3, 6, 6, 11] 10*x^2 + 2*x + 3 x^6 + 9*x^5 + 10*x^4 + 9*x^3 + 3*x^2 + 6*x + 12
+Exact symmetric quotient (-2048)*x^4 + 4096*x^2 + (-2048)
+Exact fourth-step integers (-32)*x^7 + (-32)*x^6 + 96*x^5 + 96*x^4 + (-96)*x^3 + (-96)*x^2 + 32*x + 32 (-64)*x^7 + (-96)*x^6 + 128*x^5 + 224*x^4 + (-64)*x^3 + (-160)*x^2 + 32
+Symmetric reference exact identity verified
+Two constraints on s^18 / 13^2: 3 5
+All checks passed
