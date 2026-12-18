@@ -22,6 +22,10 @@ The [preprint](paper/main.pdf) gives the argument in English. The linked derivat
 
 The proofs for different pairs reuse coefficient calculations. Check the hypotheses anew at each reuse. In particular the gap relation for $(13,14)$ cannot be imposed on $(13,13)$, and the order-12 perturbation cannot be discarded for $(12,14)$.
 
+### A separate finite-parameter check
+
+The repaired [Hankel pairing](supplement/ORDINARY27_HANKEL.md) and [RHS systems](supplement/ORDINARY27_RHS.md) test a related intermediate argument. The 39 systems cover the prime field for one normalized parameter. The main sum-27 argument above also needs the extension-field calculation. The [v1.1 inventory](supplement/cert_hankel27/README.md) lists the data and their origin.
+
 ## 3. Prioritize these points in an independent audit
 
 - **Precision in the last product.** Use [L4_FIX](supplement/L4_FIX.md), [the detailed patch](supplement/agent_five/L4_PATCH.md) and [Section 5.2 of the sum-27 triple-root argument](supplement/TRIPLE27_START.md). A late quartic coefficient can amplify an error after division. Earlier statements that nonvanishing alone suffices are superseded. Files inside `agent_five/before_l4/` are historical comparisons only.

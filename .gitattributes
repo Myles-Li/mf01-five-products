@@ -9,3 +9,7 @@
 supplement/** linguist-vendored=false
 lean/NLA/MF01/Elim*.lean linguist-generated=true
 lean/NLA/MF01/*Data*.lean linguist-generated=true
+*.npz binary
+*.npy binary
+*.hankel binary
+supplement/cert_hankel27/reference/* -diff linguist-generated=true

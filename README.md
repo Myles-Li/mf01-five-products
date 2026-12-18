@@ -4,6 +4,8 @@
 
 How flat can a polynomial be at both ends of an interval if we can afford only five products? Start with $1,x$, allow free real linear combinations, and reuse any previous result. For a polynomial fixing $-1$ and $1$, let $a$ and $b$ be the orders of vanishing of $p+1$ at $-1$ and $p-1$ at $1$, respectively. The contact capacity $\mathcal C_5$ is the largest product $ab$.
 
+[N. Sahraneshinsamani’s earlier work](https://github.com/snima/mf01-optimal-sign-budget/tree/aab84c537aafc713edabb1b67ca3ab1687d30202) gives the exact four-product capacity 60 and a five-product upper bound of 238. Here we construct a monotone five-product example, prove an upper bound of 224 in Lean and present a sharper argument for review.
+
 | Result | Evidence in this release |
 | --- | --- |
 | $\mathcal C_5\ge156$ | A strictly increasing degree-32 polynomial with orders $(12,13)$. An exact rational certificate proves existence and monotonicity. A second interval computation verifies the construction. |
@@ -18,15 +20,26 @@ For example, $p(x)=(3x-x^3)/2$ has zero first derivative at both ends and nonzer
 
 The construction makes 23 Taylor coefficients vanish and uses a contraction argument to certify a nearby exact solution. In the other direction, a score above 165 forces degree 32. Each multiplication must then double the degree. Reading the last two products backwards gives algebraic constraints that can be tested at a finite list of thresholds. See [the proof guide](PROOF_GUIDE.md) for the argument and its dependencies.
 
+## What changed in v1.1
+
+Two historical checks for endpoint orders adding to 27 relied on files absent from v1.0. The [corrected supplement](supplement/cert_hankel27/README.md) includes the missing data and a route to regenerate them from the equations. You can now check all 39 prime-field systems without compiling C++. This packaging correction leaves the paper, the bounds and the Lean sources unchanged.
+
 ## A first check
 
-Download the [versioned source archive](https://github.com/Myles-Li/mf01-five-products/archive/refs/tags/v1.0.zip), extract it and run from the repository root with Python 3.11 or newer.
+Download the [versioned source archive](https://github.com/Myles-Li/mf01-five-products/archive/refs/tags/v1.1.zip), extract it and run from the repository root with Python 3.11 or newer.
 
 ```sh
 python -B verify.py
 ```
 
 This uses the standard library. It checks the recorded file hashes, enumerates the minimal pairs, proves the finite inequalities for the construction and checks saved data for exceptional fibres. It does **not** verify the entire upper argument. [The reproduction guide](REPRODUCE.md) explains how to rebuild the large polynomial matrices and what still needs mathematical review.
+
+For the repaired appendices, use the following in a fresh Python environment. See [the check levels and native rebuild](REPRODUCE.md#hankel-and-rhs-appendices) for the distinction between comparing tables, checking identities and regenerating the data.
+
+```sh
+python -m pip install -r requirements-appendix.txt
+python -B verify.py --appendix
+```
 
 ## Help finish the formalization
 
@@ -45,13 +58,15 @@ We welcome **small Lean proofs, independent mathematical audits and counterexamp
 
 ## Reading and citing
 
-- [English preprint](paper/main.pdf) and [LaTeX source](paper/main.tex). The PDF links to files in tag `v1.0`.
+- [English preprint](paper/main.pdf) and [LaTeX source](paper/main.tex). The original PDF links to tag `v1.0`. Use the [v1.1 reproduction instructions](REPRODUCE.md) for the corrected supplement.
 - [English proof guide](PROOF_GUIDE.md) and [Chinese mathematical supplement](supplement/STRICT168.md). The detailed case proofs are part of the upper claim. Earlier numerical bounds in the notes refer to intermediate stages.
 - [Lean package and archived checks](lean/README.md). No complete formalization or external peer review is claimed.
 - [Citation without a personal byline](CITATION.bib) and [version history](CHANGELOG.md).
 
-The starting point is [N. Sahraneshinsamani’s four-product result and five-product bound](https://github.com/snima/mf01-optimal-sign-budget/tree/aab84c537aafc713edabb1b67ca3ab1687d30202). OpenAI Codex assisted with mathematical investigation, proof drafts, verification programs, Lean development and editing. Multiple implementations here are internal cross-checks.
+OpenAI Codex assisted with mathematical investigation, proof drafts, verification programs, Lean development and editing. Multiple implementations here are internal cross-checks.
 
 ## License
 
-Original software, Lean sources and computational data use the [MIT License](LICENSE). The manuscript and original explanatory text use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite the work by title and version with a link to the project. Dependencies retain their own licenses.
+- Original programs, Lean sources, code examples and computational data (including [the Hankel certificates](supplement/cert_hankel27/)) use the [MIT License](LICENSE). Retain the copyright and permission notices when redistributing copies or substantial portions.
+- The original manuscript, its LaTeX text, figures and explanatory prose, including the Markdown documentation, use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the work by title and version, link to [the source](https://github.com/Myles-Li/mf01-five-products/tree/v1.1) and the license, preserve existing credit and note changes.
+- Third-party material, quotations and external dependencies retain their original terms. The project licenses cover our original contributions only.

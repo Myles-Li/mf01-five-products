@@ -6,7 +6,7 @@ for name in ('MKL_NUM_THREADS','OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','BLIS_NU
  os.environ[name]='1'
 import numpy as np
 from pathlib import Path
-from flint import nmod_mat
+from flint import nmod_mat, ctx
 from ordinary27_expand import fetch
 from time import perf_counter
 def chart(k,q=12,load_values=True):
@@ -64,11 +64,22 @@ def check_minor(k,q=12,block=176):
  print("k,q,order,degree bound,det",k,q,n,deg,det,flush=True)
  return det
 if __name__=="__main__":
+ from contextlib import chdir
+ from tempfile import TemporaryDirectory
+ from shutil import copyfile
+ from hankel27_inputs import BUNDLE, SUFFIXES, check_inputs
+ if not __debug__: raise RuntimeError("enable assertions")
+ ctx.threads=1
  if os.name=="nt":
   import ctypes
   ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(),0x4000)
  for k in map(int,sys.argv[1:]or (1,2,3)):
-  s=perf_counter()
-  check_minor(k)
-  print(perf_counter()-s,flush=True)
-
+  check_inputs([k])
+  with TemporaryDirectory(prefix="mf01-minor-") as scratch, chdir(scratch):
+   Path("tmp").mkdir()
+   for ext in SUFFIXES:
+    file=f"t27_{k}{ext}"
+    copyfile(BUNDLE/"reference"/file,Path("tmp")/file)
+   s=perf_counter()
+   assert check_minor(k)==[5,4,7][k-1]
+   print(perf_counter()-s,flush=True)

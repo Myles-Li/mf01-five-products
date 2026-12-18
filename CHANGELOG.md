@@ -1,3 +1,21 @@
+# Release 1.1 · 18 December 2026
+
+A reader can now reproduce the two sum-27 appendix checks from a fresh download. The original [v1.0 archive](https://github.com/Myles-Li/mf01-five-products/releases/tag/v1.0) passed its file manifest but omitted the entire `cert_hankel27` directory. The Hankel checker also read temporary basis, coefficient and pivot files even when called without a rebuild flag. This revision fixes both problems.
+
+- Restored the nine NumPy files (3,274,213 bytes) and the twelve numerical [reference files](supplement/cert_hankel27/reference/). The original [data provenance and format](supplement/cert_hankel27/README.md) and [reproduction guide](REPRODUCE.md#hankel-and-rhs-appendices) distinguish reading certificates, computing ranks and starting from the equations.
+- Added `verify.py --appendix`, isolated the native generators and kept the original numerical comparisons. The default checker also validates an explicit required inventory. The [archive tool](scripts/release.py) checks all members against the manifest. [Regression tests](scripts/test_appendix.py) exercise missing, shortened and corrupted inputs, including an altered solution whose checksum has been recomputed.
+- Retained the invitation to help with Lean on the default branch. The paper, Lean sources, original license and main sum-27 elimination data are byte-identical to v1.0. The auxiliary prime-field checks do not establish the full upper bound.
+
+## Checks for this revision
+
+The release test uses a clean extraction, Python 3.13.7, NumPy 2.3.2 and python-flint 0.9.0 on Windows x64. Native calculations use MSVC, AVX2 and a single CPU core. A preliminary clean run took about 12 seconds for the default Hankel checks and 33 seconds for all 39 RHS systems. These are indicative wall times on one machine, excluding installation and the full repository hash scan.
+
+The release tests include the standard and algebra verifiers, both appendix commands, six independent rank checks, three finite minor checks and the negative tests. The isolated native replay used the four distributed C++ sources and took about 19 minutes (1,149 seconds) for all three cases. The combined `--rebuild --ranks --rhs` run checks three regenerated tables, 42 ranks, three selected finite determinants and 39 rebuilt solutions, including a separate seven-column reconstruction. The saved-table `--ranks` path is also exercised separately for case 1.
+
+This revision does not rerun the large all-column polynomial identities in `replay27.py full` or `scripts/replay168.py --rows`, the unrelated exploratory programs, the Lean builds or the paper typesetting. Those checks and the mathematical case arguments are separate from this repair. See the original record below for the earlier scope. No new theorem, complete formalization or external review is claimed.
+
+---
+
 # Release 1.0 · 16 December 2026
 
 The first public release includes a 14-page English preprint, original Chinese mathematical derivations, exact certificates and the existing Lean proof sources. The research question is the five-product endpoint subproblem of MF-01.

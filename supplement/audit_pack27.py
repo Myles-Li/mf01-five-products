@@ -4,7 +4,8 @@ For each matrix eliminate the specified nonsingular block and check that the
 remaining rectangular Schur complement is identically zero in F_13.
 """
 from verify_ordinary27_hankel import *
-from flint import nmod_mat
+from flint import nmod_mat,ctx
+ctx.threads=1
 from time import perf_counter
 
 def mm(A,B):
@@ -20,6 +21,7 @@ def permute(order,n):
  return np.r_[order,np.setdiff1d(np.arange(n),order)]
 
 def matrix(k,infty):
+ check_inputs([k])
  a,b,keys,raw,off,piv=load(k)
  assert (len(a),len(b))==(7269,7266)
  if infty:
@@ -80,4 +82,3 @@ if __name__=="__main__":
   limit=(w-2*(R-r))//4
   assert limit==[25831,30529,29178][k-1]
   print("degree bound",limit,flush=True)
-

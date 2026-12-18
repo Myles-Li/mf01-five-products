@@ -103,28 +103,22 @@ $$
 
 ## 5. 核验和复算
 
-[存档目录](cert_hankel27) 的每份 case 文件有四个整数数组。basis 是基单项式的五元指数，keys 是配对下标和，coeff 是顺次拼接的系数，pivots 是 $p=1,q=12$ 处选取的行列号，从 0 起按基内各奇偶部分编号。三个 infty 文件存 $p=0,q=1$ 的行列号，依次对应 180、176、170。只需要这些数组和两个 Python 文件即可对上表两处秩做独立核算。
+本篇是阶数和 27 的阶段性配对计算，和[一般参数全列消元](REPLAY27.md)使用不同的证书。下列命令从发行包内 `supplement` 目录运行，先按[复验说明](../REPRODUCE.md#hankel-and-rhs-appendices)安装 NumPy 和 python-flint，保持断言开启。[存档格式与生成顺序](cert_hankel27/README.md)列出三组数组和十二份原始数值表。
 
-~~~powershell
-$env:PYTHONPATH=(Resolve-Path -LiteralPath '.\tmp\deps').Path
+~~~sh
+python -B verify_ordinary27_hankel.py
 python -B audit_pack27.py
 ~~~
 
-[独立核算](audit_pack27.py) 使用 NumPy 和 python-flint。与 [主计算](ordinary27_hankel.cpp) 的分面消元不同，它把所选子式移到左上角，以每块至多 176 个主元分别求逆和行列式，再检查剩余整个矩形 Schur 补为零。模 13 分块乘法的每个点积至多 $176\cdot12^2$，普通二进制单精度可准确表示所有乘积和部分和，随后逐项转整数并取余。六次均通过。该检查以给定条目为起点。条目来自原方程的计算需另按第 3 节复算。
+第一条按存档的基与原始系数重建索引，比较三份 case 和三份 infty，核对权和次数计数。默认沿用秩数据。第二条[独立核算](audit_pack27.py)直接从数组重建两处矩阵，按每块至多 176 个主元求逆和行列式，再检查整个剩余矩形 Schur 补为零。模 13 分块乘法的每个点积至多 $176\cdot12^2$，普通二进制单精度可精确表示所有乘积和部分和，随后逐项转整数取余。两条命令都无需原生编译器或以前的临时文件。
 
-在已设置 MSVC 的 x64 开发环境下，使用支持 AVX2 的处理器，保留断言。程序限单线程，按档顺序执行。已有中间文件的情形下，第一条 Python 检查只比对存档和计数。带参数的第二条从原式重新生成中间文件并核验三个向量。编号 1、2、3 可在命令末尾分别指定。
+在支持 AVX2 的 Windows x64 上打开 MSVC x64 开发者命令行。下列[复算入口](verify_ordinary27_hankel.py)在空临时目录编译所需工具。第一条从存档重算三档各 14 处的秩。第二条从方程重建输入并检查每档的两处指定秩，含[独立子式核算](audit_ordinary27_hankel.py)。同时加两个开关会从方程重建并重算全部 42 处。末尾可选填案例编号 1、2、3。
 
-~~~powershell
-foreach ($u in 'ordinary27_trace','ordinary27_dual','ordinary27_moments','ordinary27_hankel') {
-    cl.exe /nologo /O2 /EHsc /std:c++17 /arch:AVX2 "/Fo:tmp\$u.obj" "/Fe:tmp\$u.exe" "$u.cpp"
-}
-python -B verify_ordinary27_hankel.py
-python -B verify_ordinary27_hankel.py --rebuild --ranks
+~~~sh
+python -B verify_ordinary27_hankel.py --ranks
+python -B verify_ordinary27_hankel.py --rebuild
 ~~~
-
-[复算入口](verify_ordinary27_hankel.py) 依次调用顶层泛函、相对基、递推、展开与 [专门化](ordinary27_hankel.py)，另用 [按子式单独复算](audit_ordinary27_hankel.py) 检查 $D(1,12)$。完整数据已在各步骤生成并核对。
 
 ## 6. 尚未解决的问题
 
 目前有所有条目及次数界。整个 $D(1,q)$ 的系数及各子式的公因式仍未知。直接把每一个有降秩的参数计作可行点会把边界带入。下一步是将 $gz^{16}$ 及其倍数作为具体右端放进这张矩阵，在余核里去掉 $zeg=0$ 的贡献，再检验 [末步条件](ORDINARY27_FIVE.md)。如果只做到素域参数，仍需研究扩域参数。
-

@@ -27,8 +27,33 @@ def check_list(root, listing):
     return names
 
 
+def check_appendix(checked):
+    # Explicit inventory, independent of the list of files found by the packager.
+    sys.path.insert(0, str(SUP))
+    from hankel27_inputs import check_inputs, required
+    prefix = "supplement/cert_hankel27/"
+    expected = {prefix + name for name in required() | {"SHA256SUMS"}}
+    expected.update("supplement/" + name for name in (
+        "hankel27_inputs.py", "audit_rhs27.py", "verify_ordinary27_hankel.py",
+        "audit_pack27.py", "audit_ordinary27_hankel.py", "ordinary27_hankel.py",
+        "ordinary27_expand.py", "ordinary27_ci45.py", "verify_ordinary27_trace.py",
+        "ordinary27_rhs.py", "make_ordinary27_rhs.py", "check_rhs_moments27.py",
+        "ordinary27_trace.cpp", "ordinary27_dual.cpp", "ordinary27_moments.cpp",
+        "ordinary27_hankel.cpp", "border_rank.cpp",
+    ))
+    expected.update({"requirements.txt", "requirements-appendix.txt", "scripts/test_appendix.py",
+                     "scripts/release.py", "supplement/cert_hankel27/README.md",
+                     "supplement/ORDINARY27_HANKEL.md", "supplement/ORDINARY27_RHS.md"})
+    missing = expected - checked
+    if missing:
+        raise ValueError(f"missing appendix entries in release manifest: {sorted(missing)}")
+    check_inputs()
+    print("PASS required Hankel and RHS input inventory (9 arrays/archives, 12 reference files)", flush=True)
+
+
 def integrity():
     checked = check_list(ROOT, ROOT / "SHA256SUMS")
+    check_appendix(checked)
     for tag, count in (("bound224", 49), ("four", 368), ("probe", 1128)):
         entries = check_list(LEAN, LEAN / "verification" / (tag + ".sha256"))
         if len(entries) != count or any("lean/" + f not in checked for f in entries):
@@ -53,13 +78,14 @@ def run(*args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--appendix", action="store_true", help="check the archived Hankel inputs and all 39 RHS systems")
     parser.add_argument("--algebra", action="store_true", help="also run selected python-flint checks")
     parser.add_argument("--skip-integrity", action="store_true", help="for modified working copies only")
     parser.add_argument("--integrity-only", action="store_true", help="check release hashes and stop")
     opt = parser.parse_args()
     if not __debug__ or os.environ.get("PYTHONOPTIMIZE"):
         parser.error("run without -O or PYTHONOPTIMIZE")
-    if opt.integrity_only and (opt.skip_integrity or opt.algebra):
+    if opt.integrity_only and (opt.skip_integrity or opt.algebra or opt.appendix):
         parser.error("--integrity-only must be used alone")
     if not opt.skip_integrity:
         integrity()
@@ -69,6 +95,9 @@ def main():
     run("verify156.py")
     run("prime168.py", "scalar168/sfib.log")
     run("scalar168/check_small.py")
+    if opt.appendix:
+        run("verify_ordinary27_hankel.py")
+        run("audit_rhs27.py")
     if opt.algebra:
         run("gate_audit156.py")
         run("audit_frob13_relations.py")

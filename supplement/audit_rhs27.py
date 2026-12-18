@@ -86,9 +86,11 @@ def direct(k,pt):
  return sum(Q)%13,det,(-16*det)%13
 
 def verify_all(k):
+ check_inputs([k])
  check=operators(k)
  points=[]
  with np.load(bundle/f"rhs{k}.npz",allow_pickle=False)as data:
+  assert sorted(data.files)==sorted(["V"]+[f"x{q}" for q in range(13)])
   V=data["V"]
   assert V.dtype==np.uint8 and V.shape==(7269,7,15) and V.max()<13
   w=load(k)[0]@W
@@ -102,7 +104,9 @@ def verify_all(k):
     assert not Q1 or d
     points.append(pt)
    powers=np.array([pow(q,i,13)for i in range(15)],np.int32)
-   check(q,data[f"x{q}"],((V@powers)@Y)%13)
+   X=data[f"x{q}"]
+   assert X.shape==(7266,Y.shape[1]) and X.dtype==np.uint8 and X.max()<13
+   check(q,X,((V@powers)@Y)%13)
  assert len(points)==[1,2,0][k-1]
  print("case",k,"13 identities verified",flush=True)
 if __name__=="__main__":
@@ -110,4 +114,3 @@ if __name__=="__main__":
   import ctypes
   ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(),0x4000)
  for k in map(int,sys.argv[1:]or (1,2,3)):verify_all(k)
-

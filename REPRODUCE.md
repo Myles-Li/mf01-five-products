@@ -1,13 +1,14 @@
 # Reproducing the calculations
 
-Work from the root of a fresh [v1.0 checkout](https://github.com/Myles-Li/mf01-five-products/tree/v1.0). Keep Python and C++ assertions enabled. Avoid `-O`, `PYTHONOPTIMIZE` and `NDEBUG`. The reference environment uses Python 3.13.7 and python-flint 0.9.0 on Windows x64. The lightweight verifier requires Python 3.11 or later. Python-flint is only needed for the algebra checks. The full native checks were developed with MSVC.
+Work from the root of a fresh [v1.1 checkout](https://github.com/Myles-Li/mf01-five-products/tree/v1.1). Keep Python and C++ assertions enabled. Avoid `-O`, `PYTHONOPTIMIZE` and `NDEBUG`. The reference environment uses Python 3.13.7 and python-flint 0.9.0 on Windows x64. The lightweight verifier requires Python 3.11 or later. The standard checks require no third-party packages. The appendix dependency file includes the algebra dependency. The full native checks were developed with MSVC.
 
 ## Check in stages
 
 | Command | What it checks | What remains |
 | --- | --- | --- |
-| `python -B verify.py --integrity-only` | Release hashes and three archived Lean input lists | All mathematics and compilation |
+| `python -B verify.py --integrity-only` | Release hashes, required appendix inputs and three archived Lean input lists | All mathematics and compilation |
 | `python -B verify.py` | Also checks the seven minimal thresholds, exact lower certificate, saved prime fibres and two small matrices | Generation of matrices, all large row identities and the lifting proofs |
+| `python -B verify.py --appendix` | Also compares the packed Hankel data to archived tables and checks 39 RHS systems | Rank recomputation, regeneration and the main row identities |
 | `python -B verify.py --algebra` | Adds an interval construction, 22 sextic multiplier identities, selected triple-root corrections, all three sum-27 input and terminal checks and two scalar back-substitutions | Full polynomial matrix identities, reconstruction of saved scalar inputs and review of the proof |
 | `python -B scripts/replay168.py` | Regenerates the 17 equations, interpolation samples, scalar matrix and prime fibres, then checks the exceptional cases and endpoints | Seven large row identities and the case reductions |
 | `python -B scripts/replay168.py --rows` | Adds the seven full row identities in the distinct-value case | Other branches and mathematical review |
@@ -27,6 +28,55 @@ The programs fail on assertion or process errors. A message in `terminal168.py` 
 
 - [verify156.py](supplement/verify156.py) uses the decimal [centre](supplement/centre156.txt) as rational input. It checks existence in a radius $10^{-50}$ box, the signs of the first surviving jets and the nine possible derivative coefficients. An approximate inverse is only a witness generator. The inequalities are checked with integers. [gate_audit156.py](supplement/gate_audit156.py) instead uses interval arithmetic at the factors.
 - [audit_frob13_relations.py](supplement/audit_frob13_relations.py) multiplies out the 22 stored [identities](supplement/frob13_relations.json.gz) directly. Expected output includes 44 spanning monomials and determinant 10 in characteristic 13. The remaining sextic classification is a separate argument.
+
+## Hankel and RHS appendices
+
+Use the **v1.1** package. Version 1.0 passed its listed-file check even though these appendices were missing data. The [data inventory and provenance](supplement/cert_hankel27/README.md) describe the recovery. The six high equations are shared with other work on sum 27. This calculation handles 13 values of one parameter in each case. The [general elimination below](#sum-27-polynomial-matrices) uses different matrices and covers extension-field parameters.
+
+From the root, activate a clean Python environment (tested with Python 3.13.7, NumPy 2.3.2 and python-flint 0.9.0) and run
+
+```sh
+python -m pip install -r requirements-appendix.txt
+python -B verify.py --appendix
+python -B scripts/test_appendix.py
+```
+
+The first verifier includes the standard checks and both appendix commands below. The regression tests use disposable copies. They reject incomplete inventories, missing and corrupted files, and a wrong solution even when its test checksum is updated. The normal verifier needs no site-specific directory or compiler.
+
+To run the two original entry points separately, change to the `supplement` directory.
+
+```sh
+cd supplement
+python -B verify_ordinary27_hankel.py
+python -B audit_rhs27.py
+```
+
+| Command in `supplement/` | Starting point and expected result |
+| --- | --- |
+| `python -B verify_ordinary27_hankel.py` | Uses NumPy and python-flint to regenerate indexing from the reference tables, compare the packed basis, keys, coefficients and both pivot lists, and check the counts. No fresh rank computation. Expect degree bounds 25,831, 30,529 and 29,178. |
+| `python -B audit_rhs27.py` | Uses NumPy alone to check the 39 matrix equations by integer multiplication and test the three exceptional points. Expect `13 identities verified` once per case. |
+| `python -B audit_pack27.py` | Independent NumPy and python-flint check of the six selected ranks. It computes determinants and tests the remaining rectangular blocks for zero. This uses more CPU and memory. |
+| `python -B audit_ordinary27_hankel.py` | Independent construction of the three $(1,12)$ minors from the reference tables. Expected determinants modulo 13 are 5, 4 and 7. |
+
+### Optional reconstruction from the equations
+
+The native paths use an **x64 MSVC developer shell on Windows with AVX2**, with the appendix environment active. Run from `supplement/`. Each invocation compiles from source, uses a fresh temporary directory and removes it on exit. Do not put old executables or tables in the checkout. Each command accepts case numbers at the end, e.g. `--ranks 1` for score 180. Cases 2 and 3 correspond to 176 and 170.
+
+| Flags for `python -B verify_ordinary27_hankel.py` | Additional work |
+| --- | --- |
+| `--ranks` | Starting with the archived moments, reconstruct the lookup table and recompute ranks at all 13 finite values and at infinity per case. |
+| `--rebuild` | Starting with the equations, generate the base, trace, relative multiplication tables, recurrence and moments. Compute ranks at $(1,12)$ and $(0,1)$ and check the selected finite minor by a second implementation. Compare the regenerated data with the release. |
+| `--rebuild --ranks` | Rebuild the data and check all 42 ranks. |
+| `--rebuild --ranks --rhs` | Also regenerate all 39 RHS solutions, compare with the archives, regenerate the seven required columns separately, check the top layer and rerun the identities. |
+
+For a full run of **these appendices**, only the combined command is needed.
+
+```sh
+python -B verify_ordinary27_hankel.py --rebuild --ranks --rhs
+cd ..
+```
+
+Budget many minutes on one CPU core and allow 1 GiB each of temporary disk and available memory for the native modes. Times vary with host load. [The version notes](CHANGELOG.md) state what was exercised. No GPU, paid service or research cache is required. The older individual generation commands depended on a sequence of intermediate files. The combined command runs that sequence in isolation. None of these commands verifies the entire argument for 165.
 
 ## Sum-27 polynomial matrices
 
@@ -68,5 +118,7 @@ To resume after rebuilding a matrix separately, supply `--matrix PATH_TO_SCALAR_
 The full native runs above check particular polynomial identities. They do not replay every local valuation calculation. Use [the proof guide](PROOF_GUIDE.md) for the separate case arguments and entry points. Earlier Chinese notes assume that the current directory is the original research root. In this archive that directory is `supplement/`. Activate the Python environment instead of setting the historical `tmp/deps` path. Create `supplement/tmp` if using the individual compilation recipes. Some optional search and exploration programs require NumPy, SciPy or SymPy and intermediate data regenerated by the surrounding notes. The release checkers do not depend on those searches.
 
 [CHANGELOG.md](CHANGELOG.md) separates the checks repeated for release from historical runs. [SHA256SUMS](SHA256SUMS) records the distributed files other than itself. A hash establishes byte identity and does not establish the correctness of a computation.
+
+For maintainers, stage the intended files in the Git checkout, run `python -B scripts/release.py --write-manifest`, stage `SHA256SUMS` and commit. Create a single-directory ZIP with `git archive`. Use `python -B scripts/release.py --check-zip FILE.zip` against the same release checkout, then run the checks above in a new extraction. The manifest writer reads the tracked file contents in the working tree. It rejects missing appendix records even when generating a new manifest.
 
 To typeset the paper, run `tectonic main.tex` in [paper](paper/). Standard XeLaTeX with the packages in the preamble is another option. Rebuilding the PDF may change the timestamp and digest.

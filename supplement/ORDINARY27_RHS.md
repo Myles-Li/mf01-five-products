@@ -83,17 +83,11 @@ $$
 
 [核验程序](audit_rhs27.py) 直接读取 [压缩数据](cert_hankel27) 下的 case 与 rhs 文件。每个 rhs 文件中的 V 按行、七个单项式、$q$ 的 0 至 14 次系数排列，x0 至 x12 是 (1) 的解矩阵。相应的 $Y$ 直接由上表生成。核验用整数矩阵乘法逐项检查 39 组等式，每个点积在取余前至多 $7266\cdot12^2$。再核对两个重根等式，独立从原始乘积逐项求高行和末步行列式。只需 NumPy，保留 Python 断言。
 
-~~~powershell
-$env:PYTHONPATH=(Resolve-Path -LiteralPath '.\tmp\deps').Path
-python -B audit_rhs27.py
-~~~
+先按[发行版复验说明](../REPRODUCE.md#hankel-and-rhs-appendices)准备依赖。在发行包的 `supplement` 目录运行以下命令。第一条只需 NumPy，核对给定证书。第二条在有 AVX2 的 Windows x64、MSVC x64 开发环境中，用 NumPy 和 python-flint 从原式重建配对数据、重算各处秩、生成并比较右端及解，再复验 39 组等式。可以在末尾指定案例编号。临时表和编译器输出均自动清理。详见[生成顺序](cert_hankel27/README.md)。
 
-核验给定数据和从原始高行生成数据是两个层次。完整复算时先按 [配对复算](ORDINARY27_HANKEL.md) 第 5 节编译及生成中间表，再执行
-
-~~~powershell
-python -B make_ordinary27_rhs.py
-python -B check_rhs_moments27.py
+~~~sh
 python -B audit_rhs27.py
+python -B verify_ordinary27_hankel.py --rebuild --ranks --rhs
 ~~~
 
 [生成程序](make_ordinary27_rhs.py) 用 [右端试探](ordinary27_rhs.py) 中相同的 121 个单项式计算，但证书只保留七列。先让 [对偶递推](ordinary27_dual.cpp) 以参数 -142 生成 $\tau$ 到权 142 的值，再用 [约化](ordinary27_moments.cpp) 及 [常数消元和回代](ordinary27_hankel.cpp) 求解。对固定的原始矩阵，解不唯一，检查 (1) 即可，无需信任求解程序。[七列重算](check_rhs_moments27.py) 删除其余 114 列重新生成所需条目，并将权 72 处与最初顶层泛函直接比对。
@@ -101,4 +95,3 @@ python -B audit_rhs27.py
 ## 6. 边界与后续
 
 排除所有素域参数后，[配对计重界](ORDINARY27_HANKEL.md) 最后一列 25079、29610、28304 适用于各档所有仍有可能通过末步的原题候选。这些数是上界。其余 $q$ 可以在任意有限扩域，不能把 13 个截面上的解矩阵插值后当作一般恒等式。要在全域解决问题，需要求得一元多项式消元证书，或将末步关系直接合进余核并证明某个开集单位被消掉。
-
