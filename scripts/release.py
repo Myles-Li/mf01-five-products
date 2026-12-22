@@ -24,6 +24,7 @@ def validate(paths):
                 or path.suffix.lower() in {".exe", ".dll", ".obj", ".pyc", ".olean"}):
             raise ValueError(f"unsafe or unexpected release path: {name}")
     verify.check_appendix(set(paths))
+    verify.check_branch176(set(paths))
 
 
 def manifest(paths, read):
@@ -44,9 +45,22 @@ def write_manifest():
 
     tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT)
     names = tracked.decode("ascii").split("\0")[:-1]
+    sub = "lean/branch176/"
+    package = [name for name in names if name.startswith(sub)]
+    required = {"README.md", "LICENSE", "lean-toolchain", "check.sh", "replay.ps1",
+                "build.py", "bridge.py", "corner.py", "denoms.py", "general.py",
+                "negative.py", "point.py", "slice.py", "system.py", "terminal.py",
+                "regenerate.py", "inspect_inputs.py", MANIFEST}
+    if not {sub + p for p in required}.issubset(package):
+        raise ValueError("incomplete branch reproduction tools")
+    if len(package) != 576:
+        raise ValueError("unexpected branch inventory size for v1.2")
+    nested = "".join(hashlib.sha256(read(p)).hexdigest() + "  " + p[len(sub):] + "\n"
+                     for p in sorted(package) if p != sub + MANIFEST)
+    (ROOT / sub / MANIFEST).write_bytes(nested.encode("ascii"))
     data = manifest(names, read)
     (ROOT / MANIFEST).write_bytes(data)
-    print("Updated SHA256SUMS from tracked files. Stage the manifest and verify the archive.")
+    print("Updated SHA256SUMS from tracked files. Stage both manifests and verify the archive.")
 
 
 def check_zip(path):

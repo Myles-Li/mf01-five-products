@@ -1,6 +1,14 @@
 # Lean 4 archive
 
-This is a frozen selection of proof sources. It has **1,162 Lean files**, including three audit entry points and five additional modules for a separate approach. It contains no downloaded toolchain, dependency cache or compiled objects. The package name `mf01_upper168` is historical.
+## New proof modules in v1.2
+
+[The $(11,16)$ supplement](branch176/README.md) contains **34 additional Lean files** with separate [build and replay instructions](branch176/README.md#reproduction). Once the base targets below are built, run its `check.sh` from `lean/branch176` in the Lake environment. The base Lake targets alone do not check the extension.
+
+[`strict176`](branch176/Joined.lean) eliminates seven exceptional parameters when residue endpoints and values remain distinct. [`strictMatrix`](branch176/Matrix176.lean) requires two additional matrix hypotheses. The unconditional bound remains 224.
+
+## Original base
+
+The frozen v1.1 base has **1,162 Lean files**, including three audit entry points and five additional modules for a separate approach. It contains no downloaded toolchain, dependency cache or compiled objects. The package name `mf01_upper168` is historical.
 
 ## Inspect the statements first
 

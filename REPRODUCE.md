@@ -1,12 +1,12 @@
 # Reproducing the calculations
 
-Work from the root of a fresh [v1.1 checkout](https://github.com/Myles-Li/mf01-five-products/tree/v1.1). Keep Python and C++ assertions enabled. Avoid `-O`, `PYTHONOPTIMIZE` and `NDEBUG`. The reference environment uses Python 3.13.7 and python-flint 0.9.0 on Windows x64. The lightweight verifier requires Python 3.11 or later. The standard checks require no third-party packages. The appendix dependency file includes the algebra dependency. The full native checks were developed with MSVC.
+Work from the root of a fresh [v1.2 checkout](https://github.com/Myles-Li/mf01-five-products/tree/v1.2). Keep Python and C++ assertions enabled. Avoid `-O`, `PYTHONOPTIMIZE` and `NDEBUG`. The reference environment uses Python 3.13.7 and python-flint 0.9.0 on Windows x64. The lightweight verifier requires Python 3.11 or later. The standard checks require no third-party packages. The appendix dependency file includes the algebra dependency. The full native checks were developed with MSVC.
 
 ## Check in stages
 
 | Command | What it checks | What remains |
 | --- | --- | --- |
-| `python -B verify.py --integrity-only` | Release hashes, required appendix inputs and three archived Lean input lists | All mathematics and compilation |
+| `python -B verify.py --integrity-only` | Release hashes, required appendix and branch inputs, and the three base Lean manifests | All mathematics and compilation |
 | `python -B verify.py` | Also checks the seven minimal thresholds, exact lower certificate, saved prime fibres and two small matrices | Generation of matrices, all large row identities and the lifting proofs |
 | `python -B verify.py --appendix` | Also compares the packed Hankel data to archived tables and checks 39 RHS systems | Rank recomputation, regeneration and the main row identities |
 | `python -B verify.py --algebra` | Adds an interval construction, 22 sextic multiplier identities, selected triple-root corrections, all three sum-27 input and terminal checks and two scalar back-substitutions | Full polynomial matrix identities, reconstruction of saved scalar inputs and review of the proof |
@@ -24,6 +24,18 @@ python -B verify.py --algebra
 
 The programs fail on assertion or process errors. A message in `terminal168.py` reminds you to handle the exceptional roots separately. The other scripts account for those roots. The [Lean instructions](lean/README.md) are independent of these commands.
 
+## Seven parameters in the 176 branch
+
+`python -B verify.py` checks the embedded branch inventory, the eleven original coefficient blocks used in the proof and the exceptional factorization. To check just those inputs, run the first command below. The second runs negative controls. The third requires `requirements.txt` and rebuilds 544 generated files in a temporary directory.
+
+```sh
+python -B lean/branch176/inspect_inputs.py supplement
+python -B scripts/test_branch176.py
+python -B lean/branch176/regenerate.py
+```
+
+The [Lean build and kernel replay](lean/branch176/README.md#reproduction) check 34 new modules against the pinned base. The [optional native replay](lean/branch176/README.md#optional-reconstruction-and-external-checks) separately tests the polynomial matrix. Neither test alone discharges the two missing Lean hypotheses.
+
 ## Lower bound and sextic obstruction
 
 - [verify156.py](supplement/verify156.py) uses the decimal [centre](supplement/centre156.txt) as rational input. It checks existence in a radius $10^{-50}$ box, the signs of the first surviving jets and the nine possible derivative coefficients. An approximate inverse is only a witness generator. The inequalities are checked with integers. [gate_audit156.py](supplement/gate_audit156.py) instead uses interval arithmetic at the factors.
@@ -31,7 +43,7 @@ The programs fail on assertion or process errors. A message in `terminal168.py` 
 
 ## Hankel and RHS appendices
 
-Use the **v1.1** package. Version 1.0 passed its listed-file check even though these appendices were missing data. The [data inventory and provenance](supplement/cert_hankel27/README.md) describe the recovery. The six high equations are shared with other work on sum 27. This calculation handles 13 values of one parameter in each case. The [general elimination below](#sum-27-polynomial-matrices) uses different matrices and covers extension-field parameters.
+Use **v1.1 or later**. Version 1.0 passed its listed-file check even though these appendices were missing data. The [data inventory and provenance](supplement/cert_hankel27/README.md) describe the recovery. The six high equations are shared with other work on sum 27. This calculation handles 13 values of one parameter in each case. The [general elimination below](#sum-27-polynomial-matrices) uses different matrices and covers extension-field parameters.
 
 From the root, activate a clean Python environment (tested with Python 3.13.7, NumPy 2.3.2 and python-flint 0.9.0) and run
 
@@ -119,6 +131,6 @@ The full native runs above check particular polynomial identities. They do not r
 
 [CHANGELOG.md](CHANGELOG.md) separates the checks repeated for release from historical runs. [SHA256SUMS](SHA256SUMS) records the distributed files other than itself. A hash establishes byte identity and does not establish the correctness of a computation.
 
-For maintainers, stage the intended files in the Git checkout, run `python -B scripts/release.py --write-manifest`, stage `SHA256SUMS` and commit. Create a single-directory ZIP with `git archive`. Use `python -B scripts/release.py --check-zip FILE.zip` against the same release checkout, then run the checks above in a new extraction. The manifest writer reads the tracked file contents in the working tree. It rejects missing appendix records even when generating a new manifest.
+For maintainers, stage the intended files in the Git checkout, run `python -B scripts/release.py --write-manifest`, stage `SHA256SUMS` and `lean/branch176/SHA256SUMS`, and commit. Create a single-directory ZIP with `git archive`. Use `python -B scripts/release.py --check-zip FILE.zip` against the same release checkout, then run the checks above in a new extraction. The manifest writer reads the tracked file contents in the working tree. It rejects missing appendix records even when generating a new manifest.
 
 To typeset the paper, run `tectonic main.tex` in [paper](paper/). Standard XeLaTeX with the packages in the preamble is another option. Rebuilding the PDF may change the timestamp and digest.

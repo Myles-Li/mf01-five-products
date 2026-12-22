@@ -51,9 +51,27 @@ def check_appendix(checked):
     print("PASS required Hankel and RHS input inventory (9 arrays/archives, 12 reference files)", flush=True)
 
 
+def check_branch176(checked):
+    folder = LEAN / "branch176"
+    inventory = check_list(folder, folder / "SHA256SUMS")
+    required = {"lean/branch176/" + name for name in inventory | {"SHA256SUMS"}}
+    required.update({"scripts/test_branch176.py", "supplement/verify_fixed_t176.py",
+                     "supplement/agent_cross/q4/final.coeff",
+                     "supplement/agent_cross/q4/slice2_-1.cert"})
+    required.update(f"supplement/cert_t176/fix176_{t}.cert" for t in (0, 2, 7, 8, 9, 10, 12))
+    required.update("supplement/agent_cross/q4/" + name for name in (
+        "relative.txt", "six.txt", "path_1.txt", "present.cpp", "polymat.cpp",
+        "checkall.cpp", "verify.py", "check_inputs.py", "terminal.py"))
+    if required - checked:
+        raise ValueError(f"missing branch files: {sorted(required - checked)}")
+    subprocess.run([sys.executable, "-B", str(folder / "inspect_inputs.py"), str(SUP)],
+                   cwd=ROOT, check=True)
+
+
 def integrity():
     checked = check_list(ROOT, ROOT / "SHA256SUMS")
     check_appendix(checked)
+    check_branch176(checked)
     for tag, count in (("bound224", 49), ("four", 368), ("probe", 1128)):
         entries = check_list(LEAN, LEAN / "verification" / (tag + ".sha256"))
         if len(entries) != count or any("lean/" + f not in checked for f in entries):

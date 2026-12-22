@@ -22,6 +22,12 @@ The [preprint](paper/main.pdf) gives the argument in English. The linked derivat
 
 The proofs for different pairs reuse coefficient calculations. Check the hypotheses anew at each reuse. In particular the gap relation for $(13,14)$ cannot be imposed on $(13,13)$, and the order-12 perturbation cannot be discarded for $(12,14)$.
 
+### What Lean excludes at score 176
+
+The [v1.2 supplement](lean/branch176/README.md) derives a normalized quintic from the separated chart when residue values differ. It handles the singular scaling slice and excludes all seven exceptional values of $T$ over arbitrary characteristic-13 fields. The [surviving point at $T=7$](lean/branch176/Negative.lean) shows why an argument using the six high equations alone would fail.
+
+For ordinary parameters, [`incompatible`](lean/branch176/Finish.lean) gives a contradiction from six explicit recovery equations. [`Presents` and `Certified`](lean/branch176/Matrix176.lean) isolate the missing derivation for the actual matrix. The [v1.1 computation](supplement/agent_cross/q4/FULL176.md) can be replayed outside Lean. Its historical notes describe the status at the time of writing. Equal residue values and the other three thresholds still require exclusion.
+
 ### A separate finite-parameter check
 
 The repaired [Hankel pairing](supplement/ORDINARY27_HANKEL.md) and [RHS systems](supplement/ORDINARY27_RHS.md) test a related intermediate argument. The 39 systems cover the prime field for one normalized parameter. The main sum-27 argument above also needs the extension-field calculation. The [v1.1 inventory](supplement/cert_hankel27/README.md) lists the data and their origin.

@@ -12,3 +12,6 @@ paper/*.xdv
 paper/*.synctex.gz
 .DS_Store
 Thumbs.db
+lean/branch176/work/*.olean*
+lean/branch176/work/*.log
+lean/branch176/work/agent_cross/

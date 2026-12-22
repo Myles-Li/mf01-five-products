@@ -13,3 +13,5 @@ lean/NLA/MF01/*Data*.lean linguist-generated=true
 *.npy binary
 *.hankel binary
 supplement/cert_hankel27/reference/* -diff linguist-generated=true
+*.spr binary
+*.vec binary

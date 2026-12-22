@@ -1,3 +1,15 @@
+# Release 1.2 · 22 December 2026
+
+The [branch proof](lean/branch176/README.md) formalizes the seven exceptional parameters for $(11,16)$ and the zero scaling slice in the separated, unequal-value case. It connects these exclusions to `MF01.strict_probe`. New certificates handle the point at $T=7$ without assuming that its coordinate lies outside the prime field. The terminal proof for ordinary parameters is conditional on six recovery equations. The two concrete matrix obligations and the equal-value cases remain open.
+
+All 34 new modules were compiled in isolation against a prebuilt Lean 4.33.1 base whose source manifests matched v1.1. Lean's own `leanchecker` replayed the modules against their imports. The 42 declarations in [Audit176](lean/branch176/Audit176.lean) use only subsets of `propext`, `Classical.choice` and `Quot.sound`. No full rebuild of the base or third-party review is claimed.
+
+Reconstruction matched 20 generated Lean sources and 524 witness files byte for byte. The native check separately replayed the 36 initial relations and six targets in both charts, then checked all 2342 columns through coefficient 31188. [Reproduction instructions](REPRODUCE.md#seven-parameters-in-the-176-branch) distinguish these tests and the new input checks.
+
+The paper, original proof sources and original mathematical certificates are unchanged. The construction gives 156, the unconditional Lean upper bound remains 224 and the computer-assisted upper claim of 165 still awaits review. The [v1.1 release](https://github.com/Myles-Li/mf01-five-products/releases/tag/v1.1) remains available.
+
+---
+
 # Release 1.1 · 18 December 2026
 
 A reader can now reproduce the two sum-27 appendix checks from a fresh download. The original [v1.0 archive](https://github.com/Myles-Li/mf01-five-products/releases/tag/v1.0) passed its file manifest but omitted the entire `cert_hankel27` directory. The Hankel checker also read temporary basis, coefficient and pivot files even when called without a rebuild flag. This revision fixes both problems.
