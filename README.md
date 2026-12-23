@@ -2,7 +2,9 @@
 
 [Read the preprint (PDF)](paper/main.pdf) · [Reproduce the calculations](REPRODUCE.md) · [Continue the Lean proof](CONTRIBUTING.md) · [Review the argument](PROOF_GUIDE.md)
 
-How flat can a polynomial be at both ends of an interval if we can afford only five products? Start with $1,x$, allow free real linear combinations, and reuse any previous result. For a polynomial fixing $-1$ and $1$, let $a$ and $b$ be the orders of vanishing of $p+1$ at $-1$ and $p-1$ at $1$, respectively. The contact capacity $\mathcal C_5$ is the largest product $ab$.
+How flat can a polynomial be at both ends of an interval if we can afford only five products? For matrix polynomials, each product can mean a costly matrix multiplication.
+
+Start with $1,x$, allow free real linear combinations, and reuse any previous result. For a polynomial fixing $-1$ and $1$, let $a$ and $b$ be the orders of vanishing of $p+1$ at $-1$ and $p-1$ at $1$, respectively. The contact capacity $\mathcal C_5$ is the largest product $ab$.
 
 [N. Sahraneshinsamani’s earlier work](https://github.com/snima/mf01-optimal-sign-budget/tree/aab84c537aafc713edabb1b67ca3ab1687d30202) gives the exact four-product capacity 60 and a five-product upper bound of 238. Here we construct a monotone five-product example, prove an upper bound of 224 in Lean and present a sharper argument for review.
 
@@ -20,9 +22,13 @@ For example, $p(x)=(3x-x^3)/2$ has zero first derivative at both ends and nonzer
 
 The construction makes 23 Taylor coefficients vanish and uses a contraction argument to certify a nearby exact solution. In the other direction, a score above 165 forces degree 32. Each multiplication must then double the degree. Reading the last two products backwards gives algebraic constraints that can be tested at a finite list of thresholds. See [the proof guide](PROOF_GUIDE.md) for the argument and its dependencies.
 
-## New in v1.2
+## The v1.3 preprint
 
-Lean now rules out [seven exceptional parameters](lean/branch176/README.md) in the $(11,16)$ case. The score $11\cdot16=176$ gives the branch its name. The proof works over every field of characteristic 13 when the two endpoints and their values remain distinct after reduction.
+The [13-page preprint](paper/main.pdf) keeps the original proofs and both appendices. Section 12 describes the partial Lean results from v1.2. The PDF now links directly to the corrected supplement and the Lean files in this release. [Rebuild it from LaTeX](paper/BUILD.md) or [compare earlier versions](CHANGELOG.md).
+
+## Lean progress in v1.2
+
+Lean rules out [seven exceptional parameters](lean/branch176/README.md) in the $(11,16)$ case. The score $11\cdot16=176$ gives the branch its name. The proof works over every field of characteristic 13 when the two endpoints and their values remain distinct after reduction.
 
 One example explains why the last step matters. At $T=7$, a point passes all six initial equations. The [last three equations](lean/branch176/Last7.lean) rule it out. The ordinary parameters still require a formal proof connecting the large matrix calculations to the polynomial equations. Cases with equal residue values also remain open.
 
@@ -32,13 +38,13 @@ Two historical checks for endpoint orders adding to 27 relied on files absent fr
 
 ## A first check
 
-Download the [versioned source archive](https://github.com/Myles-Li/mf01-five-products/archive/refs/tags/v1.2.zip), extract it and run from the repository root with Python 3.11 or newer.
+Download the [versioned source archive](https://github.com/Myles-Li/mf01-five-products/releases/download/v1.3/mf01-five-products-v1.3.zip), extract it and run from the repository root with Python 3.11 or newer.
 
 ```sh
 python -B verify.py
 ```
 
-This uses the standard library. For the actual Lean checks, follow [the build and replay instructions](lean/branch176/README.md#reproduction). It checks the recorded file hashes and the new branch inputs against the original coefficients, enumerates the minimal pairs, proves the finite inequalities for the construction and checks saved data for exceptional fibres. It does **not** verify the entire upper argument. [The reproduction guide](REPRODUCE.md) explains how to rebuild the large polynomial matrices and what still needs mathematical review.
+The Python verifier uses the standard library. It checks the recorded file hashes and the branch inputs against the original coefficients, enumerates the minimal pairs, proves the finite inequalities for the construction and checks saved data for exceptional fibres. It does **not** verify the entire upper argument. For the Lean checks, follow [the build and replay instructions](lean/branch176/README.md#reproduction). [The reproduction guide](REPRODUCE.md) explains how to rebuild the large polynomial matrices and what still needs mathematical review.
 
 For the repaired appendices, use the following in a fresh Python environment. See [the check levels and native rebuild](REPRODUCE.md#hankel-and-rhs-appendices) for the distinction between comparing tables, checking identities and regenerating the data.
 
@@ -64,7 +70,7 @@ We welcome **small Lean proofs, independent mathematical audits and counterexamp
 
 ## Reading and citing
 
-- [English preprint](paper/main.pdf) and [LaTeX source](paper/main.tex). The original PDF links to tag `v1.0`. Use the [v1.2 reproduction instructions](REPRODUCE.md) for the corrected supplement.
+- [English preprint](paper/main.pdf) and [LaTeX source](paper/main.tex). The [original preprint](https://github.com/Myles-Li/mf01-five-products/releases/tag/v1.0) remains available. Use v1.1 or later for the complete Hankel data.
 - [English proof guide](PROOF_GUIDE.md) and [Chinese mathematical supplement](supplement/STRICT168.md). The detailed case proofs are part of the upper claim. Earlier numerical bounds in the notes refer to intermediate stages.
 - [Lean package and archived checks](lean/README.md). No complete formalization or external peer review is claimed.
 - [Citation without a personal byline](CITATION.bib) and [version history](CHANGELOG.md).
@@ -74,5 +80,6 @@ OpenAI Codex assisted with mathematical investigation, proof drafts, verificatio
 ## License
 
 - Original programs, Lean sources, code examples and computational data (including [the Hankel certificates](supplement/cert_hankel27/)) use the [MIT License](LICENSE). Retain the copyright and permission notices when redistributing copies or substantial portions.
-- The original manuscript, its LaTeX text, figures and explanatory prose, including the Markdown documentation, use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the work by title and version, link to [the source](https://github.com/Myles-Li/mf01-five-products/tree/v1.2) and the license, preserve existing credit and note changes.
+- The original manuscript, its LaTeX text, figures and explanatory prose, including the Markdown documentation, use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the work by title and version, link to [the source](https://github.com/Myles-Li/mf01-five-products/tree/v1.3) and the license, preserve existing credit and note changes.
+- The [template helpers](paper/STYLE-LICENSE) retain their MIT notice. The [official JMLR style](paper/BUILD.md#style-and-permissions) is obtained separately under its own terms.
 - Third-party material, quotations and external dependencies retain their original terms. The project licenses cover our original contributions only.

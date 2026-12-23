@@ -10,6 +10,7 @@ paper/*.log
 paper/*.out
 paper/*.xdv
 paper/*.synctex.gz
+paper/jmlr2e.sty
 .DS_Store
 Thumbs.db
 lean/branch176/work/*.olean*

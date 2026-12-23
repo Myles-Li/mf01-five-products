@@ -1,4 +1,3 @@
-
 \start{The separated case with distinct values}
 Over the residue field take the low end at 0 and the high end at $d_0$.
 Subtract the low value. Then
@@ -108,6 +107,14 @@ reports. A contributing formalizer can start from the simpler \lean{StrictFour}
 or reuse the additional hypotheses in \lean{StrictProbe}.
 Appendix B gives a local example of what survives the formal reduction.
 
+\head{Update to the proof archive.}
+The \href{https://github.com/Myles-Li/mf01-five-products/tree/v1.3/lean/branch176}{version 1.2 proof supplement}
+excludes seven exceptional parameters in the $(11,16)$ case when both residue
+endpoints and their values remain distinct. For ordinary parameters the
+terminal contradiction uses six recovery equations. Deriving those equations
+from the concrete matrix still requires two proofs in Lean. The unconditional
+upper bound remains 224.
+
 \head{What contact measures.}
 If $q(x)=-p(-x)$, composition $q\circ p$ multiplies the two local orders at
 either fixed point. The construction gives order 156 at both ends in ten products.
@@ -116,7 +123,7 @@ at its full budget, is bounded by
 \[
  165^{1/10}\simeq1.66628 <60^{1/8}\simeq1.66828.
 \]
-This comparison with the four-product block of~\cite{S} is local.
+This comparison with the four-product block of~\citet{S} is local.
 For the constructed polynomial $0.14<p(0)<0.15$ by the same box estimates,
 so monotonicity alone does not give an odd approximant. Uniform error for a
 given spectral gap and finite-precision performance require separate analyses.
@@ -129,16 +136,19 @@ peer review or complete formal verification is claimed. The English guide
 links the original Chinese technical derivations and identifies superseded steps.
 Corrections, shorter arguments and Lean contributions are welcome.
 
-\begingroup\small
-\begin{thebibliography}{9}\setlength{\itemsep}{2pt}
-\bibitem{MF} \emph{Open Problems in Numerical Linear Algebra}.
+\par\smallskip
+\noindent\textit{Version note.} The original preprint appeared on 16 December 2026.
+This edition updates the layout and links to the version 1.3 archive.
+The mathematical claims are unchanged.
+
+\begin{thebibliography}{9}
+\bibitem[Open Problems in NLA(2026)]{MF} \emph{Open Problems in Numerical Linear Algebra}.
 \href{https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/matrix-functions-and-stability/MF-01/README.md}{MF-01, Optimal sign approximation with a multiplication budget}.
 Problem statement and status entry dated 3 December 2026.
-\bibitem{S} N. Sahraneshinsamani.
+\bibitem[Sahraneshinsamani(2026)]{S} N. Sahraneshinsamani.
 \href{https://github.com/snima/mf01-optimal-sign-budget/tree/aab84c537aafc713edabb1b67ca3ab1687d30202}{MF-01 manuscript and verification package},
 revision \texttt{aab84c53}, 2026. See Theorems 3.2 and 5.1 and the research log.
-\bibitem{RJL} E. H. Rubensson, E. Jarlebring and G. Lorentzon.
+\bibitem[Rubensson et~al.(2026)Rubensson, Jarlebring, and Lorentzon]{RJL} E. H. Rubensson, E. Jarlebring and G. Lorentzon.
 \emph{Recursive expansion of the matrix step function using polynomials of degree eight}.
 \href{https://arxiv.org/abs/2606.24701}{arXiv:2606.24701}, 2026, Theorem 1.
 \end{thebibliography}
-\endgroup

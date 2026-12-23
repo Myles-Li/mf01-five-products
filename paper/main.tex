@@ -1,49 +1,34 @@
-\documentclass[12pt,a4paper]{article}
-\usepackage[margin=26mm,top=26mm,bottom=25mm,headheight=16pt,headsep=15pt,footskip=29pt]{geometry}
-\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,microtype,enumitem,fancyhdr,xcolor,hyperref}
-\definecolor{ink}{HTML}{112C3D}
-\definecolor{accent}{HTML}{006762}
-\definecolor{muted}{HTML}{486070}
-\definecolor{tint}{HTML}{EDF6F4}
-\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,
-pdftitle={Endpoint contact with five nonscalar multiplications},pdfauthor={},pdfsubject={MF-01. Hermite contact, exact certificates and partial Lean formalization}}
-\pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\sffamily\small\color{accent}MF-01\quad\color{muted} Endpoint contact with five products}
-\fancyhead[R]{\sffamily\small\color{muted}Preprint\quad 16 December 2026}
-\fancyfoot[L]{\sffamily\footnotesize\color{muted}Five-product contact\quad / \quad v1.0}
-\fancyfoot[R]{\sffamily\small\color{accent}\thepage}
-\renewcommand{\headrulewidth}{0.3pt}
-\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
-\setlist{leftmargin=1.6em,topsep=2pt,itemsep=2pt,parsep=1pt}
+\documentclass[twoside,11pt]{article}
+\usepackage[preprint]{jmlr2e}
+\usepackage{amsmath,mathtools,booktabs,array}
+\hypersetup{pdftitle={Endpoint contact with five nonscalar multiplications},pdfauthor={},
+  pdfsubject={MF-01. Hermite contact, exact certificates and partial Lean formalization}}
+\ShortHeadings{Endpoint contact with five nonscalar multiplications}{}
+\firstpageno{1}
+\newtheorem{upperclaim}[theorem]{Computer-assisted claim}
 \newcommand{\Cfive}{\mathcal C_5}
 \newcommand{\F}{\mathbb F}
 \newcommand{\R}{\mathbb R}
 \newcommand{\ord}{\operatorname{ord}}
-\newcommand{\doc}[1]{\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/supplement/#1}{\texttt{\detokenize{#1}}}}
-\newcommand{\lean}[1]{\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/lean/NLA/MF01/#1.lean}{\texttt{\detokenize{#1}}}}
-\newcommand{\head}[1]{\par\smallskip{\sffamily\bfseries\color{accent}#1}\quad}
-\newcommand{\start}[1]{\clearpage\section{#1}}
-\newcommand{\tagline}[1]{\par{\sffamily\small\color{muted}#1}\par}
-\newcommand{\claim}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{8pt}\noindent\colorbox{tint}{\parbox{\dimexpr\linewidth-16pt}{\color{ink}#1}}\endgroup\par\smallskip}
-\renewcommand{\thesection}{\arabic{section}}
-\makeatletter
-\renewcommand{\section}{\@startsection{section}{1}{0pt}{-3pt}{7pt}{\normalfont\LARGE\sffamily\bfseries\color{ink}}}
-\makeatother
-\raggedbottom
+\newcommand{\doc}[1]{\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.3/supplement/#1}{\nolinkurl{#1}}}
+\newcommand{\lean}[1]{\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.3/lean/NLA/MF01/#1.lean}{\nolinkurl{#1}}}
+\newcommand{\head}[1]{\par\smallskip\noindent\textbf{#1}\enspace\ignorespaces}
+\newcommand{\start}[1]{\section{#1}}
+\newcommand{\tagline}[1]{\par\noindent\textit{#1}\par\nobreak}
+\newcommand{\claim}[1]{\par\smallskip\noindent#1\par\smallskip}
 \setlength{\emergencystretch}{1.6em}
-\renewcommand{\arraystretch}{1.13}
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedbottom
 \begin{document}
-\color{ink}
-\small\linespread{1.06}\selectfont
-\setlength{\abovedisplayskip}{6pt plus 2pt minus 1pt}
-\setlength{\belowdisplayskip}{6pt plus 2pt minus 1pt}
-{\sffamily\small\bfseries\color{accent}NUMERICAL LINEAR ALGEBRA\quad / \quad COMPUTER-ASSISTED PROOF}\par
-\vspace{5pt}
-{\fontsize{25}{29}\selectfont\bfseries Endpoint contact with five\\nonscalar multiplications\par}
-\vspace{6pt}
-{\large\itshape A monotone construction, an upper bound under review\\and a partial Lean formalization\par}
-\vspace{10pt}
-\textbf{Abstract.}
+\title{Endpoint contact with five nonscalar multiplications\\[.5em]
+{\normalsize\itshape A monotone construction, an upper bound under review\\
+and a partial Lean formalization}}
+\author{}
+\maketitle
+\thispagestyle{plain}
+
+\begin{abstract}
 How flat can a polynomial be at two prescribed fixed points when only five products are available?
 We construct a strictly increasing degree-32 polynomial with exact contact orders
 $(12,13)$ using five products. A rational contraction certificate proves existence and monotonicity.
@@ -52,7 +37,11 @@ case analysis in an electronic supplement. Its main ingredients are a last-produ
 at primes above 13, and polynomial row identities valid over extensions of the residue field.
 The existing Lean development proves $\Cfive\le224$ and reduces a violation of 165 to four systems.
 The exclusion of those systems remains open in Lean. The proposed sharper bound is submitted for scrutiny.
-\medskip
+\end{abstract}
+\begin{keywords}
+matrix sign function, polynomial approximation, arithmetic circuits, Lean
+\end{keywords}
+
 \section{Problem and results}
 Let $\mathcal P_m$ consist of polynomials obtainable from $1,x$ by at most $m$ products.
 At any time we may take real linear combinations for free and reuse all earlier outputs.
@@ -64,21 +53,23 @@ If $p(-1)=-1$ and $p(1)=1$, put
 This maximum exists since $x$ qualifies and $a+b\le\deg p+1\le 2^m+1$ by differentiation.
 For example $(3x-x^3)/2$ has orders $(2,2)$ and score 4. A large order means the local
 error decays to a correspondingly high power of the distance to the endpoint.
-We follow the contact formulation of Sahraneshinsamani~\cite{S}, who gives
-$\mathcal C_4=60$ and $\Cfive\le238$. The MF-01 entry~\cite{MF} singles out the threshold 168.
-\claim{\textbf{Theorem 1.} There exists a strictly increasing $p\in\mathcal P_5$ with $(a,b)=(12,13)$.
-\par\smallskip\textbf{Computer-assisted claim 2.} Every qualifying $p\in\mathcal P_5$ satisfies
-$ab\le165$. Together these give the proposed interval $156\le\Cfive\le165<168$.}
+We follow the contact formulation of \citet{S}, who gives
+$\mathcal C_4=60$ and $\Cfive\le238$. The MF-01 entry~\citep{MF} singles out the threshold~168.
+\begin{theorem} There exists a strictly increasing $p\in\mathcal P_5$ with $(a,b)=(12,13)$.
+\end{theorem}
+\begin{upperclaim} Every qualifying $p\in\mathcal P_5$ satisfies
+$ab\le165$.\end{upperclaim}
+\noindent Together these give the proposed interval $156\le\Cfive\le165<168$.
 Sections 2--3 prove Theorem 1. Sections 4--11 give the upper argument. The linked supplement contains the long case proofs in Chinese and forms part of this claim. Section 12 describes the limits of verification.
 The exact maximum remains undetermined.
 \head{Scope.} MF-01 asks for matching bounds on the best uniform sign error on
 $[-1,-\delta]\cup[\delta,1]$ for $0<\delta<1$, with both parameters explicit.
 Our results concern endpoint orders. They give no such matching bounds and imply no training speedup.
-\par\medskip
-\tagline{Electronic supplement and Lean sources \quad
-\href{https://github.com/Myles-Li/mf01-five-products/tree/v1.0}{github.com/Myles-Li/mf01-five-products \enspace(v1.0)}}
+\par\smallskip
+\noindent{\small\textit{Electronic supplement and Lean sources.}\enspace
+\href{https://github.com/Myles-Li/mf01-five-products/tree/v1.3}{github.com/Myles-Li/mf01-five-products (v1.3)}}
 
-\clearpage\linespread{1}\normalsize\section{A five-product construction}
+\section{A five-product construction}
 Consider the following ordered list of 23 parameters, independent of the input $x$,
 \[
  y=(b_0,\ldots,b_7,r,\ell,m,a_0,a_2,a_1,a_c,k,t,h,n,v,e,f,g).
@@ -101,7 +92,7 @@ One more product gives the desired octic,
 Indeed the coefficients of $x^7,x^6,x^5$ in $T^2$ are $2\beta,\beta^2+2s,2q+2s\beta$.
 Those of $x^4,x^3$ in $T^2-N^2+AC$ are $s^2+2\beta q-1+A,2sq-2z+A\beta$.
 The displayed low-degree correction completes the identity. See also the general
-three-product evaluation of octics in~\cite{RJL}.
+three-product evaluation of octics in~\citet{RJL}.
 \head{The last two gates.} Define
 \begin{align}
  U&=rC+\ell X_2+mx, \nonumber\\
@@ -164,7 +155,7 @@ changes by less than $10^{-12}$, so all three remain positive. At the zero of $F
 \]
 can have terms only in degrees 11 through 19, by the two multiplicities of $P'$.
 All nine coefficients exceed $10^9$ at $y_0$. Each varies by at most
-$8\cdot32\cdot2^{31}M\rho<1$. Thus $P'>0$ on $(-1,1)$, proving Theorem 1. \hfill$\square$
+$8\cdot32\cdot2^{31}M\rho<1$. Thus $P'>0$ on $(-1,1)$, proving Theorem 1. \hfill\BlackBox
 
 \input{reduction}
 \input{cases}

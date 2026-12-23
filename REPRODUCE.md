@@ -1,6 +1,6 @@
 # Reproducing the calculations
 
-Work from the root of a fresh [v1.2 checkout](https://github.com/Myles-Li/mf01-five-products/tree/v1.2). Keep Python and C++ assertions enabled. Avoid `-O`, `PYTHONOPTIMIZE` and `NDEBUG`. The reference environment uses Python 3.13.7 and python-flint 0.9.0 on Windows x64. The lightweight verifier requires Python 3.11 or later. The standard checks require no third-party packages. The appendix dependency file includes the algebra dependency. The full native checks were developed with MSVC.
+Work from the root of a fresh [v1.3 checkout](https://github.com/Myles-Li/mf01-five-products/tree/v1.3). Keep Python and C++ assertions enabled. Avoid `-O`, `PYTHONOPTIMIZE` and `NDEBUG`. The reference environment uses Python 3.13.7 and python-flint 0.9.0 on Windows x64. The lightweight verifier requires Python 3.11 or later. The standard checks require no third-party packages. The appendix dependency file includes the algebra dependency. The full native checks were developed with MSVC.
 
 ## Check in stages
 
@@ -133,4 +133,15 @@ The full native runs above check particular polynomial identities. They do not r
 
 For maintainers, stage the intended files in the Git checkout, run `python -B scripts/release.py --write-manifest`, stage `SHA256SUMS` and `lean/branch176/SHA256SUMS`, and commit. Create a single-directory ZIP with `git archive`. Use `python -B scripts/release.py --check-zip FILE.zip` against the same release checkout, then run the checks above in a new extraction. The manifest writer reads the tracked file contents in the working tree. It rejects missing appendix records even when generating a new manifest.
 
-To typeset the paper, run `tectonic main.tex` in [paper](paper/). Standard XeLaTeX with the packages in the preamble is another option. Rebuilding the PDF may change the timestamp and digest.
+## Rebuild the preprint
+
+With Tectonic on your PATH, run the following commands from the repository root. They leave the distributed PDF intact.
+
+```sh
+python -B paper/fetch_style.py
+python -B paper/build.py --output rebuilt.pdf
+python -m pip install -r paper/requirements.txt
+python -B paper/check_pdf.py rebuilt.pdf
+```
+
+See [the build instructions](paper/BUILD.md) for the pinned official style, offline builds, PDF checks and visual inspection. Typesetting and checking the calculations are separate steps.

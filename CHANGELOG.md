@@ -1,3 +1,11 @@
+# Release 1.3 · 23 December 2026
+
+The [preprint](paper/main.pdf) now uses the JMLR preprint layout. It retains the 12 sections, both appendices, all eight numbered equations, both tables and the three cited works. Section 12 records the scope of the [v1.2 Lean supplement](lean/branch176/README.md). The links now target v1.3, including the repaired v1.1 data. The [earlier edition](https://github.com/Myles-Li/mf01-five-products/releases/tag/v1.2) remains available.
+
+The [build instructions](paper/BUILD.md) include a pinned download and digest for the unmodified external style. The release checks cover a clean PDF build, page inspection, comparison of the mathematical source with v1.2 and the standard, algebra and appendix checks in [REPRODUCE.md](REPRODUCE.md). The certificate files and Lean sources are unchanged. This edition does not repeat the full native row checks or recompile Lean.
+
+The construction attains 156. The unconditional Lean bound is 224. The computer-assisted upper claim of 165 still needs review. No new theorem or journal publication is claimed.
+
 # Release 1.2 · 22 December 2026
 
 The [branch proof](lean/branch176/README.md) formalizes the seven exceptional parameters for $(11,16)$ and the zero scaling slice in the separated, unequal-value case. It connects these exclusions to `MF01.strict_probe`. New certificates handle the point at $T=7$ without assuming that its coordinate lies outside the prime field. The terminal proof for ordinary parameters is conditional on six recovery equations. The two concrete matrix obligations and the equal-value cases remain open.

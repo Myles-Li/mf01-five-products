@@ -1,4 +1,4 @@
-
+\clearpage
 \appendix
 \start{Checking the separated-case equations}
 \tagline{Details for Sections 10 and 11 \quad / \quad characteristic 13}
@@ -43,6 +43,7 @@ with first coordinate $G_0$. At $b=4$, the first two actions satisfy
 This contradicts the nonzero first coordinate. At $b=10$ we get
 $\xi=(6,6,7,8,10,1)$, giving $\gamma=3$ while \eqref{end} requires 2.
 
+\clearpage
 \start{A local Lean result and a review path}
 \tagline{What is known in one of the four remaining systems}
 \head{An example of ramification.}
@@ -77,13 +78,13 @@ separate argument.
 Start in the project root. Run \texttt{python -B verify.py} for the standard-library
 checks and \texttt{python -B verify.py --algebra} with python-flint for the two
 endpoint substitutions, the sextic test and the input and output checks for the sum-27
-certificates. See \href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/REPRODUCE.md}{\texttt{REPRODUCE.md}}
+certificates. See \href{https://github.com/Myles-Li/mf01-five-products/blob/v1.3/REPRODUCE.md}{\texttt{REPRODUCE.md}}
 for the computationally intensive row checks. A hash comparison alone establishes
 file identity. The pinned Lean toolchain and the three audit entry points are in
-\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/lean/README.md}{\texttt{lean/README.md}}.
+\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.3/lean/README.md}{\texttt{lean/README.md}}.
 \claim{\textbf{For reviewers.} The most useful independent checks concern exhaustiveness of
 the valuation cases and precision after division. For formalization, the four
 targets and their dependencies are in
-\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.0/CONTRIBUTING.md}{\texttt{CONTRIBUTING.md}}.
+\href{https://github.com/Myles-Li/mf01-five-products/blob/v1.3/CONTRIBUTING.md}{\texttt{CONTRIBUTING.md}}.
 Each local lemma is useful even if it does not close a whole branch.}
 \end{document}
